@@ -8,6 +8,7 @@ interface LockOverlayProps {
   clockOffsetMs: number;
   violationCount: number;
   violationsPerLock: number;
+  isFullscreen: boolean;
   onUnlocked: () => void;
 }
 
@@ -25,26 +26,40 @@ export default function LockOverlay({
   clockOffsetMs,
   violationCount,
   violationsPerLock,
+  isFullscreen,
   onUnlocked,
 }: LockOverlayProps) {
   const [remainingSeconds, setRemainingSeconds] = useState<number>(() =>
     computeRemainingSeconds(lockedUntil, clockOffsetMs)
   );
   const autoUnlockedRef = useRef(false);
+  const isFullscreenRef = useRef(isFullscreen);
+  isFullscreenRef.current = isFullscreen;
   const onUnlockedRef = useRef(onUnlocked);
   onUnlockedRef.current = onUnlocked;
 
   useEffect(() => {
     autoUnlockedRef.current = false;
-    setRemainingSeconds(computeRemainingSeconds(lockedUntil, clockOffsetMs));
+    const initial = computeRemainingSeconds(lockedUntil, clockOffsetMs);
+    setRemainingSeconds(initial);
+
+    if (initial <= 0 && isFullscreenRef.current && !autoUnlockedRef.current) {
+      autoUnlockedRef.current = true;
+      onUnlockedRef.current();
+      return;
+    }
 
     const timer = window.setInterval(() => {
       const next = computeRemainingSeconds(lockedUntil, clockOffsetMs);
       setRemainingSeconds(next);
-      if (next <= 0 && !autoUnlockedRef.current) {
-        autoUnlockedRef.current = true;
+      if (next <= 0) {
         window.clearInterval(timer);
-        onUnlockedRef.current();
+        // Auto-unlock immediately when already in fullscreen; otherwise keep the
+        // manual button visible so the click provides a browser user gesture for fullscreen.
+        if (isFullscreenRef.current && !autoUnlockedRef.current) {
+          autoUnlockedRef.current = true;
+          onUnlockedRef.current();
+        }
       }
     }, 250);
 
@@ -67,7 +82,7 @@ export default function LockOverlay({
       role="dialog"
       aria-modal="true"
       aria-labelledby="lock-overlay-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/95 px-4 py-8 backdrop-blur-sm select-none"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/95 px-4 py-8 backdrop-blur-sm select-none"
     >
       <div className="w-full max-w-md rounded-2xl border border-rose-500/40 bg-slate-900 p-7 text-center text-white shadow-2xl space-y-6">
         <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-rose-500/20 text-rose-400 border border-rose-500/40">

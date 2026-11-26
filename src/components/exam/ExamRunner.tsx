@@ -75,7 +75,7 @@ export default function ExamRunner() {
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   const pendingQueueRef = useRef<Map<number, PendingAnswer>>(new Map());
-  const isFlushingRef = useRef(false);
+  const flushPromiseRef = useRef<Promise<boolean> | null>(null);
   const retryTimerRef = useRef<number | null>(null);
   const retryDelayRef = useRef(2000);
   const autoSubmittedRef = useRef(false);
@@ -150,6 +150,95 @@ export default function ExamRunner() {
     setIsFullscreen(Boolean(document.fullscreenElement));
   }, []);
 
+  const flushAnswerQueue = useCallback((): Promise<boolean> => {
+    if (flushPromiseRef.current) {
+      return flushPromiseRef.current;
+    }
+
+    if (pendingQueueRef.current.size === 0) {
+      return Promise.resolve(true);
+    }
+
+    const run = (async (): Promise<boolean> => {
+      setSyncStatus("saving");
+
+      if (retryTimerRef.current !== null) {
+        window.clearTimeout(retryTimerRef.current);
+        retryTimerRef.current = null;
+      }
+
+      try {
+        while (pendingQueueRef.current.size > 0) {
+          const nextEntry = pendingQueueRef.current.values().next().value as
+            | PendingAnswer
+            | undefined;
+          if (!nextEntry) {
+            break;
+          }
+
+          const response = await fetch("/api/exam/answer", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(nextEntry),
+          });
+
+          if (response.status === 401) {
+            pendingQueueRef.current.clear();
+            setPendingCount(0);
+            router.replace("/");
+            return false;
+          }
+
+          if (response.status === 409) {
+            pendingQueueRef.current.clear();
+            setPendingCount(0);
+            router.replace("/selesai");
+            return false;
+          }
+
+          if (response.status === 423) {
+            const data = await response.json().catch(() => ({}));
+            if (typeof data.lockedUntil === "number") {
+              setShowSubmitModal(false);
+              setExamState((prev) => (prev ? { ...prev, lockedUntil: data.lockedUntil } : prev));
+            }
+            // Stop flushing while locked; retry after unlock or delay.
+            throw new Error("LOCKED");
+          }
+
+          if (!response.ok) {
+            throw new Error(`HTTP_${response.status}`);
+          }
+
+          // Remove only if the queued choice wasn't superseded while request was in flight.
+          const currentQueued = pendingQueueRef.current.get(nextEntry.orderIndex);
+          if (currentQueued && currentQueued.selectedOption === nextEntry.selectedOption) {
+            pendingQueueRef.current.delete(nextEntry.orderIndex);
+          }
+          setPendingCount(pendingQueueRef.current.size);
+          retryDelayRef.current = 2000;
+        }
+
+        setSyncStatus("saved");
+        return true;
+      } catch {
+        setSyncStatus("offline");
+        setPendingCount(pendingQueueRef.current.size);
+        const delay = retryDelayRef.current;
+        retryDelayRef.current = Math.min(retryDelayRef.current * 2, 15000);
+        retryTimerRef.current = window.setTimeout(() => {
+          flushAnswerQueue();
+        }, delay);
+        return false;
+      } finally {
+        flushPromiseRef.current = null;
+      }
+    })();
+
+    flushPromiseRef.current = run;
+    return run;
+  }, [router]);
+
   // Server-synced exam countdown timer + automatic expiry finalization.
   useEffect(() => {
     if (!examState) {
@@ -163,10 +252,15 @@ export default function ExamRunner() {
 
       if (secs <= 0 && !autoSubmittedRef.current) {
         autoSubmittedRef.current = true;
-        fetch("/api/exam/submit", { method: "POST" })
-          .catch(() => {})
+        setIsSubmitting(true);
+        flushAnswerQueue()
+          .catch(() => false)
           .finally(() => {
-            router.replace("/selesai");
+            fetch("/api/exam/submit", { method: "POST" })
+              .catch(() => {})
+              .finally(() => {
+                router.replace("/selesai");
+              });
           });
       }
     };
@@ -174,84 +268,7 @@ export default function ExamRunner() {
     tick();
     const interval = window.setInterval(tick, 500);
     return () => window.clearInterval(interval);
-  }, [examState, clockOffsetMs, router]);
-
-  const flushAnswerQueue = useCallback(async () => {
-    if (isFlushingRef.current || pendingQueueRef.current.size === 0) {
-      return;
-    }
-    isFlushingRef.current = true;
-    setSyncStatus("saving");
-
-    if (retryTimerRef.current !== null) {
-      window.clearTimeout(retryTimerRef.current);
-      retryTimerRef.current = null;
-    }
-
-    try {
-      while (pendingQueueRef.current.size > 0) {
-        const nextEntry = pendingQueueRef.current.values().next().value as
-          | PendingAnswer
-          | undefined;
-        if (!nextEntry) {
-          break;
-        }
-
-        const response = await fetch("/api/exam/answer", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(nextEntry),
-        });
-
-        if (response.status === 401) {
-          pendingQueueRef.current.clear();
-          setPendingCount(0);
-          router.replace("/");
-          return;
-        }
-
-        if (response.status === 409) {
-          pendingQueueRef.current.clear();
-          setPendingCount(0);
-          router.replace("/selesai");
-          return;
-        }
-
-        if (response.status === 423) {
-          const data = await response.json().catch(() => ({}));
-          if (typeof data.lockedUntil === "number") {
-            setExamState((prev) => (prev ? { ...prev, lockedUntil: data.lockedUntil } : prev));
-          }
-          // Stop flushing while locked; retry after unlock or delay.
-          throw new Error("LOCKED");
-        }
-
-        if (!response.ok) {
-          throw new Error(`HTTP_${response.status}`);
-        }
-
-        // Remove only if the queued choice wasn't superseded while request was in flight.
-        const currentQueued = pendingQueueRef.current.get(nextEntry.orderIndex);
-        if (currentQueued && currentQueued.selectedOption === nextEntry.selectedOption) {
-          pendingQueueRef.current.delete(nextEntry.orderIndex);
-        }
-        setPendingCount(pendingQueueRef.current.size);
-        retryDelayRef.current = 2000;
-      }
-
-      setSyncStatus("saved");
-    } catch {
-      setSyncStatus("offline");
-      setPendingCount(pendingQueueRef.current.size);
-      const delay = retryDelayRef.current;
-      retryDelayRef.current = Math.min(retryDelayRef.current * 2, 15000);
-      retryTimerRef.current = window.setTimeout(() => {
-        flushAnswerQueue();
-      }, delay);
-    } finally {
-      isFlushingRef.current = false;
-    }
-  }, [router]);
+  }, [examState, clockOffsetMs, router, flushAnswerQueue]);
 
   useEffect(() => {
     const handleOnline = () => {
@@ -262,9 +279,9 @@ export default function ExamRunner() {
     return () => window.removeEventListener("online", handleOnline);
   }, [flushAnswerQueue]);
 
-  const isLocked = Boolean(
-    examState?.lockedUntil && examState.lockedUntil > Date.now() + clockOffsetMs
-  );
+  // Keep LockOverlay mounted until onUnlocked clears examState.lockedUntil so ExamRunner's
+  // 500ms exam tick never races ahead of LockOverlay's unlock callback.
+  const isLocked = examState?.lockedUntil != null;
 
   const handleSelectOption = (orderIndex: number, optionKey: OptionKey) => {
     if (!examState || isLocked || isSubmitting) {
@@ -317,6 +334,10 @@ export default function ExamRunner() {
 
         if (!data.ok) {
           return;
+        }
+
+        if (data.lockedUntil !== null) {
+          setShowSubmitModal(false);
         }
 
         setExamState((prev) => {
@@ -380,12 +401,20 @@ export default function ExamRunner() {
   }, [flushAnswerQueue]);
 
   const handleSubmitExam = async () => {
-    if (isSubmitting) return;
+    if (isSubmitting || isLocked) return;
     setIsSubmitting(true);
     setSubmitError(null);
 
     try {
-      await flushAnswerQueue();
+      const flushed = await flushAnswerQueue();
+      if (!flushed || pendingQueueRef.current.size > 0) {
+        setIsSubmitting(false);
+        setSubmitError(
+          "Sebagian jawaban belum tersimpan ke server. Periksa koneksi lalu coba kumpulkan lagi."
+        );
+        return;
+      }
+
       const response = await fetch("/api/exam/submit", { method: "POST" });
       if (response.status === 401) {
         router.replace("/");
@@ -579,12 +608,13 @@ export default function ExamRunner() {
         onBlockedShortcut={showTransientWarning}
       />
 
-      {isLocked && examState.lockedUntil && (
+      {isLocked && examState.lockedUntil !== null && (
         <LockOverlay
           lockedUntil={examState.lockedUntil}
           clockOffsetMs={clockOffsetMs}
           violationCount={examState.violationCount}
           violationsPerLock={examState.violationsPerLock}
+          isFullscreen={isFullscreen}
           onUnlocked={handleLockUnlocked}
         />
       )}
@@ -868,7 +898,7 @@ export default function ExamRunner() {
       </main>
 
       {/* Submit Confirmation Modal */}
-      {showSubmitModal && (
+      {!isLocked && showSubmitModal && (
         <div
           role="dialog"
           aria-modal="true"
