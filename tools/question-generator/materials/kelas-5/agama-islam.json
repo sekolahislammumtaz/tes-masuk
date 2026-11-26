@@ -1,0 +1,126 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "AGAMA_ISLAM",
+  "subjectLabel": "Agama Islam",
+  "sources": [
+    {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas V (Kemdikbudristek, Kurikulum Merdeka)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k5-pai-01",
+      "chapter": "Bab 1: Menyayangi Anak Yatim (QS. Al-Ma'un)",
+      "summary": "Memahami isi kandungan Surah Al-Ma'un tentang ciri-ciri pendusta agama dan kewajiban menyayangi serta memuliakan anak yatim dan fakir miskin.",
+      "keyPoints": [
+        "Surah Al-Ma'un adalah surah ke-107 dalam Al-Qur'an, terdiri atas 7 ayat, dan artinya barang-barang yang berguna.",
+        "Ciri pendusta agama menurut QS. Al-Ma'un: menghardik anak yatim, tidak menganjurkan memberi makan orang miskin, lalai dalam salatnya, berbuat riya', dan enggan memberikan bantuan.",
+        "Anak yatim adalah anak yang ditinggal wafat oleh ayahnya sebelum mencapai usia balig.",
+        "Rasulullah saw. menganjurkan umat Islam menyayangi dan mengasuh anak yatim dengan kedudukan dekat bersama beliau di surga."
+      ]
+    },
+    {
+      "topicId": "k5-pai-02",
+      "chapter": "Bab 2: Lebih Dekat dengan Nama-Nama Allah (Asmaul Husna)",
+      "summary": "Mengenal makna dan keteladanan lima Asmaul Husna: Al-Qawiyyu, Al-Qayyum, Al-Muhyi, Al-Mumit, dan Al-Ba'its dalam kehidupan sehari-hari.",
+      "keyPoints": [
+        "Al-Qawiyyu artinya Allah Maha Kuat; meneladaninya dengan menjadi pribadi yang kuat iman, fisik, dan tidak mudah putus asa.",
+        "Al-Qayyum artinya Allah Maha Berdiri Sendiri (Maha Mandiri) mengurus seluruh makhluk-Nya; meneladaninya dengan hidup mandiri dan bertanggung jawab.",
+        "Al-Muhyi artinya Allah Maha Menghidupkan seluruh makhluk di alam semesta.",
+        "Al-Mumit artinya Allah Maha Mematikan setiap makhluk yang bernyawa pada waktunya.",
+        "Al-Ba'its artinya Allah Maha Membangkitkan manusia dari alam kubur pada hari kebangkitan."
+      ]
+    },
+    {
+      "topicId": "k5-pai-03",
+      "chapter": "Bab 3: Aku Anak Saleh (Saling Menghargai dan Khalifah di Bumi)",
+      "summary": "Membiasakan perilaku saling menghargai perbedaan antarmanusia serta memahami peran manusia sebagai khalifah untuk menjaga dan memakmurkan bumi.",
+      "keyPoints": [
+        "Manusia diciptakan Allah Swt. dengan beragam suku, budaya, dan bahasa agar saling mengenal dan menghargai (QS. Al-Hujurat: 13).",
+        "Khalifah berarti pemimpin atau wakil Allah di muka bumi yang bertugas menjaga, mengelola, dan memakmurkan alam tanpa merusaknya (QS. Al-Baqarah: 30).",
+        "Wujud saling menghargai: tidak mengejek teman, menghormati pendapat orang lain, dan menghargai ibadah pemeluk agama lain.",
+        "Wujud peran khalifah bagi pelajar: menjaga kebersihan lingkungan, menghemat air dan energi, serta merawat tumbuhan dan hewan."
+      ]
+    },
+    {
+      "topicId": "k5-pai-04",
+      "chapter": "Bab 4: Hidup Lapang dengan Berbagi (Zakat, Infak, Sedekah, dan Hadiah)",
+      "summary": "Memahami ketentuan dan perbedaan antara zakat, infak, sedekah, serta hadiah sebagai wujud kepedulian sosial dalam Islam.",
+      "keyPoints": [
+        "Zakat fitrah hukumnya wajib bagi setiap Muslim yang mampu pada bulan Ramadan sebelum salat Idul Fitri, sebesar 2,5 kg atau 3,5 liter makanan pokok.",
+        "Zakat mal adalah zakat harta kekayaan yang telah mencapai nisab (batas minimal) dan haul (masa kepemilikan satu tahun).",
+        "Delapan golongan penerima zakat (mustahik) dalam QS. At-Taubah: 60 yaitu fakir, miskin, amil, muallaf, riqab, gharim, fisabilillah, dan ibnu sabil.",
+        "Infak adalah mengeluarkan sebagian harta di jalan Allah, sedangkan sedekah mencakup pemberian harta maupun kebaikan nonmateri seperti senyum dan pertolongan.",
+        "Hadiah adalah pemberian sukarela kepada seseorang sebagai ungkapan kasih sayang, penghargaan, atau penghormatan."
+      ]
+    },
+    {
+      "topicId": "k5-pai-05",
+      "chapter": "Bab 5: Meneladani Perjuangan Rasulullah (Fathu Makkah dan Haji Wada)",
+      "summary": "Mempelajari peristiwa bersejarah Fathu Makkah dan Haji Wada serta pesan-pesan moral Rasulullah saw. tentang perdamaian, pemaafan, dan persaudaraan.",
+      "keyPoints": [
+        "Fathu Makkah terjadi pada bulan Ramadan tahun 8 Hijriah setelah kaum Quraisy melanggar Perjanjian Hudaibiyah.",
+        "Pada Fathu Makkah, Rasulullah saw. memasuki Kota Makkah secara damai, memaafkan penduduk Makkah, dan membersihkan berhala di sekitar Ka'bah.",
+        "Haji Wada (Haji Perpisahan) dilaksanakan Rasulullah saw. pada bulan Zulhijah tahun 10 Hijriah bersama sekitar seratus ribu sahabat.",
+        "Pesan utama Khutbah Wada: larangan menumpahkan darah dan mengambil harta secara batil, larangan riba, kewajiban memuliakan perempuan, persamaan derajat manusia, serta berpegang teguh pada Al-Qur'an dan Sunah."
+      ]
+    },
+    {
+      "topicId": "k5-pai-06",
+      "chapter": "Bab 6: Hidup Damai dalam Kebersamaan",
+      "summary": "Memahami ajaran Islam tentang toleransi, ukhuwah, dan hidup damai berdampingan dalam keberagaman sesuai tuntunan Al-Qur'an.",
+      "keyPoints": [
+        "Islam mengajarkan tidak ada paksaan dalam memeluk agama (QS. Al-Baqarah: 256) serta mencari titik temu dalam kebaikan (QS. Ali Imran: 64).",
+        "Ukhuwah Islamiyah adalah persaudaraan sesama umat Islam, ukhuwah wathaniyah adalah persaudaraan sebangsa, dan ukhuwah insaniyah adalah persaudaraan sesama manusia.",
+        "Hidup damai diwujudkan melalui sikap ramah, menebar salam, bermusyawarah, dan menjauhi permusuhan serta perundungan."
+      ]
+    },
+    {
+      "topicId": "k5-pai-07",
+      "chapter": "Bab 7: Ketika Kehidupan Telah Berhenti (Iman kepada Hari Akhir)",
+      "summary": "Memahami rukun iman kelima yaitu iman kepada Hari Akhir, pembagian kiamat, tahapan peristiwa Hari Akhir, serta hikmah mengimaninya.",
+      "keyPoints": [
+        "Iman kepada Hari Akhir adalah meyakini dengan sepenuh hati bahwa alam semesta akan hancur dan manusia akan dibangkitkan untuk mempertanggungjawabkan amal perbuatannya.",
+        "Kiamat Sugra (kiamat kecil) adalah berakhirnya kehidupan sebagian makhluk, seperti kematian seseorang atau bencana alam.",
+        "Kiamat Kubra (kiamat besar) adalah hancurnya seluruh alam semesta secara serentak yang ditandai tiupan sangkakala Malaikat Israfil.",
+        "Tahapan Hari Akhir meliputi Yaumul Ba'ats (kebangkitan), Yaumul Mahsyar (berkumpul), Yaumul Hisab (perhitungan amal), Yaumul Mizan (penimbangan amal), dan Yaumul Jaza (pembalasan surga atau neraka)."
+      ]
+    },
+    {
+      "topicId": "k5-pai-08",
+      "chapter": "Bab 8: Senangnya Berteman dan Ibadah Puasa",
+      "summary": "Menerapkan akhlak terpuji dalam berteman serta memahami ketentuan ibadah puasa wajib dan puasa sunah sebagai latihan ketakwaan.",
+      "keyPoints": [
+        "Adab berteman dalam Islam meliputi berkata jujur, saling menolong dalam kebaikan, menjaga rahasia teman, dan saling memaafkan.",
+        "Puasa adalah menahan diri dari makan, minum, dan hal-hal yang membatalkan puasa mulai terbit fajar hingga terbenam matahari dengan niat karena Allah Swt.",
+        "Rukun puasa ada dua, yaitu niat dan menahan diri dari hal yang membatalkan puasa.",
+        "Puasa wajib meliputi puasa Ramadan, puasa qadha, puasa nazar, dan puasa kafarat; sedangkan puasa sunah antara lain puasa Senin-Kamis, puasa Arafah (9 Zulhijah), dan puasa Syawal."
+      ]
+    },
+    {
+      "topicId": "k5-pai-09",
+      "chapter": "Bab 9: Ibadah Haji dan Kurban",
+      "summary": "Mengenal tata cara, rukun, dan hikmah ibadah haji sebagai rukun Islam kelima serta ibadah kurban pada Hari Raya Idul Adha.",
+      "keyPoints": [
+        "Haji adalah berkunjung ke Baitullah (Ka'bah) di Makkah untuk melaksanakan rangkaian ibadah pada waktu tertentu dengan syarat tertentu, wajib sekali seumur hidup bagi yang mampu (istitha'ah).",
+        "Rukun haji meliputi ihram, wukuf di Padang Arafah pada 9 Zulhijah, tawaf ifadah mengelilingi Ka'bah 7 kali, sa'i antara Bukit Shafa dan Marwah 7 kali, tahallul (mencukur rambut), dan tertib.",
+        "Kurban adalah menyembelih hewan ternak (unta, sapi atau kerbau, kambing atau domba) pada tanggal 10 Zulhijah dan Hari Tasyrik (11, 12, 13 Zulhijah) sebagai bentuk ketakwaan kepada Allah Swt.",
+        "Ibadah kurban meneladani ketaatan Nabi Ibrahim a.s. dan keikhlasan Nabi Ismail a.s., dengan hukum sunah muakkad bagi yang mampu."
+      ]
+    },
+    {
+      "topicId": "k5-pai-10",
+      "chapter": "Bab 10: Keteladanan Khulafaur Rasyidin",
+      "summary": "Mengenal biografi singkat dan jasa kepemimpinan empat Khulafaur Rasyidin: Abu Bakar Ash-Shiddiq, Umar bin Khattab, Utsman bin Affan, dan Ali bin Abi Thalib.",
+      "keyPoints": [
+        "Abu Bakar Ash-Shiddiq adalah khalifah pertama yang terkenal jujur dan dermawan, memerangi nabi palsu dan orang murtad, serta memprakarsai pengumpulan mushaf Al-Qur'an.",
+        "Umar bin Khattab bergelar Al-Faruq (pembeda hak dan batil), terkenal tegas dan adil, menetapkan kalender Hijriah, serta mendirikan lembaga Baitul Mal.",
+        "Utsman bin Affan bergelar Dzun Nurain (pemilik dua cahaya), terkenal pemalu dan dermawan, menyusun dan menyeragamkan penulisan Mushaf Utsmani, serta membangun armada laut.",
+        "Ali bin Abi Thalib adalah sepupu sekaligus menantu Rasulullah saw., terkenal cerdas (Babul Ilmi) dan pemberani, serta memajukan ilmu bahasa Arab dan pemerintahan."
+      ]
+    }
+  ]
+}

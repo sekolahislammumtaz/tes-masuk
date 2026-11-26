@@ -1,0 +1,108 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "BAHASA_INGGRIS",
+  "subjectLabel": "Bahasa Inggris",
+  "sources": [
+    {
+      "title": "My Next Words Grade 5 - Student's Book for Elementary School (Kurikulum Merdeka, Kemdikbudristek)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k5-ing-01",
+      "chapter": "Unit 1: Tastes of Food and Drink (What Delicious Bakso!)",
+      "summary": "Mengenal kosakata rasa makanan dan minuman dalam bahasa Inggris serta cara menanyakan dan menyatakan rasa suatu makanan atau minuman.",
+      "keyPoints": [
+        "Kosakata rasa (tastes): sweet (manis), sour (asam), salty (asin), bitter (pahit), spicy/hot (pedas), delicious/yummy (enak).",
+        "Contoh benda dan rasanya: sugar/candy/honey (sweet), lime/lemon/tamarind (sour), salt/salted fish (salty), bitter melon/black coffee (bitter), chili/sambal (spicy).",
+        "Pola kalimat: 'How does the mango taste?' -> 'It tastes sour.' atau 'The cake is sweet.'"
+      ]
+    },
+    {
+      "topicId": "k5-ing-02",
+      "chapter": "Unit 2: Quantifying Nouns (I Want an Ice Cream Cone)",
+      "summary": "Menggunakan kata takaran atau wadah (quantifying nouns/partitives) untuk menghitung benda yang tidak dapat dihitung langsung (uncountable nouns) maupun makanan/minuman.",
+      "keyPoints": [
+        "Takaran umum: a bottle of (sebotol), a glass of (segelas), a cup of (secangkir), a bowl of (semangkuk), a plate of (sepiring).",
+        "Takaran makanan kemasan/potongan: a bar of chocolate (sebatang cokelat), a slice of pizza/bread/cake (sepotong pizza/roti/kue), a loaf of bread (sebuah roti tawar utuh), a spoonful of sugar (sesendok gula), a scoop of ice cream (sesendok es krim).",
+        "Bentuk jamak takaran: two bottles of water, three slices of bread (kata 'of' diikuti bentuk dasar benda)."
+      ]
+    },
+    {
+      "topicId": "k5-ing-03",
+      "chapter": "Unit 3: Prices and Numbers 50-100 (How Much Is It?)",
+      "summary": "Membaca dan menuliskan bilangan 50 sampai 100 serta menanyakan dan menyebutkan harga makanan atau barang dalam bahasa Inggris.",
+      "keyPoints": [
+        "Bilangan 50-100: fifty (50), sixty (60), seventy (70), eighty (80), ninety (90), one hundred (100); gabungan memakai tanda hubung seperti fifty-five (55), eighty-nine (89).",
+        "Satuan uang Rupiah dalam ribuan: one thousand (1.000), five thousand (5.000), ten thousand (10.000), fifty thousand (50.000).",
+        "Menanyakan harga tunggal: 'How much is a bowl of bakso?' -> 'It is ten thousand rupiahs.'",
+        "Menanyakan harga jamak: 'How much are two bottles of water?' -> 'They are six thousand rupiahs.'"
+      ]
+    },
+    {
+      "topicId": "k5-ing-04",
+      "chapter": "Unit 4: Health Problems (I've Got a Stomachache)",
+      "summary": "Mengidentifikasi berbagai keluhan kesehatan umum serta cara menanyakan kondisi seseorang dan memberikan saran sederhana.",
+      "keyPoints": [
+        "Kosakata sakit: stomachache (sakit perut), toothache (sakit gigi), headache (sakit kepala), earache (sakit telinga), sore throat (sakit tenggorokan), fever (demam), cough (batuk), cold/flu (pilek).",
+        "Menanyakan kondisi: 'What is the matter?' atau 'What's wrong with you?'",
+        "Menjawab: 'I have a toothache.' / 'She has a headache.' (gunakan 'has' untuk he/she/it, 'have' untuk I/you/we/they).",
+        "Saran sederhana: 'You should take a rest.' / 'You should see a doctor/dentist.'"
+      ]
+    },
+    {
+      "topicId": "k5-ing-05",
+      "chapter": "Unit 5: Clothes and Adjectives (What a Nice Shirt!)",
+      "summary": "Mengenal nama-nama pakaian, aksesoris, warna, serta kata sifat untuk mendeskripsikan penampilan pakaian.",
+      "keyPoints": [
+        "Nama pakaian: shirt (kemeja), t-shirt (kaus), skirt (rok), trousers/pants (celana panjang), shorts (celana pendek), dress (gaun), jacket (jaket), uniform (seragam), socks (kaos kaki), shoes (sepatu), hat/cap (topi).",
+        "Kata sifat pakaian: new (baru), old (lama), clean (bersih), dirty (kotor), big (besar), small (kecil), long (panjang), short (pendek), nice/beautiful (bagus).",
+        "Urutan kata sifat + benda: a red t-shirt, a clean white uniform, black shoes."
+      ]
+    },
+    {
+      "topicId": "k5-ing-06",
+      "chapter": "Unit 6: Parts of Body and Their Functions (Parts of Our Body that Work Together)",
+      "summary": "Mengenal bagian-bagian tubuh manusia dan fungsinya dalam kehidupan sehari-hari.",
+      "keyPoints": [
+        "Bagian tubuh: head (kepala), hair (rambut), eyes (mata), ears (telinga), nose (hidung), mouth (mulut), teeth (gigi), neck (leher), shoulders (bahu), hands (tangan), fingers (jari tangan), legs/feet (kaki).",
+        "Fungsi bagian tubuh: eyes to see (melihat), ears to hear/listen (mendengar), nose to smell (mencium bau), mouth to eat and speak (makan dan berbicara), hands to hold/write (memegang/menulis), feet/legs to walk and run (berjalan dan berlari)."
+      ]
+    },
+    {
+      "topicId": "k5-ing-07",
+      "chapter": "Unit 7: Comparative and Superlative Adjectives (How Tall Are You? / The Giraffe Is Taller)",
+      "summary": "Membandingkan dua hal (comparative) dan menyatakan tingkat paling (superlative) menggunakan kata sifat pendek dan umum.",
+      "keyPoints": [
+        "Comparative (membandingkan 2 benda): adjective + -er + than. Contoh: taller than (lebih tinggi dari), shorter than (lebih pendek dari), bigger than (lebih besar dari), smaller than, faster than, slower than, older than, younger than.",
+        "Superlative (paling di antara 3 atau lebih): the + adjective + -est. Contoh: the tallest (paling tinggi), the biggest (paling besar), the fastest (paling cepat), the cheapest (paling murah).",
+        "Aturan ejaan khusus: kata berakhiran konsonan-vokal-konsonan menggandakan huruf akhir (big -> bigger -> biggest; thin -> thinner -> thinnest; fat -> fatter -> fattest); kata berakhiran -y berubah menjadi -ier/-iest (heavy -> heavier -> heaviest)."
+      ]
+    },
+    {
+      "topicId": "k5-ing-08",
+      "chapter": "Unit 8: Present Continuous Tense (What Are You Doing?)",
+      "summary": "Menyatakan kegiatan yang sedang berlangsung saat ini menggunakan pola Present Continuous Tense.",
+      "keyPoints": [
+        "Pola kalimat positif: Subject + am/is/are + Verb-ing. (I am reading; He/She/It is sleeping; You/We/They are playing).",
+        "Pola negatif: Subject + am/is/are + not + Verb-ing. (They are not watching TV).",
+        "Pola tanya: Am/Is/Are + Subject + Verb-ing? ('What are you doing?' -> 'I am studying English.')",
+        "Penanda waktu: now, right now, at the moment, look!, listen!"
+      ]
+    },
+    {
+      "topicId": "k5-ing-09",
+      "chapter": "Unit 9: Telling Time, Days, Months, and Dates (What Time Is It?)",
+      "summary": "Membaca jam, nama-nama hari dalam seminggu, bulan dalam setahun, serta tanggal dengan bilangan bertingkat (ordinal numbers).",
+      "keyPoints": [
+        "Membaca jam: o'clock (tepat, mis. 07.00 = seven o'clock), half past (lewat 30 menit, mis. 07.30 = half past seven), a quarter past (lewat 15 menit), a quarter to (kurang 15 menit).",
+        "Hari (Days): Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+        "Bulan (Months): January, February, March, April, May, June, July, August, September, October, November, December.",
+        "Tanggal memakai ordinal numbers: 1st (first), 2nd (second), 3rd (third), 4th (fourth), 17th (seventeenth), 21st (twenty-first). Contoh: August 17th."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "subject": "BAHASA_INGGRIS",
+  "questions": [
+    {
+      "id": "smp-ing-001",
+      "topicId": "k5-ing-01",
+      "difficulty": "mudah",
+      "questionText": "Rina drinks a glass of black coffee without sugar. The taste of the coffee is ...",
+      "options": {
+        "A": "sweet",
+        "B": "sour",
+        "C": "bitter",
+        "D": "salty"
+      },
+      "correctOption": "C",
+      "explanation": "Kopi hitam tanpa gula terasa pahit, dalam bahasa Inggris disebut 'bitter'."
+    },
+    {
+      "id": "smp-ing-002",
+      "topicId": "k5-ing-01",
+      "difficulty": "mudah",
+      "questionText": "Look at this fruit! Lime and green mango usually taste ...",
+      "options": {
+        "A": "sour",
+        "B": "salty",
+        "C": "bitter",
+        "D": "spicy"
+      },
+      "correctOption": "A",
+      "explanation": "Jeruk nipis (lime) dan mangga muda (green mango) umumnya terasa asam, yaitu 'sour'."
+    },
+    {
+      "id": "smp-ing-003",
+      "topicId": "k5-ing-02",
+      "difficulty": "mudah",
+      "questionText": "Mother buys ... of bread at the bakery for breakfast.",
+      "options": {
+        "A": "a bottle",
+        "B": "a glass",
+        "C": "a bowl",
+        "D": "a loaf"
+      },
+      "correctOption": "D",
+      "explanation": "Roti tawar utuh dihitung menggunakan kata takaran 'a loaf of bread'."
+    },
+    {
+      "id": "smp-ing-004",
+      "topicId": "k5-ing-02",
+      "difficulty": "mudah",
+      "questionText": "Budi is very thirsty after playing football. He wants to drink ... of mineral water.",
+      "options": {
+        "A": "a bar",
+        "B": "a bottle",
+        "C": "a slice",
+        "D": "a plate"
+      },
+      "correctOption": "B",
+      "explanation": "Air mineral kemasan diminum dalam takaran sebotol ('a bottle of mineral water')."
+    },
+    {
+      "id": "smp-ing-005",
+      "topicId": "k5-ing-02",
+      "difficulty": "mudah",
+      "questionText": "My sister eats ... of chocolate every Sunday afternoon.",
+      "options": {
+        "A": "a cup",
+        "B": "a bowl",
+        "C": "a bar",
+        "D": "a glass"
+      },
+      "correctOption": "C",
+      "explanation": "Cokelat batangan menggunakan kata takaran 'a bar of chocolate'."
+    },
+    {
+      "id": "smp-ing-006",
+      "topicId": "k5-ing-03",
+      "difficulty": "mudah",
+      "questionText": "How do you write the number 78 in English?",
+      "options": {
+        "A": "Seventy-eight",
+        "B": "Seventeen-eight",
+        "C": "Sixty-eight",
+        "D": "Eighty-seven"
+      },
+      "correctOption": "A",
+      "explanation": "Angka 78 dalam bahasa Inggris ditulis 'seventy-eight' (70 = seventy, 8 = eight)."
+    },
+    {
+      "id": "smp-ing-007",
+      "topicId": "k5-ing-03",
+      "difficulty": "mudah",
+      "questionText": "Read the short dialogue:\nBuyer: \"How much is a bowl of bakso?\"\nSeller: \"It is ...\" (Rp15.000)",
+      "options": {
+        "A": "five thousand rupiahs",
+        "B": "fifteen thousand rupiahs",
+        "C": "fifty thousand rupiahs",
+        "D": "five hundred rupiahs"
+      },
+      "correctOption": "B",
+      "explanation": "Rp15.000 dibaca 'fifteen thousand rupiahs' (fifteen = 15, thousand = ribu)."
+    },
+    {
+      "id": "smp-ing-008",
+      "topicId": "k5-ing-04",
+      "difficulty": "mudah",
+      "questionText": "Andi eats too many candies and forgets to brush his teeth. Now he has a ...",
+      "options": {
+        "A": "stomachache",
+        "B": "headache",
+        "C": "toothache",
+        "D": "earache"
+      },
+      "correctOption": "C",
+      "explanation": "Terlalu banyak makan permen dan tidak menyikat gigi menyebabkan sakit gigi ('toothache')."
+    },
+    {
+      "id": "smp-ing-009",
+      "topicId": "k5-ing-04",
+      "difficulty": "mudah",
+      "questionText": "Siti ate spicy food this morning, and now her belly hurts. She has a ...",
+      "options": {
+        "A": "toothache",
+        "B": "sore throat",
+        "C": "fever",
+        "D": "stomachache"
+      },
+      "correctOption": "D",
+      "explanation": "Perut yang terasa sakit (her belly hurts) disebut 'stomachache' (sakit perut)."
+    },
+    {
+      "id": "smp-ing-010",
+      "topicId": "k5-ing-05",
+      "difficulty": "mudah",
+      "questionText": "It is raining and very cold outside. You should wear a ... to keep your body warm.",
+      "options": {
+        "A": "jacket",
+        "B": "shorts",
+        "C": "sandals",
+        "D": "singlet"
+      },
+      "correctOption": "A",
+      "explanation": "Saat cuaca hujan dan dingin, pakaian yang digunakan untuk menghangatkan tubuh adalah 'jacket' (jaket)."
+    },
+    {
+      "id": "smp-ing-011",
+      "topicId": "k5-ing-05",
+      "difficulty": "mudah",
+      "questionText": "Indonesian elementary school students wear a white shirt and a red ... on Monday.",
+      "options": {
+        "A": "hat",
+        "B": "tie",
+        "C": "skirt or shorts",
+        "D": "shoes"
+      },
+      "correctOption": "C",
+      "explanation": "Seragam SD pada hari Senin terdiri dari kemeja putih (white shirt) dan rok atau celana pendek merah (red skirt or shorts)."
+    },
+    {
+      "id": "smp-ing-012",
+      "topicId": "k5-ing-06",
+      "difficulty": "mudah",
+      "questionText": "We use our ... to listen to music and our teacher's voice.",
+      "options": {
+        "A": "eyes",
+        "B": "ears",
+        "C": "nose",
+        "D": "hands"
+      },
+      "correctOption": "B",
+      "explanation": "Telinga ('ears') digunakan untuk mendengar musik dan suara."
+    },
+    {
+      "id": "smp-ing-013",
+      "topicId": "k5-ing-06",
+      "difficulty": "mudah",
+      "questionText": "Dina smells the fragrant rose in the garden with her ...",
+      "options": {
+        "A": "mouth",
+        "B": "neck",
+        "C": "nose",
+        "D": "fingers"
+      },
+      "correctOption": "C",
+      "explanation": "Bagian tubuh yang digunakan untuk mencium bau (smell) adalah hidung ('nose')."
+    },
+    {
+      "id": "smp-ing-014",
+      "topicId": "k5-ing-07",
+      "difficulty": "mudah",
+      "questionText": "An elephant is ... than a rabbit.",
+      "options": {
+        "A": "bigger",
+        "B": "smaller",
+        "C": "thinner",
+        "D": "shorter"
+      },
+      "correctOption": "A",
+      "explanation": "Gajah lebih besar daripada kelinci, jadi kata sifat perbandingan yang tepat adalah 'bigger'."
+    },
+    {
+      "id": "smp-ing-015",
+      "topicId": "k5-ing-07",
+      "difficulty": "mudah",
+      "questionText": "A giraffe has the ... neck among all land animals.",
+      "options": {
+        "A": "short",
+        "B": "shorter",
+        "C": "longest",
+        "D": "longer"
+      },
+      "correctOption": "C",
+      "explanation": "Karena terdapat 'the ... among all land animals' (paling di antara semua), digunakan bentuk superlative 'longest'."
+    },
+    {
+      "id": "smp-ing-016",
+      "topicId": "k5-ing-08",
+      "difficulty": "mudah",
+      "questionText": "Look at Edo! He ... a book in the library right now.",
+      "options": {
+        "A": "read",
+        "B": "reads",
+        "C": "are reading",
+        "D": "is reading"
+      },
+      "correctOption": "D",
+      "explanation": "Subjek 'He' (tunggal) diikuti 'is' + V-ing ('is reading') untuk kejadian yang sedang berlangsung saat ini ('Look!' / 'right now')."
+    },
+    {
+      "id": "smp-ing-017",
+      "topicId": "k5-ing-08",
+      "difficulty": "mudah",
+      "questionText": "The students ... football in the school yard at the moment.",
+      "options": {
+        "A": "is playing",
+        "B": "are playing",
+        "C": "am playing",
+        "D": "plays"
+      },
+      "correctOption": "B",
+      "explanation": "Subjek jamak 'The students' memakai to be 'are' diikuti V-ing menjadi 'are playing'."
+    },
+    {
+      "id": "smp-ing-018",
+      "topicId": "k5-ing-09",
+      "difficulty": "mudah",
+      "questionText": "Today is Wednesday. Tomorrow will be ...",
+      "options": {
+        "A": "Thursday",
+        "B": "Tuesday",
+        "C": "Friday",
+        "D": "Monday"
+      },
+      "correctOption": "A",
+      "explanation": "Setelah hari Rabu (Wednesday) adalah hari Kamis ('Thursday')."
+    },
+    {
+      "id": "smp-ing-019",
+      "topicId": "k5-ing-09",
+      "difficulty": "mudah",
+      "questionText": "The eighth month of the year, when Indonesia celebrates Independence Day, is ...",
+      "options": {
+        "A": "July",
+        "B": "August",
+        "C": "September",
+        "D": "October"
+      },
+      "correctOption": "B",
+      "explanation": "Bulan kedelapan dalam kalender adalah Agustus ('August')."
+    },
+    {
+      "id": "smp-ing-020",
+      "topicId": "k5-ing-09",
+      "difficulty": "mudah",
+      "questionText": "School starts at 07.00 in the morning. In English, 07.00 is ...",
+      "options": {
+        "A": "half past seven",
+        "B": "a quarter past seven",
+        "C": "seven o'clock",
+        "D": "seven to twelve"
+      },
+      "correctOption": "C",
+      "explanation": "Jam tepat 07.00 dalam bahasa Inggris dibaca 'seven o'clock'."
+    },
+    {
+      "id": "smp-ing-021",
+      "topicId": "k5-ing-01",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nBima: \"Would you like to try this sambal?\"\nTono: \"Oh, no! My mouth feels hot after eating one spoon. It is very ...!\"\nWhich word best completes Tono's sentence?",
+      "options": {
+        "A": "salty",
+        "B": "sour",
+        "C": "sweet",
+        "D": "spicy"
+      },
+      "correctOption": "D",
+      "explanation": "Sambal yang membuat mulut terasa panas ('feels hot') berarti sangat pedas ('spicy')."
+    },
+    {
+      "id": "smp-ing-022",
+      "topicId": "k5-ing-01",
+      "difficulty": "menengah",
+      "questionText": "Which pair of food and taste is CORRECT?",
+      "options": {
+        "A": "Salted egg - sweet",
+        "B": "Honey - sour",
+        "C": "Bitter melon - bitter",
+        "D": "Lemon juice - salty"
+      },
+      "correctOption": "C",
+      "explanation": "Pare (bitter melon) memang terasa pahit (bitter). Telur asin terasa asin (salty), madu manis (sweet), dan jus lemon asam (sour)."
+    },
+    {
+      "id": "smp-ing-023",
+      "topicId": "k5-ing-02",
+      "difficulty": "menengah",
+      "questionText": "Read the shopping list:\n- Two ... of fried rice\n- Three ... of pizza\n- One ... of hot tea\nWhich quantifying nouns correctly complete the list in order?",
+      "options": {
+        "A": "plates - slices - cup",
+        "B": "bowls - bars - loaf",
+        "C": "glasses - plates - bottle",
+        "D": "cups - loaves - slice"
+      },
+      "correctOption": "A",
+      "explanation": "Nasi goreng disajikan di piring (plates), pizza dalam potongan (slices), dan teh panas dalam cangkir (cup)."
+    },
+    {
+      "id": "smp-ing-024",
+      "topicId": "k5-ing-02",
+      "difficulty": "menengah",
+      "questionText": "Aunt Maya puts two ... of sugar into a glass of iced tea so it tastes sweet.",
+      "options": {
+        "A": "slices",
+        "B": "spoonfuls",
+        "C": "loaves",
+        "D": "bottles"
+      },
+      "correctOption": "B",
+      "explanation": "Takaran gula yang dimasukkan ke dalam minuman adalah sendok ('spoonfuls')."
+    },
+    {
+      "id": "smp-ing-025",
+      "topicId": "k5-ing-03",
+      "difficulty": "menengah",
+      "questionText": "Read the menu:\n- Fried noodles: Rp12.000\n- Iced orange: Rp5.000\n- Chocolate cake: Rp8.000\nDani buys one fried noodles and two iced oranges. How much must he pay?",
+      "options": {
+        "A": "Seventeen thousand rupiahs",
+        "B": "Twenty thousand rupiahs",
+        "C": "Twenty-two thousand rupiahs",
+        "D": "Twenty-five thousand rupiahs"
+      },
+      "correctOption": "C",
+      "explanation": "Harga 1 mie goreng (12.000) + 2 es jeruk (2 x 5.000 = 10.000) = 22.000, yang dibaca 'twenty-two thousand rupiahs'."
+    },
+    {
+      "id": "smp-ing-026",
+      "topicId": "k5-ing-03",
+      "difficulty": "menengah",
+      "questionText": "Look at the dialogue:\nLina: \"... are those three pencils?\"\nShopkeeper: \"They are nine thousand rupiahs.\"\nWhich question phrase is grammatically correct?",
+      "options": {
+        "A": "How much",
+        "B": "How many",
+        "C": "How old",
+        "D": "How tall"
+      },
+      "correctOption": "A",
+      "explanation": "Untuk menanyakan harga barang (baik tunggal maupun jamak), digunakan kata tanya 'How much'."
+    },
+    {
+      "id": "smp-ing-027",
+      "topicId": "k5-ing-04",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nDoctor: \"What is the matter with you, Rudi?\"\nRudi: \"My head feels dizzy and my body is very hot.\"\nDoctor: \"Oh, you have a headache and a ... You should take medicine and rest.\"\nWhich health problem matches Rudi's hot body?",
+      "options": {
+        "A": "cough",
+        "B": "fever",
+        "C": "toothache",
+        "D": "sore eye"
+      },
+      "correctOption": "B",
+      "explanation": "Suhu tubuh yang panas menandakan demam ('fever')."
+    },
+    {
+      "id": "smp-ing-028",
+      "topicId": "k5-ing-04",
+      "difficulty": "menengah",
+      "questionText": "Choose the grammatically CORRECT sentence.",
+      "options": {
+        "A": "My brother have a sore throat today.",
+        "B": "She have a bad cough since yesterday.",
+        "C": "Nadia has a stomachache after eating unwashed fruit.",
+        "D": "They has a headache because of the noise."
+      },
+      "correctOption": "C",
+      "explanation": "Subjek orang ketiga tunggal ('Nadia', 'My brother', 'She') harus memakai 'has', sedangkan 'They' memakai 'have'. Jadi kalimat yang tepat adalah 'Nadia has a stomachache...'."
+    },
+    {
+      "id": "smp-ing-029",
+      "topicId": "k5-ing-05",
+      "difficulty": "menengah",
+      "questionText": "Read the short text:\n\"Today is sports day at school. Bayu wears a blue t-shirt, black shorts, white socks, and running shoes.\"\nWhat does Bayu wear on his feet?",
+      "options": {
+        "A": "A blue t-shirt",
+        "B": "Black shorts",
+        "C": "A white cap",
+        "D": "White socks and running shoes"
+      },
+      "correctOption": "D",
+      "explanation": "Yang dipakai di kaki ('on his feet') berdasarkan teks adalah kaus kaki putih dan sepatu lari ('white socks and running shoes')."
+    },
+    {
+      "id": "smp-ing-030",
+      "topicId": "k5-ing-05",
+      "difficulty": "menengah",
+      "questionText": "Arrange these jumbled words into a good sentence:\nwearing - is - a - clean - uniform - Sinta - white",
+      "options": {
+        "A": "Sinta is wearing a clean white uniform.",
+        "B": "Sinta is wearing a white uniform clean.",
+        "C": "Sinta wearing is a clean white uniform.",
+        "D": "A clean uniform white is wearing Sinta."
+      },
+      "correctOption": "A",
+      "explanation": "Susunan kalimat yang benar adalah Subject (Sinta) + is wearing + article (a) + opinion/condition adjective (clean) + color (white) + noun (uniform)."
+    },
+    {
+      "id": "smp-ing-031",
+      "topicId": "k5-ing-06",
+      "difficulty": "menengah",
+      "questionText": "Read the riddle:\n\"I am part of your body. You have ten of me on your hands. You use me to write, draw, and count.\"\nWhat am I?",
+      "options": {
+        "A": "Teeth",
+        "B": "Fingers",
+        "C": "Shoulders",
+        "D": "Ears"
+      },
+      "correctOption": "B",
+      "explanation": "Ada sepuluh di kedua tangan dan digunakan untuk menulis, menggambar, dan menghitung adalah jari tangan ('Fingers')."
+    },
+    {
+      "id": "smp-ing-032",
+      "topicId": "k5-ing-06",
+      "difficulty": "menengah",
+      "questionText": "Which sentence describes the CORRECT function of a body part?",
+      "options": {
+        "A": "We use our eyes to taste delicious food.",
+        "B": "We use our nose to kick the ball.",
+        "C": "We use our legs to walk and run.",
+        "D": "We use our ears to hold a pencil."
+      },
+      "correctOption": "C",
+      "explanation": "Kaki ('legs') berfungsi untuk berjalan dan berlari ('to walk and run'). Pilihan lainnya memasangkan fungsi yang keliru."
+    },
+    {
+      "id": "smp-ing-033",
+      "topicId": "k5-ing-07",
+      "difficulty": "menengah",
+      "questionText": "Read the data:\n- Bag A: Rp45.000\n- Bag B: Rp70.000\n- Bag C: Rp55.000\nWhich statement is TRUE based on the prices?",
+      "options": {
+        "A": "Bag A is the cheapest of all.",
+        "B": "Bag C is cheaper than Bag A.",
+        "C": "Bag A is bigger than Bag B.",
+        "D": "Bag C is the cheapest of all."
+      },
+      "correctOption": "A",
+      "explanation": "Harga Bag A (Rp45.000) paling rendah di antara ketiganya, sehingga 'Bag A is the cheapest of all' benar."
+    },
+    {
+      "id": "smp-ing-034",
+      "topicId": "k5-ing-07",
+      "difficulty": "menengah",
+      "questionText": "Read the data:\n- Riko's height: 145 cm\n- Fajar's height: 152 cm\n- Bagas's height: 148 cm\nFrom the data above, we know that ...",
+      "options": {
+        "A": "Riko is taller than Bagas.",
+        "B": "Fajar is the tallest boy.",
+        "C": "Bagas is shorter than Riko.",
+        "D": "Fajar is shorter than Bagas."
+      },
+      "correctOption": "B",
+      "explanation": "Tinggi Fajar 152 cm adalah yang paling tinggi dibanding Riko (145 cm) dan Bagas (148 cm), jadi Fajar adalah anak yang paling tinggi ('the tallest boy')."
+    },
+    {
+      "id": "smp-ing-035",
+      "topicId": "k5-ing-07",
+      "difficulty": "menengah",
+      "questionText": "A cat runs faster than a turtle, ... a cheetah runs the fastest among them.",
+      "options": {
+        "A": "because",
+        "B": "so",
+        "C": "or",
+        "D": "but"
+      },
+      "correctOption": "D",
+      "explanation": "Kalimat membandingkan kecepatan kucing dengan cheetah sebagai yang tercepat, sehingga kata hubung pertentangan/penekanan yang tepat adalah 'but' (tetapi)."
+    },
+    {
+      "id": "smp-ing-036",
+      "topicId": "k5-ing-08",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nMother: \"Where is Rani? Is she watching television in the living room?\"\nFather: \"No, she isn't. She ... her homework in her bedroom.\"\nWhich verb phrase completes Father's answer?",
+      "options": {
+        "A": "is doing",
+        "B": "does",
+        "C": "are doing",
+        "D": "did"
+      },
+      "correctOption": "A",
+      "explanation": "Pertanyaan memakai Present Continuous ('Is she watching...?'), sehingga jawaban tentang kegiatan yang sedang dilakukan sekarang memakai 'is doing'."
+    },
+    {
+      "id": "smp-ing-037",
+      "topicId": "k5-ing-08",
+      "difficulty": "menengah",
+      "questionText": "Listen! The birds ... sweetly in the tree, and I ... the fresh morning air.",
+      "options": {
+        "A": "is singing - am enjoying",
+        "B": "are singing - am enjoying",
+        "C": "sing - enjoying",
+        "D": "are singing - is enjoying"
+      },
+      "correctOption": "B",
+      "explanation": "Penanda 'Listen!' menunjukkan Present Continuous. Subjek jamak 'The birds' memakai 'are singing', dan 'I' memakai 'am enjoying'."
+    },
+    {
+      "id": "smp-ing-038",
+      "topicId": "k5-ing-09",
+      "difficulty": "menengah",
+      "questionText": "Read the short note:\n\"The English club starts at 02.30 p.m. and finishes at 04.15 p.m.\"\nHow do we say the starting time in English?",
+      "options": {
+        "A": "A quarter past two",
+        "B": "Half past two",
+        "C": "A quarter to two",
+        "D": "Two o'clock"
+      },
+      "correctOption": "B",
+      "explanation": "Waktu mulai adalah 02.30 p.m. (lewat 30 menit dari jam 2), yang dibaca 'half past two'."
+    },
+    {
+      "id": "smp-ing-039",
+      "topicId": "k5-ing-09",
+      "difficulty": "menengah",
+      "questionText": "Read the short dialogue:\nGalih: \"When do we celebrate Kartini Day?\"\nNisa: \"We celebrate it on April ...\"\nHow do you write '21' as an ordinal number for the date?",
+      "options": {
+        "A": "21th (twenty-oneth)",
+        "B": "21nd (twenty-twond)",
+        "C": "21st (twenty-first)",
+        "D": "21rd (twenty-third)"
+      },
+      "correctOption": "C",
+      "explanation": "Tanggal dalam bahasa Inggris menggunakan ordinal numbers; angka 21 menjadi '21st (twenty-first)'."
+    },
+    {
+      "id": "smp-ing-040",
+      "topicId": "k5-ing-09",
+      "difficulty": "menengah",
+      "questionText": "Dewa arrives at school at a quarter to seven. What time does the clock show?",
+      "options": {
+        "A": "06.15",
+        "B": "06.30",
+        "C": "06.45",
+        "D": "07.15"
+      },
+      "correctOption": "C",
+      "explanation": "'A quarter to seven' berarti kurang 15 menit menuju pukul tujuh, yaitu pukul 06.45."
+    }
+  ]
+}

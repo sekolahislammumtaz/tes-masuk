@@ -1,0 +1,119 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "AGAMA_ISLAM",
+  "subjectLabel": "Agama Islam",
+  "sources": [
+    {
+      "title": "Pendidikan Agama Islam dan Budi Pekerti untuk SMP Kelas VIII (Kemdikbudristek, Kurikulum Merdeka)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k8-pai-01",
+      "chapter": "Bab 1: Inspirasi Al-Qur'an: Melestarikan Alam dan Menjaga Kehidupan",
+      "summary": "Memahami pesan Al-Qur'an dalam QS. Ar-Rum: 41, QS. Ibrahim: 32, dan QS. Az-Zukhruf: 13 tentang larangan merusak bumi, pemanfaatan alam secara bijak, serta hukum bacaan Ra dalam ilmu tajwid.",
+      "keyPoints": [
+        "QS. Ar-Rum: 41 menegaskan bahwa kerusakan di darat dan di laut terjadi akibat ulah tangan manusia agar mereka merasakan akibat perbuatannya dan kembali ke jalan yang benar.",
+        "QS. Ibrahim: 32 menjelaskan nikmat Allah yang menciptakan langit dan bumi, menurunkan air hujan, menumbuhkan buah-buahan, serta menundukkan sungai dan lautan bagi kehidupan manusia.",
+        "QS. Az-Zukhruf: 13 mengajarkan adab mensyukuri nikmat kendaraan atau sarana transportasi serta kesadaran bahwa manusia akan kembali kepada Allah.",
+        "Dalam tajwid, hukum bacaan huruf Ra terbagi menjadi tafkhim (tebal) dan tarqiq (tipis) sesuai harakat dan huruf sebelumnya."
+      ]
+    },
+    {
+      "topicId": "k8-pai-02",
+      "chapter": "Bab 2: Meyakini Kitab-Kitab Allah, Menjadi Generasi Pecinta Al-Qur'an",
+      "summary": "Memahami rukun iman ketiga mengenai empat kitab Allah (Taurat, Zabur, Injil, Al-Qur'an) serta suhuf, dan menjadikan Al-Qur'an sebagai pedoman hidup.",
+      "keyPoints": [
+        "Empat kitab suci yang wajib diimani: Taurat (Nabi Musa a.s.), Zabur (Nabi Dawud a.s.), Injil (Nabi Isa a.s.), dan Al-Qur'an (Nabi Muhammad saw.).",
+        "Selain kitab, Allah menurunkan suhuf (lembaran wahyu) kepada beberapa nabi, antara lain Nabi Ibrahim a.s. (10 suhuf) dan Nabi Musa a.s. (10 suhuf).",
+        "Al-Qur'an bersifat universal untuk seluruh umat manusia hingga akhir zaman, menyempurnakan kitab-kitab terdahulu, dan dijaga keasliannya oleh Allah Swt. (QS. Al-Hijr: 9)."
+      ]
+    },
+    {
+      "topicId": "k8-pai-03",
+      "chapter": "Bab 3: Menjadi Pribadi Berintegritas dengan Sifat Amanah dan Jujur",
+      "summary": "Memahami konsep, dalil, pembagian, dan penerapan perilaku amanah serta jujur dalam membangun integritas diri di sekolah, keluarga, dan masyarakat.",
+      "keyPoints": [
+        "Amanah berarti dapat dipercaya dan bertanggung jawab menjaga titipan atau tugas, baik kepada Allah Swt., sesama manusia, maupun diri sendiri (QS. An-Nisa: 58).",
+        "Jujur (shiddiq) berarti kesesuaian antara niat, ucapan, dan perbuatan dengan kenyataan yang sebenarnya.",
+        "Lawan sifat amanah adalah khianat, sedangkan lawan sifat jujur adalah dusta (kadzib).",
+        "Integritas terwujud ketika seseorang tetap berkata benar dan menjaga tanggung jawab meski tidak diawasi orang lain."
+      ]
+    },
+    {
+      "topicId": "k8-pai-04",
+      "chapter": "Bab 4: Ibadah dengan Disiplin: Salat Gerhana, Istisqa, dan Jenazah",
+      "summary": "Memahami hukum, syarat, tata cara pelaksanaan, dan hikmah salat sunah Kusuf/Khusuf (gerhana), salat Istisqa, serta salat Jenazah.",
+      "keyPoints": [
+        "Salat gerhana matahari (Kusuf) dan gerhana bulan (Khusuf) hukumnya sunah muakkad, terdiri atas 2 rakaat dengan masing-masing rakaat 2 kali berdiri (membaca Al-Fatihah dan surah) dan 2 kali rukuk.",
+        "Salat Istisqa adalah salat sunah 2 rakaat yang dilaksanakan di lapangan secara berjamaah untuk memohon turunnya hujan saat kemarau panjang, disertai dua khutbah dan anjuran istigfar.",
+        "Salat Jenazah hukumnya fardu kifayah, dikerjakan berdiri dengan 4 kali takbir tanpa rukuk dan tanpa sujud.",
+        "Urutan bacaan salat jenazah: takbir pertama membaca Al-Fatihah, takbir kedua shalawat Nabi, takbir ketiga doa untuk jenazah, dan takbir keempat doa lalu salam."
+      ]
+    },
+    {
+      "topicId": "k8-pai-05",
+      "chapter": "Bab 5: Sejarah Ilmu Pengetahuan Masa Bani Umayyah dan Abbasiyah",
+      "summary": "Mengenal perkembangan peradaban dan ilmu pengetahuan Islam pada masa Dinasti Umayyah dan puncak keemasan Dinasti Abbasiyah beserta tokoh-tokoh cendekiawan Muslim.",
+      "keyPoints": [
+        "Pada masa Bani Umayyah (pusat di Damaskus dan berkembang hingga Andalusia/Cordoba), dilakukan penataan administrasi negara, pembangunan arsitektur Islam, dan penerjemahan awal ilmu pengetahuan.",
+        "Pada masa Bani Abbasiyah (pusat di Baghdad, 750-1258 M), peradaban Islam mencapai masa keemasan dengan berdirinya pusat kajian dan perpustakaan Baitul Hikmah pada masa Khalifah Harun ar-Rasyid dan Al-Ma'mun.",
+        "Tokoh ilmuwan Muslim antara lain Al-Khawarizmi (matematika/aljabar), Ibnu Sina (kedokteran), Jabir bin Hayyan (kimia), Al-Kindi (filsafat), Al-Biruni (astronomi), serta Imam Bukhari dan Imam Muslim (ilmu hadis)."
+      ]
+    },
+    {
+      "topicId": "k8-pai-06",
+      "chapter": "Bab 6: Moderasi Beragama dan Toleransi dalam Islam",
+      "summary": "Memahami ajaran Islam sebagai agama rahmatan lil 'alamin melalui sikap moderat (wasathiyah) dan toleransi (tasamuh) dalam kehidupan bermasyarakat.",
+      "keyPoints": [
+        "Moderasi beragama (wasathiyah) berarti bersikap adil, seimbang, dan mengambil jalan tengah tanpa bersikap ekstrem atau meremehkan ajaran agama (QS. Al-Baqarah: 143).",
+        "Tasamuh (toleransi) adalah sikap menghargai dan menghormati keyakinan serta perbedaan orang lain tanpa mencampuradukkan akidah dan ibadah (QS. Al-Kafirun: 6).",
+        "Toleransi berlaku dalam hubungan sosial kemasyarakatan (muamalah), seperti gotong royong, menolong sesama, dan menjaga kerukunan antarumat beragama."
+      ]
+    },
+    {
+      "topicId": "k8-pai-07",
+      "chapter": "Bab 7: Meyakini Nabi, Rasul, dan Malaikat Allah Swt.",
+      "summary": "Memahami iman kepada malaikat beserta tugasnya serta iman kepada nabi dan rasul meliputi sifat wajib, mustahil, jaiz, dan rasul Ulul Azmi.",
+      "keyPoints": [
+        "Malaikat adalah makhluk gaib yang diciptakan dari cahaya (nur) dan selalu taat kepada Allah; sepuluh malaikat wajib diketahui beserta tugasnya (Jibril, Mikail, Israfil, Izrail, Munkar, Nakir, Raqib, Atid, Malik, Ridwan).",
+        "Nabi menerima wahyu untuk dirinya sendiri, sedangkan Rasul menerima wahyu dan wajib menyampaikannya kepada umat.",
+        "Sifat wajib rasul ada empat: Shiddiq (jujur), Amanah (dipercaya), Tabligh (menyampaikan), dan Fathanah (cerdas); lawan sifat mustahilnya yaitu Kidzib, Khianat, Kitman, dan Baladah.",
+        "Lima Rasul Ulul Azmi yang memiliki keteguhan hati luar biasa adalah Nabi Nuh a.s., Ibrahim a.s., Musa a.s., Isa a.s., dan Muhammad saw."
+      ]
+    },
+    {
+      "topicId": "k8-pai-08",
+      "chapter": "Bab 8: Menghindari Miras, Judi, dan Pertengkaran",
+      "summary": "Memahami larangan keras terhadap minuman keras (khamr), perjudian (maisir), dan pertengkaran berdasarkan QS. Al-Maidah: 90-91 serta cara pencegahannya.",
+      "keyPoints": [
+        "QS. Al-Maidah: 90 melarang khamr (minuman memabukkan), maisir (judi), berkorban untuk berhala, dan mengundi nasib karena termasuk perbuatan keji dan perbuatan setan.",
+        "QS. Al-Maidah: 91 menegaskan bahwa setan bermaksud menimbulkan permusuhan dan kebencian di antara manusia melalui khamr dan judi serta menghalangi mereka dari mengingat Allah.",
+        "Pertengkaran harus dihindari dengan mengendalikan amarah, melakukan tabayyun (klarifikasi berita), memaafkan, dan mengutamakan perdamaian (islah)."
+      ]
+    },
+    {
+      "topicId": "k8-pai-09",
+      "chapter": "Bab 9: Hormat dan Patuh kepada Orang Tua serta Guru",
+      "summary": "Memahami keutamaan berbakti kepada kedua orang tua (birrul walidain) dan menghormati guru sesuai ajaran Al-Qur'an dan hadis.",
+      "keyPoints": [
+        "Berbakti kepada orang tua (birrul walidain) adalah kewajiban utama setelah menyembah Allah Swt.; QS. Al-Isra: 23 melarang berkata kasar atau sekadar mengatakan kata 'ah' dan membentak keduanya.",
+        "Ketaatan kepada orang tua wajib dilakukan selama tidak memerintahkan kepada kemusyrikan atau kemaksiatan.",
+        "Guru adalah orang tua rohani yang membimbing ilmu pengetahuan; adab kepada guru antara lain berbicara santun, memperhatikan pelajaran, melaksanakan nasihat baiknya, dan mendoakannya."
+      ]
+    },
+    {
+      "topicId": "k8-pai-10",
+      "chapter": "Bab 10: Makanan dan Minuman yang Halal serta Menjauhi yang Haram",
+      "summary": "Memahami kriteria makanan dan minuman halalan thayyiban serta jenis-jenis makanan dan minuman yang diharamkan baik karena zatnya maupun cara memperolehnya.",
+      "keyPoints": [
+        "Islam memerintahkan mengonsumsi makanan dan minuman yang halal (diperbolehkan syariat) dan thayyib (baik, bergizi, bersih, dan menyehatkan) sebagaimana QS. Al-Baqarah: 168.",
+        "Haram lidzatihi adalah makanan/minuman yang haram karena zatnya sendiri, seperti bangkai (kecuali ikan dan belalang), darah mengalir (kecuali hati dan limpa), daging babi, khamr, dan hewan yang disembelih tanpa menyebut nama Allah.",
+        "Haram lighairihi adalah makanan/minuman yang zat aslinya halal tetapi menjadi haram karena cara memperoleh atau mengolahnya yang melanggar syariat, seperti hasil mencuri, korupsi, atau menipu."
+      ]
+    }
+  ]
+}

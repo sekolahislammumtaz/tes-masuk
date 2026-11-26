@@ -1,0 +1,140 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "IPAS",
+  "subjectLabel": "IPAS (IPA & IPS Terpadu)",
+  "sources": [
+    {
+      "title": "Buku Siswa Ilmu Pengetahuan Alam (IPA) SMP/MTs Kelas VIII - Kemdikbudristek (Kurikulum Merdeka)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "title": "Buku Siswa Ilmu Pengetahuan Sosial (IPS) SMP/MTs Kelas VIII - Kemdikbudristek (Kurikulum Merdeka)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k8-ipas-01",
+      "chapter": "IPA Bab 1: Pengenalan Sel dan Mikroskop",
+      "summary": "Sel merupakan unit struktural dan fungsional terkecil makhluk hidup yang diamati menggunakan mikroskop serta mengalami spesialisasi.",
+      "keyPoints": [
+        "Teori sel menyatakan bahwa semua makhluk hidup tersusun atas sel, sel adalah unit dasar kehidupan, dan sel berasal dari sel sebelumnya.",
+        "Perbesaran total mikroskop cahaya adalah hasil kali perbesaran lensa okuler dengan perbesaran lensa objektif.",
+        "Sel prokariotik tidak memiliki membran inti (contoh: bakteri), sedangkan sel eukariotik memiliki membran inti (contoh: sel hewan, sel tumbuhan, jamur).",
+        "Sel tumbuhan memiliki dinding sel, kloroplas untuk fotosintesis, dan vakuola besar; sel hewan tidak memiliki dinding sel maupun kloroplas, tetapi memiliki sentriol dan lisosom."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-02",
+      "chapter": "IPA Bab 2: Struktur dan Fungsi Tubuh Makhluk Hidup",
+      "summary": "Tubuh manusia bekerja melalui koordinasi sistem pencernaan, peredaran darah, pernapasan, dan ekskresi untuk menjaga homeostasis.",
+      "keyPoints": [
+        "Sistem pencernaan memecah nutrisi secara mekanis dan kimiawi oleh enzim: amilase (amilum menjadi maltosa), pepsin (protein menjadi pepton), dan lipase (lemak menjadi asam lemak dan gliserol).",
+        "Sistem peredaran darah manusia bersifat tertutup dan ganda; bilik kiri memompa darah kaya oksigen ke seluruh tubuh melalui aorta, sedangkan bilik kanan memompa darah ke paru-paru.",
+        "Sistem pernapasan melakukan pertukaran oksigen dan karbon dioksida secara difusi di alveolus paru-paru.",
+        "Sistem ekskresi membuang zat sisa metabolisme melalui ginjal (urine), paru-paru (CO2 dan uap air), kulit (keringat), dan hati (empedu)."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-03",
+      "chapter": "IPA Bab 3: Usaha, Energi, dan Pesawat Sederhana",
+      "summary": "Usaha terjadi ketika gaya menyebabkan perpindahan, berhubungan dengan perubahan energi, dan dapat dimudahkan dengan pesawat sederhana.",
+      "keyPoints": [
+        "Usaha dirumuskan W = F x s (satuan Joule); jika benda tidak berpindah (s = 0) atau gaya tegak lurus perpindahan, usaha bernilai nol.",
+        "Energi mekanik adalah jumlah energi potensial (Ep = m x g x h) dan energi kinetik (Ek = 1/2 x m x v^2); daya adalah usaha per satuan waktu (P = W / t).",
+        "Pesawat sederhana mempermudah pekerjaan dengan mengubah arah atau besar gaya, meliputi tuas/pengungkit, bidang miring, katrol, dan roda berporos.",
+        "Keuntungan mekanis (KM) tuas adalah perbandingan beban terhadap kuasa atau lengan kuasa terhadap lengan beban (KM = w / F = lk / lb)."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-04",
+      "chapter": "IPA Bab 4: Getaran, Gelombang, dan Cahaya",
+      "summary": "Getaran yang merambat menghasilkan gelombang, termasuk gelombang bunyi dan gelombang cahaya yang mengikuti hukum pemantulan dan pembiasan.",
+      "keyPoints": [
+        "Frekuensi (f = n / t, satuan Hz) adalah jumlah getaran per detik; periode (T = t / n = 1 / f) adalah waktu untuk satu getaran penuh.",
+        "Gelombang transversal memiliki arah getar tegak lurus arah rambat (cahaya, tali), sedangkan gelombang longitudinal memiliki arah getar sejajar arah rambat (bunyi); cepat rambat v = lambda x f.",
+        "Bunyi dengan frekuensi 20 Hz - 20.000 Hz disebut audiosonik (terdengar manusia), di bawah 20 Hz infrasonik, dan di atas 20.000 Hz ultrasonik.",
+        "Lensa cembung bersifat mengumpulkan cahaya (konvergen) untuk membantu penderita rabun dekat (hipermetropi), sedangkan lensa cekung menyebarkan cahaya (divergen) untuk rabun jauh (miopi)."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-05",
+      "chapter": "IPA Bab 5: Unsur, Senyawa, dan Campuran",
+      "summary": "Materi di alam tersusun atas zat tunggal (unsur dan senyawa) serta campuran yang dapat dipisahkan dengan metode fisika.",
+      "keyPoints": [
+        "Unsur adalah zat tunggal yang tidak dapat diuraikan lagi secara kimia biasa (contoh: besi Fe, oksigen O2, karbon C); logam umumnya konduktor dan dapat ditempa.",
+        "Senyawa terbentuk dari gabungan dua atau lebih unsur melalui reaksi kimia dengan perbandingan massa tetap (contoh: air H2O, garam dapur NaCl, karbon dioksida CO2).",
+        "Campuran terdiri dari campuran homogen (larutan, seperti air gula) dan campuran heterogen (suspensi dan koloid, seperti campuran air dan pasir).",
+        "Metode pemisahan campuran meliputi filtrasi (perbedaan ukuran partikel), distilasi (perbedaan titik didih), sublimasi (zat menyublim), sentrifugasi, dan kromatografi."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-06",
+      "chapter": "IPA Bab 6: Struktur Bumi dan Perkembangannya",
+      "summary": "Struktur internal Bumi yang dinamis menyebabkan pergerakan lempeng tektonik yang memicu gempa bumi dan aktivitas vulkanik.",
+      "keyPoints": [
+        "Lapisan Bumi dari luar ke dalam terdiri atas kerak bumi (litosfer), mantel bumi (selubung), inti luar (cair), dan inti dalam (padat).",
+        "Pergerakan lempeng tektonik disebabkan oleh arus konveksi magma di dalam mantel bumi.",
+        "Batas lempeng meliputi batas divergen (saling menjauh, membentuk punggung tengah samudra), konvergen (saling bertumbukan/subduksi, membentuk palung dan pegunungan berapi), dan transform (bergesekan mendatar, memicu sesar/gempa).",
+        "Indonesia terletak pada pertemuan tiga lempeng besar (Indo-Australia, Eurasia, dan Pasifik) dan jalur Cincin Api Pasifik sehingga rawan gempa bumi dan gunung api."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-07",
+      "chapter": "IPS Tema 1: Kondisi Geografis dan Pelestarian Sumber Daya Alam",
+      "summary": "Kondisi geografis, iklim, dan sumber daya alam Indonesia memengaruhi kualitas sumber daya manusia serta strategi pemanfaatan berkelanjutan.",
+      "keyPoints": [
+        "Indonesia berada pada 6 derajat LU - 11 derajat LS dan 95 derajat BT - 141 derajat BT sehingga beriklim tropis dengan curah hujan tinggi dan dua musim akibat angin muson.",
+        "Angin muson barat (Oktober-April) membawa banyak uap air dan menyebabkan musim hujan; angin muson timur (April-Oktober) bersifat kering dan menyebabkan musim kemarau.",
+        "Sumber daya alam mencakup sumber daya hutan (hutan lindung, konservasi, produksi), sumber daya tambang (golongan A strategis, B vital, C industri), dan sumber daya kemaritiman.",
+        "Pemanfaatan SDA berkelanjutan harus menjaga kelestarian ekosistem dan mencegah degradasi lingkungan seperti abrasi, deforestasi, dan pencemaran."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-08",
+      "chapter": "IPS Tema 2: Lembaga Sosial dan Mobilitas Sosial",
+      "summary": "Lembaga sosial mengatur keteraturan hidup masyarakat, sementara mobilitas sosial menggambarkan perpindahan status sosial individu atau kelompok.",
+      "keyPoints": [
+        "Lembaga sosial meliputi lembaga keluarga, agama, ekonomi, pendidikan, dan politik yang berperan memenuhi kebutuhan dasar dan menjaga ketertiban sosial.",
+        "Mobilitas sosial adalah perpindahan posisi seseorang atau kelompok dari satu lapisan sosial ke lapisan lain, baik secara horizontal (sederajat) maupun vertikal (naik/turun).",
+        "Saluran mobilitas sosial vertikal ke atas (social climbing) antara lain melalui pendidikan, organisasi profesi, politik, dan ekonomi.",
+        "Faktor penghambat mobilitas sosial meliputi kemiskinan, diskriminasi, dan keterbatasan akses pendidikan."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-09",
+      "chapter": "IPS Tema 3: Kemajemukan Masyarakat, Konflik, dan Integrasi Sosial",
+      "summary": "Masyarakat Indonesia yang majemuk membutuhkan pengelolaan perbedaan secara konstruktif untuk mencegah konflik dan membangun integrasi sosial.",
+      "keyPoints": [
+        "Kemajemukan masyarakat Indonesia tampak pada keragaman agama, suku bangsa, budaya, bahasa, serta jenis pekerjaan.",
+        "Konflik sosial dapat disebabkan oleh perbedaan kepentingan, latar belakang budaya, kesenjangan ekonomi, dan perubahan sosial yang cepat.",
+        "Penanganan konflik (akomodasi) dilakukan melalui mediasi, arbitrase, konsiliasi, ajudikasi, dan kompromi.",
+        "Integrasi sosial adalah proses penyesuaian unsur-unsur yang berbeda dalam masyarakat sehingga menjadi satu kesatuan yang serasi melalui toleransi, asimilasi, dan akulturasi."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-10",
+      "chapter": "IPS Tema 4: Kolonialisme, Imperialisme, dan Pergerakan Nasional",
+      "summary": "Penjajahan bangsa Barat mendorong perlawanan kedaerahan hingga lahirnya kesadaran nasional untuk mencapai kemerdekaan Indonesia.",
+      "keyPoints": [
+        "Faktor pendorong penjelajahan samudra bangsa Barat adalah 3G: Gold (mencari kekayaan), Glory (kejayaan), dan Gospel (penyebaran agama), serta jatuhnya Konstantinopel tahun 1453.",
+        "Praktik kolonialisme di Indonesia antara lain monopoli rempah-rempah oleh VOC, kerja rodi pada masa Daendels, serta Tanam Paksa (Cultuurstelsel).",
+        "Politik Etis (Balas Budi) mencakup edukasi, irigasi, dan emigrasi yang secara tidak langsung melahirkan golongan terpelajar penggerak nasionalisme.",
+        "Organisasi pergerakan nasional meliputi Budi Utomo (1908), Sarekat Islam, Indische Partij, Perhimpunan Indonesia, dan PNI yang puncaknya terwujud pada Sumpah Pemuda 1928 dan Proklamasi 17 Agustus 1945."
+      ]
+    },
+    {
+      "topicId": "k8-ipas-11",
+      "chapter": "IPS Tema 5: Pembangunan Perekonomian dan Perdagangan",
+      "summary": "Pembangunan ekonomi Indonesia bertumpu pada perdagangan antardaerah, perdagangan internasional, serta pemerataan kesejahteraan penduduk.",
+      "keyPoints": [
+        "Perdagangan antardaerah terjadi karena perbedaan faktor produksi, keunggulan komparatif daerah, dan perbedaan tingkat harga barang.",
+        "Perdagangan internasional meliputi kegiatan ekspor (menjual barang/jasa ke luar negeri untuk memperoleh devisa) dan impor (membeli barang/jasa dari luar negeri).",
+        "Hukum permintaan menyatakan bila harga naik maka jumlah barang yang diminta turun; hukum penawaran menyatakan bila harga naik maka jumlah barang yang ditawarkan naik.",
+        "Dinamika kependudukan (kelahiran, kematian, migrasi) dan kualitas SDM (pendidikan dan kesehatan) sangat menentukan keberhasilan pembangunan ekonomi nasional."
+      ]
+    }
+  ]
+}

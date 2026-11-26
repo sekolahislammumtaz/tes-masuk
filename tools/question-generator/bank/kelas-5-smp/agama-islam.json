@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "subject": "AGAMA_ISLAM",
+  "questions": [
+    {
+      "id": "smp-pai-001",
+      "topicId": "k5-pai-01",
+      "difficulty": "mudah",
+      "questionText": "Surah Al-Ma'un merupakan surah ke-107 dalam Al-Qur'an. Arti kata Al-Ma'un adalah ...",
+      "options": {
+        "A": "Gajah yang besar",
+        "B": "Barang-barang yang berguna",
+        "C": "Nikmat yang banyak",
+        "D": "Pertolongan yang cepat"
+      },
+      "correctOption": "B",
+      "explanation": "Al-Ma'un berarti barang-barang yang berguna atau bantuan yang diperlukan oleh sesama manusia."
+    },
+    {
+      "id": "smp-pai-002",
+      "topicId": "k5-pai-01",
+      "difficulty": "mudah",
+      "questionText": "Berikut ini yang merupakan salah satu ciri pendusta agama menurut Surah Al-Ma'un adalah ...",
+      "options": {
+        "A": "Menghardik anak yatim",
+        "B": "Membayar zakat tepat waktu",
+        "C": "Menolong tetangga yang sakit",
+        "D": "Salat berjamaah di masjid"
+      },
+      "correctOption": "A",
+      "explanation": "Dalam QS. Al-Ma'un ayat 2 dijelaskan bahwa pendusta agama adalah orang yang menghardik atau menyia-nyiakan anak yatim."
+    },
+    {
+      "id": "smp-pai-003",
+      "topicId": "k5-pai-02",
+      "difficulty": "mudah",
+      "questionText": "Asmaul Husna Al-Qawiyyu memiliki arti bahwa Allah Swt. adalah Zat yang Maha ...",
+      "options": {
+        "A": "Pengasih",
+        "B": "Kuat",
+        "C": "Penyayang",
+        "D": "Mengetahui"
+      },
+      "correctOption": "B",
+      "explanation": "Al-Qawiyyu berarti Allah Maha Kuat; kekuatan-Nya tidak terbatas dan tidak ada satu pun yang dapat mengalahkan-Nya."
+    },
+    {
+      "id": "smp-pai-004",
+      "topicId": "k5-pai-02",
+      "difficulty": "mudah",
+      "questionText": "Setiap makhluk yang bernyawa pasti akan mengalami kematian pada waktu yang ditentukan oleh Allah Swt. Hal ini membuktikan sifat Allah yaitu ...",
+      "options": {
+        "A": "Al-Muhyi",
+        "B": "Al-Ba'its",
+        "C": "Al-Mumit",
+        "D": "Al-Qayyum"
+      },
+      "correctOption": "C",
+      "explanation": "Al-Mumit artinya Allah Maha Mematikan seluruh makhluk yang bernyawa."
+    },
+    {
+      "id": "smp-pai-005",
+      "topicId": "k5-pai-02",
+      "difficulty": "mudah",
+      "questionText": "Asmaul Husna Al-Ba'its artinya Allah Maha ...",
+      "options": {
+        "A": "Menghidupkan",
+        "B": "Mematikan",
+        "C": "Berdiri Sendiri",
+        "D": "Membangkitkan"
+      },
+      "correctOption": "D",
+      "explanation": "Al-Ba'its berarti Allah Maha Membangkitkan manusia dari alam kubur pada hari kiamat."
+    },
+    {
+      "id": "smp-pai-006",
+      "topicId": "k5-pai-03",
+      "difficulty": "mudah",
+      "questionText": "Allah Swt. menciptakan manusia sebagai khalifah di muka bumi. Tugas utama manusia sebagai khalifah adalah ...",
+      "options": {
+        "A": "Menguasai bumi sesuka hati",
+        "B": "Menjaga dan memakmurkan bumi",
+        "C": "Menebang hutan tanpa batas",
+        "D": "Mengabaikan kelestarian alam"
+      },
+      "correctOption": "B",
+      "explanation": "Sebagai khalifah di bumi, manusia bertugas menjaga, mengelola, dan memakmurkan bumi serta tidak berbuat kerusakan."
+    },
+    {
+      "id": "smp-pai-007",
+      "topicId": "k5-pai-03",
+      "difficulty": "mudah",
+      "questionText": "Ketika teman sekelas yang berbeda suku menyampaikan pendapat saat diskusi kelompok, sikap yang mencerminkan perilaku saling menghargai adalah ...",
+      "options": {
+        "A": "Memotong pembicaraannya sebelum selesai",
+        "B": "Mendengarkan pendapatnya dengan sopan",
+        "C": "Menertawakan logat bicaranya",
+        "D": "Memaksakan pendapat pribadi harus diterima"
+      },
+      "correctOption": "B",
+      "explanation": "Mendengarkan pendapat orang lain dengan sopan menunjukkan sikap saling menghargai perbedaan."
+    },
+    {
+      "id": "smp-pai-008",
+      "topicId": "k5-pai-04",
+      "difficulty": "mudah",
+      "questionText": "Zakat yang wajib ditunaikan oleh setiap Muslim yang mampu pada bulan Ramadan sebelum pelaksanaan salat Idul Fitri disebut ...",
+      "options": {
+        "A": "Zakat mal",
+        "B": "Zakat fitrah",
+        "C": "Infak",
+        "D": "Hadiah"
+      },
+      "correctOption": "B",
+      "explanation": "Zakat fitrah adalah zakat jiwa yang wajib dikeluarkan pada bulan Ramadan paling lambat sebelum salat Idul Fitri."
+    },
+    {
+      "id": "smp-pai-009",
+      "topicId": "k5-pai-04",
+      "difficulty": "mudah",
+      "questionText": "Orang yang bertugas mengumpulkan dan membagikan zakat kepada yang berhak disebut ...",
+      "options": {
+        "A": "Fakir",
+        "B": "Gharim",
+        "C": "Amil",
+        "D": "Ibnu sabil"
+      },
+      "correctOption": "C",
+      "explanation": "Amil adalah panitia atau petugas yang mengelola pengumpulan dan pendistribusian zakat."
+    },
+    {
+      "id": "smp-pai-010",
+      "topicId": "k5-pai-05",
+      "difficulty": "mudah",
+      "questionText": "Peristiwa pembebasan Kota Makkah oleh Nabi Muhammad saw. beserta kaum muslimin secara damai dikenal dengan nama ...",
+      "options": {
+        "A": "Perang Badar",
+        "B": "Fathu Makkah",
+        "C": "Peristiwa Hijrah",
+        "D": "Perang Uhud"
+      },
+      "correctOption": "B",
+      "explanation": "Fathu Makkah berarti penaklukan atau pembebasan Kota Makkah yang terjadi pada tahun 8 Hijriah."
+    },
+    {
+      "id": "smp-pai-011",
+      "topicId": "k5-pai-05",
+      "difficulty": "mudah",
+      "questionText": "Ibadah haji terakhir yang dilaksanakan Rasulullah saw. bersama ratusan ribu umat Islam pada tahun 10 Hijriah disebut ...",
+      "options": {
+        "A": "Haji Tamattu",
+        "B": "Haji Ifrad",
+        "C": "Haji Wada",
+        "D": "Haji Qiran"
+      },
+      "correctOption": "C",
+      "explanation": "Haji Wada artinya haji perpisahan karena menjadi ibadah haji pertama sekaligus terakhir bagi Nabi Muhammad saw."
+    },
+    {
+      "id": "smp-pai-012",
+      "topicId": "k5-pai-06",
+      "difficulty": "mudah",
+      "questionText": "Sikap menghargai dan menghormati keyakinan serta perbedaan orang lain demi menjaga kerukunan hidup disebut ...",
+      "options": {
+        "A": "Toleransi",
+        "B": "Takabur",
+        "C": "Hasad",
+        "D": "Riya'"
+      },
+      "correctOption": "A",
+      "explanation": "Toleransi (tasamuh) adalah sikap saling menghormati dan menghargai perbedaan untuk mewujudkan kehidupan yang damai."
+    },
+    {
+      "id": "smp-pai-013",
+      "topicId": "k5-pai-07",
+      "difficulty": "mudah",
+      "questionText": "Iman kepada Hari Akhir termasuk rukun iman yang ke-...",
+      "options": {
+        "A": "Tiga",
+        "B": "Empat",
+        "C": "Lima",
+        "D": "Enam"
+      },
+      "correctOption": "C",
+      "explanation": "Urutan rukun iman: (1) Allah, (2) Malaikat, (3) Kitab, (4) Rasul, (5) Hari Akhir, dan (6) Qada dan Qadar."
+    },
+    {
+      "id": "smp-pai-014",
+      "topicId": "k5-pai-07",
+      "difficulty": "mudah",
+      "questionText": "Peristiwa kematian seseorang atau terjadinya bencana alam seperti gunung meletus dan banjir merupakan contoh dari ...",
+      "options": {
+        "A": "Kiamat kubra",
+        "B": "Kiamat sugra",
+        "C": "Yaumul mizan",
+        "D": "Yaumul ba'ats"
+      },
+      "correctOption": "B",
+      "explanation": "Kiamat sugra (kiamat kecil) adalah berakhirnya kehidupan sebagian makhluk, misalnya kematian dan bencana alam."
+    },
+    {
+      "id": "smp-pai-015",
+      "topicId": "k5-pai-08",
+      "difficulty": "mudah",
+      "questionText": "Salah satu rukun puasa yang menentukan sah tidaknya ibadah puasa seseorang adalah ...",
+      "options": {
+        "A": "Makan sahur sebelum subuh",
+        "B": "Menyegerakan berbuka puasa",
+        "C": "Membaca niat berpuasa",
+        "D": "Salat tarawih berjamaah"
+      },
+      "correctOption": "C",
+      "explanation": "Rukun puasa ada dua, yaitu niat dan menahan diri dari segala hal yang membatalkan puasa dari terbit fajar hingga terbenam matahari. Sahur dan menyegerakan berbuka adalah sunah puasa."
+    },
+    {
+      "id": "smp-pai-016",
+      "topicId": "k5-pai-08",
+      "difficulty": "mudah",
+      "questionText": "Puasa sunah yang dilaksanakan setiap tanggal 9 Zulhijah bagi umat Islam yang tidak sedang menunaikan ibadah haji adalah ...",
+      "options": {
+        "A": "Puasa Syawal",
+        "B": "Puasa Arafah",
+        "C": "Puasa Asyura",
+        "D": "Puasa Daud"
+      },
+      "correctOption": "B",
+      "explanation": "Puasa Arafah dilaksanakan pada tanggal 9 Zulhijah bertepatan dengan waktu jemaah haji wukuf di Padang Arafah."
+    },
+    {
+      "id": "smp-pai-017",
+      "topicId": "k5-pai-09",
+      "difficulty": "mudah",
+      "questionText": "Ibadah haji merupakan rukun Islam kelima yang diwajibkan bagi umat Islam yang ...",
+      "options": {
+        "A": "Sudah lanjut usia saja",
+        "B": "Mampu secara fisik, biaya, dan keamanan",
+        "C": "Tinggal di sekitar Kota Makkah saja",
+        "D": "Memiliki jabatan tinggi di pemerintahan"
+      },
+      "correctOption": "B",
+      "explanation": "Ibadah haji wajib dilaksanakan sekali seumur hidup bagi Muslim yang mukalaf dan mampu (istitha'ah)."
+    },
+    {
+      "id": "smp-pai-018",
+      "topicId": "k5-pai-09",
+      "difficulty": "mudah",
+      "questionText": "Hewan berikut ini yang sah dijadikan hewan kurban pada Hari Raya Idul Adha adalah ...",
+      "options": {
+        "A": "Ayam dan itik",
+        "B": "Kuda dan kelinci",
+        "C": "Sapi dan kambing",
+        "D": "Rusa dan kijang"
+      },
+      "correctOption": "C",
+      "explanation": "Hewan kurban harus berupa hewan ternak (bahimatul an'am), yaitu unta, sapi/kerbau, serta kambing/domba yang memenuhi syarat umur dan sehat."
+    },
+    {
+      "id": "smp-pai-019",
+      "topicId": "k5-pai-10",
+      "difficulty": "mudah",
+      "questionText": "Sahabat yang diangkat menjadi khalifah pertama setelah wafatnya Rasulullah saw. adalah ...",
+      "options": {
+        "A": "Umar bin Khattab",
+        "B": "Abu Bakar Ash-Shiddiq",
+        "C": "Utsman bin Affan",
+        "D": "Ali bin Abi Thalib"
+      },
+      "correctOption": "B",
+      "explanation": "Abu Bakar Ash-Shiddiq adalah khalifah pertama dari empat Khulafaur Rasyidin (11-13 H)."
+    },
+    {
+      "id": "smp-pai-020",
+      "topicId": "k5-pai-10",
+      "difficulty": "mudah",
+      "questionText": "Khalifah Umar bin Khattab mendapatkan gelar Al-Faruq karena beliau memiliki sifat tegas dalam ...",
+      "options": {
+        "A": "Membedakan antara yang hak dan yang batil",
+        "B": "Mengumpulkan harta kekayaan negara",
+        "C": "Memimpin pelayaran armada laut",
+        "D": "Menulis syair-syair indah"
+      },
+      "correctOption": "A",
+      "explanation": "Al-Faruq berarti sang pembeda, yakni pembeda antara kebenaran (hak) dan kebatilan."
+    },
+    {
+      "id": "smp-pai-021",
+      "topicId": "k5-pai-01",
+      "difficulty": "menengah",
+      "questionText": "Dalam QS. Al-Ma'un ayat 4-6 disebutkan celaka bagi orang yang salat tetapi lalai dan berbuat riya'. Perilaku riya' dalam beribadah berarti ...",
+      "options": {
+        "A": "Melaksanakan salat di awal waktu dengan khusyuk",
+        "B": "Beribadah atau beramal dengan niat ingin dipuji manusia",
+        "C": "Menunda pelaksanaan salat karena sedang sakit berat",
+        "D": "Membantu fakir miskin secara diam-diam tanpa diketahui"
+      },
+      "correctOption": "B",
+      "explanation": "Riya' adalah memperlihatkan amal ibadah kepada orang lain agar mendapat pujian, bukan semata-mata mengharap rida Allah Swt."
+    },
+    {
+      "id": "smp-pai-022",
+      "topicId": "k5-pai-01",
+      "difficulty": "menengah",
+      "questionText": "Rasulullah saw. mengibaratkan kedekatan beliau di surga dengan orang yang menyantuni anak yatim bagaikan dua jari yang berdekatan, yaitu jari ...",
+      "options": {
+        "A": "Ibu jari dan jari kelingking",
+        "B": "Jari telunjuk dan jari tengah",
+        "C": "Jari manis dan jari kelingking",
+        "D": "Ibu jari dan jari telunjuk"
+      },
+      "correctOption": "B",
+      "explanation": "Dalam hadis riwayat Bukhari, Rasulullah saw. merapatkan jari telunjuk dan jari tengah sebagai perumpamaan kedekatan beliau di surga dengan pemelihara anak yatim."
+    },
+    {
+      "id": "smp-pai-023",
+      "topicId": "k5-pai-02",
+      "difficulty": "menengah",
+      "questionText": "Budi menyiapkan buku pelajaran, merapikan tempat tidur, dan mencuci sepatunya sendiri tanpa merepotkan orang tuanya. Perilaku Budi meneladani Asmaul Husna ...",
+      "options": {
+        "A": "Al-Mumit",
+        "B": "Al-Ba'its",
+        "C": "Al-Qayyum",
+        "D": "Al-Muhyi"
+      },
+      "correctOption": "C",
+      "explanation": "Al-Qayyum berarti Allah Maha Berdiri Sendiri. Meneladaninya berarti melatih sikap mandiri dan tidak bergantung kepada orang lain selama mampu melakukan sendiri."
+    },
+    {
+      "id": "smp-pai-024",
+      "topicId": "k5-pai-02",
+      "difficulty": "menengah",
+      "questionText": "Tanah yang kering kerontang tiba-tiba ditumbuhi tanaman hijau yang subur setelah turun hujan lebat. Peristiwa tersebut merupakan bukti kekuasaan Allah Swt. melalui sifat ...",
+      "options": {
+        "A": "Al-Muhyi",
+        "B": "Al-Mumit",
+        "C": "Al-Qawiyyu",
+        "D": "Al-Qayyum"
+      },
+      "correctOption": "A",
+      "explanation": "Al-Muhyi artinya Allah Maha Menghidupkan, termasuk menghidupkan kembali tanah yang tandus dengan tumbuhnya pepohonan."
+    },
+    {
+      "id": "smp-pai-025",
+      "topicId": "k5-pai-03",
+      "difficulty": "menengah",
+      "questionText": "Menurut QS. Al-Hujurat ayat 13, Allah Swt. menciptakan manusia berbangsa-bangsa dan bersuku-suku dengan tujuan agar mereka ...",
+      "options": {
+        "A": "Saling bersaing menunjukkan keunggulan suku masing-masing",
+        "B": "Saling mengenal dan menjalin kerja sama dalam kebaikan",
+        "C": "Hidup terpisah sesuai kelompok budayanya sendiri",
+        "D": "Menyamakan seluruh bahasa dan adat istiadat di dunia"
+      },
+      "correctOption": "B",
+      "explanation": "QS. Al-Hujurat: 13 menegaskan bahwa keberagaman bangsa dan suku bertujuan agar manusia saling mengenal (lita'arafu), sedangkan yang paling mulia di sisi Allah adalah yang paling bertakwa."
+    },
+    {
+      "id": "smp-pai-026",
+      "topicId": "k5-pai-04",
+      "difficulty": "menengah",
+      "questionText": "Pak Hasan memiliki keluarga yang terdiri atas dirinya, istri, dan tiga orang anak. Jika besaran zakat fitrah per jiwa adalah 2,5 kg beras, total beras yang harus dikeluarkan Pak Hasan untuk zakat fitrah keluarganya adalah ...",
+      "options": {
+        "A": "7,5 kg",
+        "B": "10 kg",
+        "C": "12,5 kg",
+        "D": "15 kg"
+      },
+      "correctOption": "C",
+      "explanation": "Jumlah anggota keluarga yang ditanggung adalah 5 orang (Pak Hasan, istri, dan 3 anak). Total zakat fitrah = 5 x 2,5 kg = 12,5 kg beras."
+    },
+    {
+      "id": "smp-pai-027",
+      "topicId": "k5-pai-04",
+      "difficulty": "menengah",
+      "questionText": "Perbedaan utama antara sedekah dan infak dalam ajaran Islam terletak pada ...",
+      "options": {
+        "A": "Infak bersifat wajib tahunan sedangkan sedekah hanya saat Idul Fitri",
+        "B": "Infak berupa harta benda sedangkan sedekah mencakup harta maupun kebaikan nonmateri",
+        "C": "Sedekah hanya diberikan kepada kerabat dekat sedangkan infak kepada pengurus masjid",
+        "D": "Sedekah memiliki batas nisab tertentu sedangkan infak tidak memiliki batas"
+      },
+      "correctOption": "B",
+      "explanation": "Infak selalu berkaitan dengan pengeluaran harta (materi), sedangkan sedekah maknanya lebih luas meliputi pemberian materi maupun perbuatan baik nonmateri seperti senyuman dan bantuan tenaga."
+    },
+    {
+      "id": "smp-pai-028",
+      "topicId": "k5-pai-04",
+      "difficulty": "menengah",
+      "questionText": "Aisyah memberikan kotak pensil kepada adiknya karena sang adik berhasil meraih juara kelas. Pemberian Aisyah tersebut termasuk kategori ...",
+      "options": {
+        "A": "Zakat mal",
+        "B": "Zakat fitrah",
+        "C": "Hadiah",
+        "D": "Ghanimah"
+      },
+      "correctOption": "C",
+      "explanation": "Hadiah adalah pemberian sukarela sebagai bentuk apresiasi, penghargaan, atau ungkapan kasih sayang atas prestasi maupun peristiwa baik."
+    },
+    {
+      "id": "smp-pai-029",
+      "topicId": "k5-pai-05",
+      "difficulty": "menengah",
+      "questionText": "Faktor utama yang menyebabkan terjadinya peristiwa Fathu Makkah pada tahun 8 Hijriah adalah ...",
+      "options": {
+        "A": "Kaum kafir Quraisy menolak menerima utusan dakwah dari Habasyah",
+        "B": "Kaum kafir Quraisy melanggar isi Perjanjian Hudaibiyah dengan membantu penyerangan terhadap Bani Khuza'ah",
+        "C": "Penduduk Madinah kekurangan bahan pangan akibat kemarau panjang",
+        "D": "Kaum muslimin ingin merebut kembali harta dagangan dari Syam"
+      },
+      "correctOption": "B",
+      "explanation": "Fathu Makkah dipicu pelanggaran Perjanjian Hudaibiyah oleh kaum Quraisy yang membantu Bani Bakr menyerang Bani Khuza'ah (sekutu kaum muslimin)."
+    },
+    {
+      "id": "smp-pai-030",
+      "topicId": "k5-pai-05",
+      "difficulty": "menengah",
+      "questionText": "Sikap keteladanan paling menonjol yang ditunjukkan Rasulullah saw. terhadap penduduk Makkah saat peristiwa Fathu Makkah adalah ...",
+      "options": {
+        "A": "Membalas semua perlakuan buruk kaum Quraisy di masa lalu",
+        "B": "Memaafkan penduduk Makkah dan memberi jaminan keamanan",
+        "C": "Mengusir seluruh penduduk asli keluar dari Kota Makkah",
+        "D": "Menahan para pemimpin Quraisy di penjara Madinah"
+      },
+      "correctOption": "B",
+      "explanation": "Rasulullah saw. memberikan amnesti umum dan memaafkan penduduk Makkah dengan ucapan terkenal bahwa mereka bebas dan tidak ada pembalasan dendam."
+    },
+    {
+      "id": "smp-pai-031",
+      "topicId": "k5-pai-06",
+      "difficulty": "menengah",
+      "questionText": "Pernyataan berikut yang paling tepat mencerminkan makna ukhuwah wathaniyah adalah ...",
+      "options": {
+        "A": "Membantu saudara seiman yang tertimpa musibah di negara lain",
+        "B": "Bekerja bakti membersihkan selokan bersama seluruh warga kampung tanpa membedakan agama",
+        "C": "Mengirim bantuan kemanusiaan untuk korban perang di belahan dunia lain",
+        "D": "Mengajak teman sesama Muslim untuk salat berjamaah di musala sekolah"
+      },
+      "correctOption": "B",
+      "explanation": "Ukhuwah wathaniyah adalah persaudaraan sebangsa dan setanah air meskipun berbeda suku atau agama."
+    },
+    {
+      "id": "smp-pai-032",
+      "topicId": "k5-pai-07",
+      "difficulty": "menengah",
+      "questionText": "Pada Hari Akhir kelak, seluruh manusia dibangkitkan dari alam kubur lalu dikumpulkan di sebuah tempat yang sangat luas untuk menunggu perhitungan amal. Hari berkumpulnya manusia tersebut dinamakan ...",
+      "options": {
+        "A": "Yaumul Ba'ats",
+        "B": "Yaumul Mahsyar",
+        "C": "Yaumul Mizan",
+        "D": "Yaumul Jaza"
+      },
+      "correctOption": "B",
+      "explanation": "Yaumul Mahsyar adalah hari berkumpulnya seluruh manusia di Padang Mahsyar setelah dibangkitkan dari kubur."
+    },
+    {
+      "id": "smp-pai-033",
+      "topicId": "k5-pai-07",
+      "difficulty": "menengah",
+      "questionText": "Hikmah terbesar bagi seorang pelajar yang mengimani datangnya Hari Akhir dalam kehidupan sehari-hari adalah ...",
+      "options": {
+        "A": "Menjadi takut untuk belajar dan bermain bersama teman",
+        "B": "Senantiasa berhati-hati dalam bertindak dan rajin berbuat kebaikan",
+        "C": "Hanya beribadah di masjid dan meninggalkan tugas sekolah",
+        "D": "Berusaha mencari tahu kapan tepatnya hari kiamat terjadi"
+      },
+      "correctOption": "B",
+      "explanation": "Iman kepada Hari Akhir mendorong seseorang bersikap tanggung jawab, jujur, dan gemar beramal saleh karena setiap perbuatan akan dimintai pertanggungjawaban."
+    },
+    {
+      "id": "smp-pai-034",
+      "topicId": "k5-pai-08",
+      "difficulty": "menengah",
+      "questionText": "Hal berikut ini yang membatalkan ibadah puasa seseorang jika dilakukan dengan sengaja adalah ...",
+      "options": {
+        "A": "Berkumur saat berwudu tanpa menelan air",
+        "B": "Tidur di siang hari karena kelelahan",
+        "C": "Makan dan minum pada siang hari dengan sadar",
+        "D": "Mandi untuk menyegarkan badan saat cuaca panas"
+      },
+      "correctOption": "C",
+      "explanation": "Makan dan minum dengan sengaja di siang hari membatalkan puasa, sedangkan tidur, mandi, dan berkumur wudu tanpa tertelan tidak membatalkan puasa."
+    },
+    {
+      "id": "smp-pai-035",
+      "topicId": "k5-pai-08",
+      "difficulty": "menengah",
+      "questionText": "Ketika Ahmad lupa bahwa dirinya sedang berpuasa, ia meminum segelas air putih lalu baru teringat setelah selesai minum. Hukum puasa Ahmad adalah ...",
+      "options": {
+        "A": "Batal dan wajib segera makan lagi sampai magrib",
+        "B": "Batal dan harus menggantinya dengan puasa dua bulan berturut-turut",
+        "C": "Tetap sah dan hendaknya segera menghentikan minum lalu melanjutkan puasa",
+        "D": "Tetap sah tetapi harus membayar fidyah kepada fakir miskin"
+      },
+      "correctOption": "C",
+      "explanation": "Makan atau minum karena benar-benar lupa tidak membatalkan puasa; begitu teringat harus segera dihentikan dan puasanya tetap sah dilanjutkan hingga magrib."
+    },
+    {
+      "id": "smp-pai-036",
+      "topicId": "k5-pai-09",
+      "difficulty": "menengah",
+      "questionText": "Dalam rangkaian rukun haji, ibadah berlari-lari kecil sebanyak tujuh kali antara Bukit Shafa dan Bukit Marwah disebut ...",
+      "options": {
+        "A": "Wukuf",
+        "B": "Tawaf",
+        "C": "Sa'i",
+        "D": "Tahallul"
+      },
+      "correctOption": "C",
+      "explanation": "Sa'i adalah berjalan atau berlari-lari kecil antara Bukit Shafa dan Marwah sebanyak 7 kali perjalanan untuk meneladani ikhtiar Siti Hajar."
+    },
+    {
+      "id": "smp-pai-037",
+      "topicId": "k5-pai-09",
+      "difficulty": "menengah",
+      "questionText": "Waktu penyembelihan hewan kurban yang sah menurut syariat Islam berlangsung sejak selesai salat Idul Adha tanggal 10 Zulhijah hingga terbenam matahari pada tanggal ...",
+      "options": {
+        "A": "11 Zulhijah",
+        "B": "12 Zulhijah",
+        "C": "13 Zulhijah",
+        "D": "15 Zulhijah"
+      },
+      "correctOption": "C",
+      "explanation": "Penyembelihan hewan kurban dilakukan pada Hari Nahar (10 Zulhijah) dan tiga hari Tasyrik (11, 12, dan 13 Zulhijah)."
+    },
+    {
+      "id": "smp-pai-038",
+      "topicId": "k5-pai-10",
+      "difficulty": "menengah",
+      "questionText": "Atas usulan Umar bin Khattab setelah banyaknya penghafal Al-Qur'an yang gugur dalam Perang Yamamah, Khalifah Abu Bakar Ash-Shiddiq menugaskan Zaid bin Tsabit untuk ...",
+      "options": {
+        "A": "Menerjemahkan Al-Qur'an ke dalam bahasa Persia",
+        "B": "Mengumpulkan lembaran-lembaran ayat Al-Qur'an dalam satu kumpulan",
+        "C": "Membangun armada angkatan laut di Laut Mediterania",
+        "D": "Menetapkan awal tahun baru Hijriah"
+      },
+      "correctOption": "B",
+      "explanation": "Khalifah Abu Bakar membentuk tim yang dipimpin Zaid bin Tsabit untuk mengumpulkan dan menuliskan kembali lembaran Al-Qur'an agar tetap terjaga."
+    },
+    {
+      "id": "smp-pai-039",
+      "topicId": "k5-pai-10",
+      "difficulty": "menengah",
+      "questionText": "Salah satu jasa besar Khalifah Utsman bin Affan bagi umat Islam di seluruh dunia hingga saat ini adalah ...",
+      "options": {
+        "A": "Menyalin dan menyeragamkan penulisan mushaf Al-Qur'an standar",
+        "B": "Menyusun sistem penanggalan Hijriah berdasarkan hijrah Nabi",
+        "C": "Memindahkan ibu kota kekhalifahan dari Madinah ke Kufah",
+        "D": "Memerangi golongan nabi palsu di Jazirah Arab"
+      },
+      "correctOption": "A",
+      "explanation": "Khalifah Utsman bin Affan membentuk panitia penulisan ulang Al-Qur'an untuk menyeragamkan bacaan dan tulisan yang dikenal sebagai Mushaf Utsmani."
+    },
+    {
+      "id": "smp-pai-040",
+      "topicId": "k5-pai-10",
+      "difficulty": "menengah",
+      "questionText": "Khalifah Ali bin Abi Thalib dikenal sebagai sosok yang sangat mencintai ilmu pengetahuan sehingga mendapat julukan Babul Ilmi. Salah satu kebijakan beliau di bidang ilmu bahasa adalah ...",
+      "options": {
+        "A": "Mewajibkan seluruh rakyat menghafal kitab sejarah",
+        "B": "Menugaskan Abul Aswad ad-Du'ali menyusun kaidah dasar ilmu nahwu bahasa Arab",
+        "C": "Membangun perpustakaan Baitul Hikmah di Baghdad",
+        "D": "Menulis kamus bahasa Suryani dan Yunani"
+      },
+      "correctOption": "B",
+      "explanation": "Khalifah Ali bin Abi Thalib memerintahkan Abul Aswad ad-Du'ali menyusun pokok-pokok ilmu nahwu (tata bahasa Arab) agar bacaan Al-Qur'an tidak keliru."
+    }
+  ]
+}

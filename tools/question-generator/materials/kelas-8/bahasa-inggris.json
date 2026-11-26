@@ -1,0 +1,80 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "BAHASA_INGGRIS",
+  "subjectLabel": "Bahasa Inggris",
+  "sources": [
+    {
+      "title": "English for Nusantara untuk SMP/MTs Kelas VIII (Kurikulum Merdeka, Kemdikbudristek)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k8-ing-01",
+      "chapter": "Unit 1: Classroom Language, Checking Understanding, and Complimenting",
+      "summary": "Menggunakan ungkapan interaksi di kelas (meminta perhatian, mengecek pemahaman, meminta izin) serta memberikan dan merespons pujian secara santun.",
+      "keyPoints": [
+        "Getting attention (meminta perhatian): 'Excuse me', 'Attention, please!', 'Listen to me, please.'",
+        "Checking understanding (mengecek pemahaman): 'Do you understand?', 'Is it clear?', 'Any questions?'. Respons paham: 'Yes, I understand.' / 'Got it.' Tidak paham: 'I'm sorry, I don't understand.'",
+        "Asking permission (meminta izin): 'May I go to the restroom?', 'Could I borrow your dictionary?'",
+        "Complimenting (memuji): 'What a great presentation!', 'You did a fantastic job!', 'Your poster looks amazing!' Respons: 'Thank you.' / 'I'm glad you like it.'"
+      ]
+    },
+    {
+      "topicId": "k8-ing-02",
+      "chapter": "Chapter 1: Celebrating Independence Day - Recount Text & Simple Past Tense",
+      "summary": "Memahami struktur dan unsur kebahasaan teks recount (pengalaman pribadi di masa lampau) menggunakan Simple Past Tense kata kerja beraturan dan tidak beraturan.",
+      "keyPoints": [
+        "Struktur Recount Text: Orientation (siapa, kapan, di mana), Events (urutan kejadian), Reorientation (penutup/kesan).",
+        "Simple Past Tense verbal: Subject + V2 (kalimat positif); Subject + did not + V1 (negatif); Did + Subject + V1? (tanya).",
+        "Simple Past Tense nominal: Subject + was/were + adjective/noun/adverb ('I/He/She/It was', 'You/We/They were').",
+        "Regular verbs (+ -ed/-d): joined, cheered, celebrated, watched. Irregular verbs: win -> won, go -> went, take -> took, feel -> felt, eat -> ate, see -> saw.",
+        "Time connectives: first, then, next, after that, finally."
+      ]
+    },
+    {
+      "topicId": "k8-ing-03",
+      "chapter": "Chapter 2: Kindness Begins with Me - Narrative Text & Past Continuous Tense",
+      "summary": "Menganalisis cerita naratif (fabel/dongeng/cerita inspiratif) termasuk pesan moralnya serta penggunaan Past Continuous Tense dengan 'when' dan 'while'.",
+      "keyPoints": [
+        "Struktur Narrative Text: Orientation (pengenalan tokoh dan latar), Complication (munculnya masalah/konflik), Resolution (penyelesaian masalah), dan Moral Value (pesan moral).",
+        "Past Continuous Tense: Subject + was/were + Verb-ing untuk menyatakan aktivitas yang sedang berlangsung di masa lampau.",
+        "Kombinasi Past Continuous + Simple Past: 'while' diikuti aktivitas berdurasi panjang (was/were + V-ing), sedangkan 'when' sering diikuti kejadian singkat yang menyela (V2). Contoh: 'While the rabbit was sleeping, the tortoise walked past him.' / 'I was reading when the phone rang.'"
+      ]
+    },
+    {
+      "topicId": "k8-ing-04",
+      "chapter": "Chapter 3: Love Our World - Asking/Giving Opinion and Environmental Issues",
+      "summary": "Menyatakan pendapat, persetujuan, dan ketidaksetujuan terkait isu pelestarian lingkungan seperti pengelolaan sampah, hemat air, dan hemat energi.",
+      "keyPoints": [
+        "Asking for opinion: 'What do you think about...?', 'How do you feel about...?'",
+        "Giving opinion: 'In my opinion, ...', 'I think ...', 'From my point of view, ...'",
+        "Agreeing & Disagreeing: 'I agree with you.', 'That's a good point.' vs 'I disagree.', 'I don't think so.'",
+        "Kosakata lingkungan: save water (hemat air), turn off the faucet/lights (matikan keran/lampu), recycle (daur ulang), reduce plastic waste (kurangi sampah plastik), sort the trash (pilah sampah)."
+      ]
+    },
+    {
+      "topicId": "k8-ing-05",
+      "chapter": "Chapter 4: No Littering - Procedure Text, Imperatives, Prohibitions, and Notices",
+      "summary": "Memahami teks prosedur (langkah melakukan atau membuat sesuatu), kalimat perintah (imperative), larangan (prohibition), serta rambu/poster informasi (notice/caution).",
+      "keyPoints": [
+        "Struktur Procedure Text: Goal/Aim (tujuan), Materials/Ingredients (bahan/alat, jika ada), Steps/Methods (langkah-langkah).",
+        "Imperative sentence (perintah): dimulai dengan Verb 1 tanpa subjek ('Wash your hands', 'Pour the water').",
+        "Prohibition (larangan): 'Don't + V1' ('Don't throw trash here!'), 'No + V-ing' ('No littering', 'No smoking'), 'Do not step on the grass'.",
+        "Memahami maksud Notice/Poster: menentukan tempat rambu berada, siapa sasarannya, dan tindakan apa yang harus/tidak boleh dilakukan."
+      ]
+    },
+    {
+      "topicId": "k8-ing-06",
+      "chapter": "Chapter 5: Embrace Yourself - Descriptive Text, Degrees of Comparison, and Conjunctions",
+      "summary": "Memahami teks deskriptif tentang orang/benda/tempat, menggunakan tingkat perbandingan (positive, comparative, superlative) termasuk kata sifat panjang, serta kata hubung (conjunctions).",
+      "keyPoints": [
+        "Struktur Descriptive Text: Identification (pengenalan objek) dan Description (ciri fisik, sifat, kebiasaan).",
+        "Degrees of Comparison: Positive (as + adj + as); Comparative untuk kata sifat pendek (adj + -er + than) dan kata sifat panjang (more + adj + than); Superlative (the + adj + -est / the most + adj). Bentuk tak beraturan: good-better-best, bad-worse-worst.",
+        "Conjunctions: and (penambahan), but (pertentangan), or (pilihan), so (akibat), because (sebab/alasan), although/even though (meskipun)."
+      ]
+    }
+  ]
+}

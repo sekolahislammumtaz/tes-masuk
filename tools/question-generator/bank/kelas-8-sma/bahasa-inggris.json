@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "subject": "BAHASA_INGGRIS",
+  "questions": [
+    {
+      "id": "sma-ing-001",
+      "topicId": "k8-ing-01",
+      "difficulty": "mudah",
+      "questionText": "Read the dialogue:\nTeacher: \"Class, ...! We are going to discuss our Independence Day project.\"\nStudents: \"Yes, Ma'am.\"\nWhich expression best fits the blank to get the students' attention?",
+      "options": {
+        "A": "Congratulations",
+        "B": "Attention, please",
+        "C": "You are welcome",
+        "D": "See you tomorrow"
+      },
+      "correctOption": "B",
+      "explanation": "Ungkapan untuk meminta perhatian kelas adalah 'Attention, please'."
+    },
+    {
+      "id": "sma-ing-002",
+      "topicId": "k8-ing-01",
+      "difficulty": "mudah",
+      "questionText": "Read the dialogue:\nDina: \"Your science poster looks very neat and colorful!\"\nRama: \"... I spent two days designing it.\"\nWhat is the best response for Rama?",
+      "options": {
+        "A": "I don't understand.",
+        "B": "Never mind, it's broken.",
+        "C": "Thank you, I'm glad you like it.",
+        "D": "Excuse me, may I leave?"
+      },
+      "correctOption": "C",
+      "explanation": "Pujian ('Your science poster looks very neat and colorful!') selayaknya direspons dengan ucapan terima kasih seperti 'Thank you, I'm glad you like it.'"
+    },
+    {
+      "id": "sma-ing-003",
+      "topicId": "k8-ing-01",
+      "difficulty": "mudah",
+      "questionText": "Read the dialogue:\nMr. Hadi: \"Put the verb into its past form before making the sentence. ...?\"\nBima: \"Yes, Sir. It's very clear.\"\nWhat did Mr. Hadi probably say?",
+      "options": {
+        "A": "Do you understand",
+        "B": "What time is it",
+        "C": "How old are you",
+        "D": "Where do you live"
+      },
+      "correctOption": "A",
+      "explanation": "Respons Bima 'Yes, Sir. It's very clear' menunjukkan bahwa guru baru saja mengecek pemahaman siswa dengan bertanya 'Do you understand?'."
+    },
+    {
+      "id": "sma-ing-004",
+      "topicId": "k8-ing-02",
+      "difficulty": "mudah",
+      "questionText": "Last week, our class ... a sack race to celebrate August 17th at the school field.",
+      "options": {
+        "A": "join",
+        "B": "joins",
+        "C": "joined",
+        "D": "joining"
+      },
+      "correctOption": "C",
+      "explanation": "Keterangan waktu 'Last week' menunjukkan Simple Past Tense, sehingga kata kerja beraturan 'join' menjadi bentuk V2 'joined'."
+    },
+    {
+      "id": "sma-ing-005",
+      "topicId": "k8-ing-02",
+      "difficulty": "mudah",
+      "questionText": "Galang ... the tug-of-war competition because his team pulled the rope together.",
+      "options": {
+        "A": "win",
+        "B": "won",
+        "C": "wins",
+        "D": "winning"
+      },
+      "correctOption": "B",
+      "explanation": "Kalimat menceritakan peristiwa lampau ('pulled'), dan bentuk lampau (V2) dari kata kerja tak beraturan 'win' adalah 'won'."
+    },
+    {
+      "id": "sma-ing-006",
+      "topicId": "k8-ing-02",
+      "difficulty": "mudah",
+      "questionText": "Read the sentence:\n\"Nadia ... at the library yesterday afternoon because she was sick at home.\"\nWhich negative verb form is correct?",
+      "options": {
+        "A": "was not",
+        "B": "were not",
+        "C": "did not",
+        "D": "is not"
+      },
+      "correctOption": "A",
+      "explanation": "Karena tidak ada kata kerja utama (diikuti keterangan tempat 'at the library') dan subjeknya tunggal ('Nadia') di waktu lampau ('yesterday'), bentuk negatifnya memakai 'was not'."
+    },
+    {
+      "id": "sma-ing-007",
+      "topicId": "k8-ing-02",
+      "difficulty": "mudah",
+      "questionText": "In a recount text, the first paragraph that tells who was involved, when it happened, and where it took place is called ...",
+      "options": {
+        "A": "Complication",
+        "B": "Resolution",
+        "C": "Orientation",
+        "D": "Reorientation"
+      },
+      "correctOption": "C",
+      "explanation": "Bagian pembuka Recount Text yang mengenalkan tokoh, waktu, dan tempat kejadian disebut 'Orientation'."
+    },
+    {
+      "id": "sma-ing-008",
+      "topicId": "k8-ing-03",
+      "difficulty": "mudah",
+      "questionText": "Read the story excerpt:\n\"Once upon a time, a proud hare laughed at a slow tortoise. The tortoise challenged him to a race. At first, the hare ran fast, but he fell asleep under a tree. Meanwhile, the tortoise kept walking steadily and crossed the finish line first.\"\nWhat is the moral value of the story?",
+      "options": {
+        "A": "Never boast and underestimate others.",
+        "B": "Always sleep during a competition.",
+        "C": "Running fast is useless in any race.",
+        "D": "Tortoises are faster than hares."
+      },
+      "correctOption": "A",
+      "explanation": "Pesan moral fabel kelinci dan kura-kura adalah jangan sombong dan meremehkan orang lain ('Never boast and underestimate others')."
+    },
+    {
+      "id": "sma-ing-009",
+      "topicId": "k8-ing-03",
+      "difficulty": "mudah",
+      "questionText": "At 8 p.m. last night, the students ... their group project together.",
+      "options": {
+        "A": "is discussing",
+        "B": "are discussing",
+        "C": "was discussing",
+        "D": "were discussing"
+      },
+      "correctOption": "D",
+      "explanation": "Keterangan waktu spesifik di masa lampau ('At 8 p.m. last night') memakai Past Continuous Tense. Subjek jamak 'the students' berpasangan dengan 'were discussing'."
+    },
+    {
+      "id": "sma-ing-010",
+      "topicId": "k8-ing-03",
+      "difficulty": "mudah",
+      "questionText": "Which part of a narrative text shows how the characters solve the main problem?",
+      "options": {
+        "A": "Orientation",
+        "B": "Resolution",
+        "C": "Identification",
+        "D": "Goal"
+      },
+      "correctOption": "B",
+      "explanation": "Dalam struktur Narrative Text, bagian penyelesaian masalah disebut 'Resolution'."
+    },
+    {
+      "id": "sma-ing-011",
+      "topicId": "k8-ing-04",
+      "difficulty": "mudah",
+      "questionText": "Read the dialogue:\nSinta: \"What do you think about bringing our own tumbler to school?\"\nRafi: \"... It helps reduce plastic bottle waste.\"\nWhich expression shows Rafi's opinion and agreement?",
+      "options": {
+        "A": "I think it is a great idea.",
+        "B": "I disagree with your plan.",
+        "C": "I don't know where the tumbler is.",
+        "D": "Please throw the bottle away."
+      },
+      "correctOption": "A",
+      "explanation": "Kalimat lanjutan Rafi mendukung ide tersebut ('It helps reduce plastic bottle waste'), sehingga respons yang tepat adalah 'I think it is a great idea.'"
+    },
+    {
+      "id": "sma-ing-012",
+      "topicId": "k8-ing-04",
+      "difficulty": "mudah",
+      "questionText": "To save electricity at home, we should ... the lights when we leave a room.",
+      "options": {
+        "A": "turn on",
+        "B": "turn off",
+        "C": "break down",
+        "D": "look after"
+      },
+      "correctOption": "B",
+      "explanation": "Untuk menghemat listrik, kita harus mematikan lampu ('turn off the lights') saat meninggalkan ruangan."
+    },
+    {
+      "id": "sma-ing-013",
+      "topicId": "k8-ing-04",
+      "difficulty": "mudah",
+      "questionText": "Plastic bottles, cardboard boxes, and tin cans can be processed into new useful products. This activity is called ...",
+      "options": {
+        "A": "polluting",
+        "B": "littering",
+        "C": "recycling",
+        "D": "wasting"
+      },
+      "correctOption": "C",
+      "explanation": "Mengolah kembali barang bekas menjadi produk baru yang berguna disebut daur ulang ('recycling')."
+    },
+    {
+      "id": "sma-ing-014",
+      "topicId": "k8-ing-05",
+      "difficulty": "mudah",
+      "questionText": "Read the notice:\n\"NO LITTERING. USE THE TRASH BIN PROVIDED.\"\nWhat does the notice mean?",
+      "options": {
+        "A": "Students are allowed to drop trash anywhere.",
+        "B": "People must not throw garbage carelessly.",
+        "C": "Nobody is allowed to use the trash bin.",
+        "D": "Trash bins should be removed from the area."
+      },
+      "correctOption": "B",
+      "explanation": "'No littering' berarti dilarang membuang sampah sembarangan ('People must not throw garbage carelessly')."
+    },
+    {
+      "id": "sma-ing-015",
+      "topicId": "k8-ing-05",
+      "difficulty": "mudah",
+      "questionText": "Read the procedure step:\n\"... the vegetables under clean running water before cutting them.\"\nWhich imperative verb best completes the instruction?",
+      "options": {
+        "A": "Wash",
+        "B": "Washed",
+        "C": "Washing",
+        "D": "To wash"
+      },
+      "correctOption": "A",
+      "explanation": "Kalimat perintah (imperative) dalam teks prosedur menggunakan kata kerja dasar (Verb 1), yaitu 'Wash'."
+    },
+    {
+      "id": "sma-ing-016",
+      "topicId": "k8-ing-05",
+      "difficulty": "mudah",
+      "questionText": "Look at the sign at a school garden:\n\"KEEP OFF THE GRASS\"\nWhere would you most likely follow this instruction by ...",
+      "options": {
+        "A": "watering the flowers",
+        "B": "walking only on the paved path",
+        "C": "playing football on the grass",
+        "D": "picking up the leaves"
+      },
+      "correctOption": "B",
+      "explanation": "'Keep off the grass' melarang orang menginjak rumput, sehingga pengunjung harus berjalan di jalan setapak ('walking only on the paved path')."
+    },
+    {
+      "id": "sma-ing-017",
+      "topicId": "k8-ing-06",
+      "difficulty": "mudah",
+      "questionText": "This math exercise is ... than the previous one, so everyone can finish it quickly.",
+      "options": {
+        "A": "easy",
+        "B": "easier",
+        "C": "easiest",
+        "D": "more easy"
+      },
+      "correctOption": "B",
+      "explanation": "Kata sifat berakhiran -y ('easy') pada perbandingan dua hal ('... than ...') berubah menjadi 'easier'."
+    },
+    {
+      "id": "sma-ing-018",
+      "topicId": "k8-ing-06",
+      "difficulty": "mudah",
+      "questionText": "Among all the paintings in the exhibition, Andre's artwork is the ...",
+      "options": {
+        "A": "creative",
+        "B": "more creative",
+        "C": "most creative",
+        "D": "creativest"
+      },
+      "correctOption": "C",
+      "explanation": "'Creative' adalah kata sifat panjang (lebih dari dua suku kata), sehingga bentuk superlatifnya memakai 'the most creative'."
+    },
+    {
+      "id": "sma-ing-019",
+      "topicId": "k8-ing-06",
+      "difficulty": "mudah",
+      "questionText": "Bagas wanted to join the basketball practice, ... it started raining heavily.",
+      "options": {
+        "A": "and",
+        "B": "because",
+        "C": "but",
+        "D": "so"
+      },
+      "correctOption": "C",
+      "explanation": "Ada pertentangan antara keinginan berlatih basket dan kondisi hujan deras, sehingga konjungsi yang tepat adalah 'but'."
+    },
+    {
+      "id": "sma-ing-020",
+      "topicId": "k8-ing-06",
+      "difficulty": "mudah",
+      "questionText": "Lina got a great score on her English test ... she studied hard every evening.",
+      "options": {
+        "A": "because",
+        "B": "although",
+        "C": "but",
+        "D": "or"
+      },
+      "correctOption": "A",
+      "explanation": "Bagian kedua menjelaskan alasan keberhasilan Lina, sehingga kata hubung sebab-akibat yang tepat adalah 'because'."
+    },
+    {
+      "id": "sma-ing-021",
+      "topicId": "k8-ing-01",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nTeacher: \"Before we start the quiz, put your notes inside your bags. Is everything clear?\"\nEdo: \"Excuse me, Sir. ... I didn't hear the last instruction clearly.\"\nTeacher: \"Sure. Put your notes in your bag before we begin.\"\nWhich sentence best fills the blank?",
+      "options": {
+        "A": "I completely agree with your opinion.",
+        "B": "Could you please repeat that?",
+        "C": "Congratulation on finishing the quiz!",
+        "D": "I already understood everything."
+      },
+      "correctOption": "B",
+      "explanation": "Karena Edo tidak mendengar instruksi terakhir dengan jelas, ungkapan meminta pengulangan yang sopan adalah 'Could you please repeat that?'."
+    },
+    {
+      "id": "sma-ing-022",
+      "topicId": "k8-ing-02",
+      "difficulty": "menengah",
+      "questionText": "Read the recount text:\n\"Last Sunday, my friends and I visited the city museum. First, we bought tickets at the entrance. Inside, a friendly guide showed us ancient pottery and traditional clothes. After taking notes for our history assignment, we had lunch at a nearby cafe before heading home.\"\nWhy did the writer and friends take notes at the museum?",
+      "options": {
+        "A": "To design traditional clothes",
+        "B": "To sell tickets at the entrance",
+        "C": "To complete their history assignment",
+        "D": "To open a new cafe nearby"
+      },
+      "correctOption": "C",
+      "explanation": "Pada kalimat ketiga disebutkan 'After taking notes for our history assignment...', artinya mereka mencatat untuk menyelesaikan tugas sejarah."
+    },
+    {
+      "id": "sma-ing-023",
+      "topicId": "k8-ing-02",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nSari: \"... did you go during the school holiday?\"\nTaufik: \"I went to Yogyakarta with my family. We visited Prambanan Temple.\"\nSari: \"Did you enjoy the trip?\"\nTaufik: \"Yes, I ...! It was unforgettable.\"\nWhich pair of words completes the dialogue correctly?",
+      "options": {
+        "A": "Where - did",
+        "B": "When - was",
+        "C": "Who - did",
+        "D": "Where - do"
+      },
+      "correctOption": "A",
+      "explanation": "Jawaban 'I went to Yogyakarta' menanyakan tempat ('Where'), dan pertanyaan 'Did you enjoy...?' dijawab singkat dengan 'Yes, I did'."
+    },
+    {
+      "id": "sma-ing-024",
+      "topicId": "k8-ing-02",
+      "difficulty": "menengah",
+      "questionText": "Read the jumbled sentences:\n1. After that, we cleaned the beach together for two hours.\n2. Last Saturday, our school held a coastal clean-up activity.\n3. Finally, we sorted the plastic waste for recycling.\n4. First, the teachers gave us gloves and trash bags.\nWhat is the best arrangement to form a coherent recount paragraph?",
+      "options": {
+        "A": "2 - 1 - 4 - 3",
+        "B": "2 - 4 - 1 - 3",
+        "C": "4 - 2 - 1 - 3",
+        "D": "2 - 4 - 3 - 1"
+      },
+      "correctOption": "B",
+      "explanation": "Urutan logis: Orientasi (2) -> langkah pertama 'First' (4) -> langkah berikutnya 'After that' (1) -> penutup 'Finally' (3)."
+    },
+    {
+      "id": "sma-ing-025",
+      "topicId": "k8-ing-02",
+      "difficulty": "menengah",
+      "questionText": "Identify the sentence that contains a GRAMMATICAL ERROR in Simple Past Tense.",
+      "options": {
+        "A": "We ate traditional snacks after the parade.",
+        "B": "Did Maya bring her camera yesterday?",
+        "C": "Riko didn't went to school because he had a fever.",
+        "D": "The students were excited during the competition."
+      },
+      "correctOption": "C",
+      "explanation": "Setelah 'didn't' (did not), kata kerja harus kembali ke bentuk dasar (V1), jadi seharusnya 'didn't go', bukan 'didn't went'."
+    },
+    {
+      "id": "sma-ing-026",
+      "topicId": "k8-ing-03",
+      "difficulty": "menengah",
+      "questionText": "While Mother ... dinner in the kitchen, the power suddenly ... out.",
+      "options": {
+        "A": "cooked - was going",
+        "B": "was cooking - went",
+        "C": "is cooking - goes",
+        "D": "were cooking - went"
+      },
+      "correctOption": "B",
+      "explanation": "Aktivitas yang sedang berlangsung ('while Mother was cooking') disela oleh kejadian singkat di masa lampau ('the power suddenly went out')."
+    },
+    {
+      "id": "sma-ing-027",
+      "topicId": "k8-ing-03",
+      "difficulty": "menengah",
+      "questionText": "Read the story:\n\"One day, a little mouse accidentally woke up a sleeping lion. The lion caught the mouse, ready to eat him. 'Please spare my life,' begged the mouse. 'Someday I will help you.' The lion laughed and let him go. Weeks later, the lion was trapped in a hunter's net. Hearing his roar, the mouse came and chewed through the ropes until the lion was free.\"\nWhy did the lion finally let the mouse go at the beginning?",
+      "options": {
+        "A": "The mouse was too big to eat.",
+        "B": "The mouse chewed through the hunter's net.",
+        "C": "The mouse begged for his life and promised to help later.",
+        "D": "The lion was afraid of the hunter."
+      },
+      "correctOption": "C",
+      "explanation": "Tikus memohon agar nyawanya diampuni dan berjanji akan membalas budi suatu hari nanti ('begged the mouse... The lion laughed and let him go')."
+    },
+    {
+      "id": "sma-ing-028",
+      "topicId": "k8-ing-03",
+      "difficulty": "menengah",
+      "questionText": "Read the story:\n\"An ant slipped and fell into a fast-flowing river. A dove sitting on a branch saw the ant struggling, so she plucked a leaf and dropped it into the water. The ant climbed onto the leaf and floated safely to the bank. Days later, a hunter aimed his net at the dove. Seeing the danger, the ant quickly bit the hunter's heel, making him miss his throw so the dove flew away safely.\"\nWhich event is the RESOLUTION of the second problem (the hunter's net)?",
+      "options": {
+        "A": "The ant slipped and fell into the river.",
+        "B": "The dove dropped a leaf into the water.",
+        "C": "A hunter aimed his net at the dove.",
+        "D": "The ant bit the hunter's heel so the dove escaped safely."
+      },
+      "correctOption": "D",
+      "explanation": "Masalah kedua adalah pemburu membidik burung merpati dengan jaring. Penyelesaiannya (resolution) adalah saat semut menggigit tumit pemburu sehingga merpati bisa terbang selamat."
+    },
+    {
+      "id": "sma-ing-029",
+      "topicId": "k8-ing-03",
+      "difficulty": "menengah",
+      "questionText": "Read the sentence:\n\"The boys were playing badminton in the yard ... their father arrived home from work.\"\nWhich conjunction best fits the sentence?",
+      "options": {
+        "A": "when",
+        "B": "while",
+        "C": "because",
+        "D": "unless"
+      },
+      "correctOption": "A",
+      "explanation": "Kata hubung 'when' digunakan sebelum klausa kejadian singkat dalam bentuk Simple Past ('their father arrived home')."
+    },
+    {
+      "id": "sma-ing-030",
+      "topicId": "k8-ing-04",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nTania: \"Our school canteen produces too much plastic waste every day.\"\nBudi: \"I agree. What should we do about it?\"\nTania: \"In my opinion, the canteen should stop using single-use plastic cups and encourage students to bring reusable containers.\"\nBudi: \"That's a smart solution!\"\nWhat is the main topic of their conversation?",
+      "options": {
+        "A": "Preparing healthy food menus at the canteen",
+        "B": "Reducing single-use plastic waste at school",
+        "C": "Building a bigger school canteen",
+        "D": "Buying cheaper plastic cups for students"
+      },
+      "correctOption": "B",
+      "explanation": "Tania dan Budi membahas cara mengurangi sampah plastik sekali pakai di kantin sekolah."
+    },
+    {
+      "id": "sma-ing-031",
+      "topicId": "k8-ing-04",
+      "difficulty": "menengah",
+      "questionText": "Read the dialogue:\nAldi: \"I think turning off the tap while brushing teeth doesn't save much water.\"\nNita: \"... If millions of people do it every day, it saves thousands of liters of water.\"\nWhich expression shows polite disagreement?",
+      "options": {
+        "A": "I couldn't agree more.",
+        "B": "You are completely right.",
+        "C": "I don't think so.",
+        "D": "That's exactly my point."
+      },
+      "correctOption": "C",
+      "explanation": "Nita memiliki pendapat yang berlawanan dengan Aldi, sehingga ungkapan ketidaksetujuan yang tepat adalah 'I don't think so.'"
+    },
+    {
+      "id": "sma-ing-032",
+      "topicId": "k8-ing-04",
+      "difficulty": "menengah",
+      "questionText": "Read the short campaign text:\n\"Sort Your Waste! Put food scraps and fallen leaves into the green bin. Put plastic bottles and paper into the yellow bin.\"\nWhere should you throw a banana peel according to the campaign?",
+      "options": {
+        "A": "Into the yellow bin",
+        "B": "Into the green bin",
+        "C": "On the school yard",
+        "D": "Outside the bins"
+      },
+      "correctOption": "B",
+      "explanation": "Kulit pisang adalah sisa makanan/sampah organik ('food scraps'), sehingga dibuang ke tempat sampah hijau ('green bin')."
+    },
+    {
+      "id": "sma-ing-033",
+      "topicId": "k8-ing-05",
+      "difficulty": "menengah",
+      "questionText": "Read the procedure text:\nHow to Wash Hands Properly:\n1. Wet your hands with clean running water.\n2. Apply enough soap to cover all hand surfaces.\n3. Rub your palms, between fingers, and under nails for at least 20 seconds.\n4. Rinse your hands well with running water.\n5. Dry your hands using a clean towel or tissue.\nWhat should you do right after rubbing your hands with soap for 20 seconds?",
+      "options": {
+        "A": "Apply more soap immediately",
+        "B": "Dry your hands with a towel",
+        "C": "Rinse your hands with running water",
+        "D": "Turn off the water before wetting hands"
+      },
+      "correctOption": "C",
+      "explanation": "Berdasarkan langkah ke-4, tepat setelah menggosok tangan dengan sabun selama 20 detik adalah membilas tangan dengan air mengalir ('Rinse your hands well with running water')."
+    },
+    {
+      "id": "sma-ing-034",
+      "topicId": "k8-ing-05",
+      "difficulty": "menengah",
+      "questionText": "Read the instruction from a recipe:\n\"First, peel the potatoes and cut them into small cubes. Next, soak them in cold water for ten minutes. Then, drain the water and pat them dry with a kitchen towel.\"\nThe word 'drain' in the instruction is closest in meaning to ...",
+      "options": {
+        "A": "boil until very soft",
+        "B": "pour off or remove the liquid",
+        "C": "add more cold water into the bowl",
+        "D": "mix with salt and pepper"
+      },
+      "correctOption": "B",
+      "explanation": "Kata 'drain' berarti meniriskan atau membuang cairan ('pour off or remove the liquid')."
+    },
+    {
+      "id": "sma-ing-035",
+      "topicId": "k8-ing-05",
+      "difficulty": "menengah",
+      "questionText": "Read the caution in a school science laboratory:\n\"CAUTION: DO NOT EAT OR DRINK IN THE LABORATORY.\"\nWhy is this caution displayed in the laboratory?",
+      "options": {
+        "A": "To keep the food warm for lunch",
+        "B": "To prevent students from touching chemicals with food",
+        "C": "To invite students to have a picnic inside",
+        "D": "To remind students to wash lab tables with juice"
+      },
+      "correctOption": "B",
+      "explanation": "Larangan makan dan minum di laboratorium bertujuan mencegah kontaminasi bahan kimia berbahaya pada makanan atau minuman siswa."
+    },
+    {
+      "id": "sma-ing-036",
+      "topicId": "k8-ing-05",
+      "difficulty": "menengah",
+      "questionText": "Which sentence is a grammatically CORRECT prohibition?",
+      "options": {
+        "A": "Don't to touch the wet paint on the wall.",
+        "B": "No feed the animals at the zoo.",
+        "C": "Do not leave your belongings unattended.",
+        "D": "Not stepping on the newly planted flowers."
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat larangan yang baku berbentuk 'Do not + Verb 1' ('Do not leave your belongings unattended'). Pilihan lain salah pola ('Don't to', 'No + V1', 'Not + V-ing')."
+    },
+    {
+      "id": "sma-ing-037",
+      "topicId": "k8-ing-06",
+      "difficulty": "menengah",
+      "questionText": "Read the descriptive text:\n\"My classmate, Farhan, is known for his helpful nature. He is tall with short curly hair and wears round glasses. Although he is quiet during break time, he always explains difficult math problems patiently whenever his friends ask for help.\"\nWhich statement is TRUE about Farhan?",
+      "options": {
+        "A": "He refuses to help friends with math.",
+        "B": "He is loud and talkative during break time.",
+        "C": "He has long straight hair and no glasses.",
+        "D": "He is patient and willing to help his classmates."
+      },
+      "correctOption": "D",
+      "explanation": "Teks menyatakan Farhan 'always explains difficult math problems patiently whenever his friends ask for help', sehingga ia sabar dan suka menolong."
+    },
+    {
+      "id": "sma-ing-038",
+      "topicId": "k8-ing-06",
+      "difficulty": "menengah",
+      "questionText": "Read the comparison data:\n- Route A: 20 minutes, smooth road\n- Route B: 35 minutes, bumpy road\n- Route C: 20 minutes, heavy traffic\nWhich statement is CORRECT?",
+      "options": {
+        "A": "Route B is faster than Route A.",
+        "B": "Route A takes as much time as Route C.",
+        "C": "Route C is the fastest route of all.",
+        "D": "Route B has a better road than Route A."
+      },
+      "correctOption": "B",
+      "explanation": "Route A dan Route C sama-sama membutuhkan waktu 20 menit, sehingga 'Route A takes as much time as Route C' (positive degree) adalah benar."
+    },
+    {
+      "id": "sma-ing-039",
+      "topicId": "k8-ing-06",
+      "difficulty": "menengah",
+      "questionText": "... the weather was cloudy and windy, the students still held the flag ceremony respectfully.",
+      "options": {
+        "A": "Because",
+        "B": "Therefore",
+        "C": "Although",
+        "D": "So"
+      },
+      "correctOption": "C",
+      "explanation": "Terdapat hubungan pertentangan (cuaca mendung dan berangin, namun upacara tetap dilaksanakan), sehingga konjungsi konsesif yang tepat adalah 'Although' (meskipun)."
+    },
+    {
+      "id": "sma-ing-040",
+      "topicId": "k8-ing-06",
+      "difficulty": "menengah",
+      "questionText": "My handwriting this semester is ... than last semester, and I got my ... score in writing so far.",
+      "options": {
+        "A": "good - better",
+        "B": "better - best",
+        "C": "best - better",
+        "D": "more good - most good"
+      },
+      "correctOption": "B",
+      "explanation": "Bentuk perbandingan tak beraturan (irregular comparison) dari 'good' adalah 'better' (comparative: ... than) dan 'best' (superlative: my best score)."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "mumtaz-question-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone CLI tool to manage Kurikulum Merdeka materials and generate .docx question banks for SMP & SMA Islam Mumtaz CBT.",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.5.1",
+    "mammoth": "^1.11.0"
+  }
+}

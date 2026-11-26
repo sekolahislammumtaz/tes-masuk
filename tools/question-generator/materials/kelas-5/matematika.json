@@ -1,0 +1,97 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "MATEMATIKA",
+  "subjectLabel": "Matematika",
+  "sources": [
+    {
+      "title": "Buku Siswa Matematika untuk SD/MI Kelas V Kurikulum Merdeka (Meita Fitrianawati dkk., Kemdikbudristek, 2022)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "title": "Sistem Informasi Perbukuan Indonesia (SIBI) - Kemdikbudristek",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k5-mtk-01",
+      "chapter": "Bab 1: Bilangan Cacah sampai 100.000 dan 1.000.000",
+      "summary": "Memahami nilai tempat, membaca, menulis, membandingkan, mengurutkan, mengomposisi, mendekonstruksi, serta melakukan operasi hitung penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah hingga 100.000 dan 1.000.000.",
+      "keyPoints": [
+        "Nilai tempat bilangan enam digit meliputi ratusan ribu, puluhan ribu, ribuan, ratusan, puluhan, dan satuan.",
+        "Membandingkan dan mengurutkan bilangan dimulai dari nilai tempat paling kiri (terbesar).",
+        "Dekomposisi bilangan memecah bilangan sesuai nilai tempatnya, misalnya 84.350 = 80.000 + 4.000 + 300 + 50.",
+        "Operasi hitung campuran mendahulukan operasi di dalam kurung, lalu perkalian/pembagian dari kiri ke kanan, kemudian penjumlahan/pengurangan dari kiri ke kanan."
+      ]
+    },
+    {
+      "topicId": "k5-mtk-02",
+      "chapter": "Bab 2: KPK dan FPB",
+      "summary": "Menentukan kelipatan, faktor, bilangan prima, faktorisasi prima, Kelipatan Persekutuan Terkecil (KPK), dan Faktor Persekutuan Terbesar (FPB) dua atau tiga bilangan serta penerapannya dalam masalah sehari-hari.",
+      "keyPoints": [
+        "Bilangan prima adalah bilangan asli lebih dari 1 yang hanya memiliki dua faktor, yaitu 1 dan dirinya sendiri (2, 3, 5, 7, 11, 13, ...).",
+        "Faktorisasi prima diperoleh menggunakan pohon faktor atau tabel pembagian prima.",
+        "KPK diambil dari semua faktor prima dengan pangkat terbesar; digunakan pada soal jadwal bersamaan atau berulang.",
+        "FPB diambil dari faktor prima yang sama dengan pangkat terkecil; digunakan pada soal membagi barang secara merata dengan jumlah terbanyak."
+      ]
+    },
+    {
+      "topicId": "k5-mtk-03",
+      "chapter": "Bab 3: Bilangan Pecahan (Perbandingan, Penjumlahan, dan Pengurangan)",
+      "summary": "Mengenal pecahan senilai, membandingkan dan mengurutkan pecahan biasa maupun campuran, serta melakukan penjumlahan dan pengurangan pecahan berpenyebut sama dan berbeda.",
+      "keyPoints": [
+        "Pecahan senilai diperoleh dengan mengalikan atau membagi pembilang dan penyebut dengan bilangan asli yang sama (bukan nol).",
+        "Untuk membandingkan pecahan berpenyebut berbeda, samakan penyebutnya menggunakan KPK dari kedua penyebut.",
+        "Penjumlahan dan pengurangan pecahan dilakukan setelah penyebut disamakan, lalu hasilnya disederhanakan ke bentuk paling sederhana.",
+        "Pecahan campuran a b/c dapat diubah menjadi pecahan biasa ((a x c) + b)/c sebelum atau sesudah operasi hitung."
+      ]
+    },
+    {
+      "topicId": "k5-mtk-04",
+      "chapter": "Bab 4: Perkalian dan Pembagian Pecahan, Desimal, serta Persen",
+      "summary": "Menghitung perkalian dan pembagian pecahan biasa, pecahan campuran, dan bilangan asli, serta mengonversi dan mengoperasikan pecahan, bilangan desimal, dan persen dalam konteks sehari-hari.",
+      "keyPoints": [
+        "Perkalian pecahan: (a/b) x (c/d) = (a x c)/(b x d). Ubah pecahan campuran menjadi pecahan biasa terlebih dahulu.",
+        "Pembagian pecahan: (a/b) : (c/d) = (a/b) x (d/c), yaitu mengalikan dengan kebalikan pecahan pembagi.",
+        "Mengubah pecahan ke persen dilakukan dengan mengalikan pecahan dengan 100% atau mengubah penyebut menjadi 100.",
+        "Bilangan desimal berkaitan langsung dengan pecahan persepuluhan (0,1 = 1/10), perseratusan (0,01 = 1/100), dan perseribuan (0,001 = 1/1000)."
+      ]
+    },
+    {
+      "topicId": "k5-mtk-05",
+      "chapter": "Bab 5: Keliling dan Luas Bangun Datar",
+      "summary": "Menentukan keliling dan luas berbagai bangun datar meliputi persegi, persegi panjang, segitiga, jajar genjang, dan trapesium serta gabungan bangun datar sederhana.",
+      "keyPoints": [
+        "Persegi: Keliling = 4 x s, Luas = s x s.",
+        "Persegi panjang: Keliling = 2 x (p + l), Luas = p x l.",
+        "Segitiga: Keliling = jumlah panjang ketiga sisi, Luas = 1/2 x alas x tinggi.",
+        "Jajar genjang: Keliling = 2 x (alas + sisi miring), Luas = alas x tinggi.",
+        "Trapesium: Keliling = jumlah keempat sisi, Luas = 1/2 x (sisi sejajar 1 + sisi sejajar 2) x tinggi."
+      ]
+    },
+    {
+      "topicId": "k5-mtk-06",
+      "chapter": "Bab 6: Sudut dan Pengukuran dengan Busur Derajat",
+      "summary": "Mengenal bagian-bagian sudut, jenis-jenis sudut, mengukur dan menggambar sudut menggunakan busur derajat, serta menentukan besar sudut pada jarum jam dan bangun datar.",
+      "keyPoints": [
+        "Sudut lancip besarnya antara 0 derajat dan 90 derajat; sudut siku-siku tepat 90 derajat; sudut tumpul antara 90 derajat dan 180 derajat; sudut lurus tepat 180 derajat.",
+        "Satu putaran penuh berukuran 360 derajat; setiap perpindahan 1 angka pada jam dinding membentuk sudut 360 / 12 = 30 derajat.",
+        "Saat mengukur dengan busur derajat, titik pusat busur dihimpitkan pada titik sudut dan salah satu kaki sudut dihimpitkan pada garis 0 derajat.",
+        "Jumlah besar ketiga sudut dalam segitiga selalu 180 derajat, sedangkan jumlah keempat sudut segi empat adalah 360 derajat."
+      ]
+    },
+    {
+      "topicId": "k5-mtk-07",
+      "chapter": "Bab 7: Analisis Data dan Penyajian Diagram",
+      "summary": "Mengumpulkan data sederhana, menyusun tabel frekuensi, serta membaca, menafsirkan, dan menyajikan data dalam bentuk piktogram (diagram gambar) dan diagram batang.",
+      "keyPoints": [
+        "Tabel frekuensi memuat kategori data, turus (tally), dan banyak data (frekuensi).",
+        "Pada piktogram, setiap simbol gambar mewakili jumlah tertentu sesuai keterangan skala.",
+        "Pada diagram batang, tinggi atau panjang batang sebanding dengan nilai frekuensi setiap kategori.",
+        "Penafsiran data mencakup menentukan nilai tertinggi, nilai terendah, selisih, jumlah total, dan rata-rata sederhana."
+      ]
+    }
+  ]
+}

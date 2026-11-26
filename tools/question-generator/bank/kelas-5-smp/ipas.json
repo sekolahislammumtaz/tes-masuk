@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "subject": "IPAS",
+  "questions": [
+    {
+      "id": "smp-ipas-001",
+      "topicId": "k5-ipas-01",
+      "difficulty": "mudah",
+      "questionText": "Saat kita memasukkan pensil ke dalam gelas bening berisi air, pensil tampak seolah-olah patah. Peristiwa ini membuktikan sifat cahaya, yaitu ...",
+      "options": {
+        "A": "Cahaya dapat dipantulkan",
+        "B": "Cahaya dapat dibiaskan",
+        "C": "Cahaya merambat lurus",
+        "D": "Cahaya dapat diuraikan"
+      },
+      "correctOption": "B",
+      "explanation": "Cahaya mengalami pembiasan (pembelokan arah rambat) ketika melewati dua medium yang berbeda kerapatannya, yaitu udara dan air."
+    },
+    {
+      "id": "smp-ipas-002",
+      "topicId": "k5-ipas-01",
+      "difficulty": "mudah",
+      "questionText": "Bagian mata yang berfungsi mengatur banyak sedikitnya cahaya yang masuk ke dalam mata adalah ...",
+      "options": {
+        "A": "Retina",
+        "B": "Kornea",
+        "C": "Iris dan pupil",
+        "D": "Saraf optik"
+      },
+      "correctOption": "C",
+      "explanation": "Iris mengatur besar kecilnya pupil sehingga menentukan jumlah cahaya yang masuk ke dalam mata."
+    },
+    {
+      "id": "smp-ipas-003",
+      "topicId": "k5-ipas-01",
+      "difficulty": "mudah",
+      "questionText": "Di luar angkasa yang hampa udara, para astronot tidak dapat mendengar suara secara langsung tanpa alat komunikasi karena ...",
+      "options": {
+        "A": "Bunyi hanya dapat merambat pada malam hari",
+        "B": "Bunyi memerlukan medium atau zat perantara untuk merambat",
+        "C": "Bunyi tidak dapat dihasilkan di luar angkasa",
+        "D": "Kecepatan cahaya lebih lambat daripada bunyi"
+      },
+      "correctOption": "B",
+      "explanation": "Bunyi adalah gelombang mekanik yang membutuhkan medium (padat, cair, atau gas) untuk merambat sehingga tidak dapat merambat di ruang hampa."
+    },
+    {
+      "id": "smp-ipas-004",
+      "topicId": "k5-ipas-02",
+      "difficulty": "mudah",
+      "questionText": "Dalam suatu ekosistem sawah terdapat padi, belalang, katak, ular, dan pengurai. Makhluk hidup yang berperan sebagai produsen adalah ...",
+      "options": {
+        "A": "Belalang",
+        "B": "Katak",
+        "C": "Padi",
+        "D": "Ular"
+      },
+      "correctOption": "C",
+      "explanation": "Padi adalah tumbuhan hijau yang mampu membuat makanan sendiri melalui fotosintesis sehingga berperan sebagai produsen."
+    },
+    {
+      "id": "smp-ipas-005",
+      "topicId": "k5-ipas-02",
+      "difficulty": "mudah",
+      "questionText": "Jamur dan bakteri dalam rantai makanan berperan sebagai dekomposer karena berfungsi untuk ...",
+      "options": {
+        "A": "Memangsa konsumen tingkat satu",
+        "B": "Menyerap energi matahari secara langsung",
+        "C": "Menguraikan sisa makhluk hidup yang telah mati menjadi zat hara",
+        "D": "Menghasilkan oksigen bagi tumbuhan"
+      },
+      "correctOption": "C",
+      "explanation": "Dekomposer (pengurai) bertugas menguraikan bangkai dan sisa makhluk hidup menjadi mineral atau zat hara yang menyuburkan tanah."
+    },
+    {
+      "id": "smp-ipas-006",
+      "topicId": "k5-ipas-03",
+      "difficulty": "mudah",
+      "questionText": "Jika kutub utara sebuah magnet batang didekatkan dengan kutub utara magnet batang lainnya, yang akan terjadi adalah ...",
+      "options": {
+        "A": "Kedua magnet akan tarik-menarik",
+        "B": "Kedua magnet akan tolak-menolak",
+        "C": "Sifat kemagnetan langsung hilang",
+        "D": "Kedua magnet melekat kuat"
+      },
+      "correctOption": "B",
+      "explanation": "Sifat dasar magnet adalah kutub yang senama (utara dengan utara atau selatan dengan selatan) akan saling tolak-menolak."
+    },
+    {
+      "id": "smp-ipas-007",
+      "topicId": "k5-ipas-03",
+      "difficulty": "mudah",
+      "questionText": "Pegangan setrika listrik dan lapisan luar kabel umumnya terbuat dari plastik atau karet karena bahan tersebut bersifat ...",
+      "options": {
+        "A": "Konduktor yang baik",
+        "B": "Magnetis kuat",
+        "C": "Isolator yang tidak menghantarkan listrik",
+        "D": "Mudah meleleh saat panas"
+      },
+      "correctOption": "C",
+      "explanation": "Plastik dan karet adalah isolator listrik yang mencegah arus listrik mengalir ke tangan manusia sehingga aman digunakan."
+    },
+    {
+      "id": "smp-ipas-008",
+      "topicId": "k5-ipas-04",
+      "difficulty": "mudah",
+      "questionText": "Secara geografis, wilayah Indonesia terletak di antara dua samudra, yaitu ...",
+      "options": {
+        "A": "Samudra Atlantik dan Samudra Arktik",
+        "B": "Samudra Hindia dan Samudra Pasifik",
+        "C": "Samudra Pasifik dan Samudra Atlantik",
+        "D": "Samudra Hindia dan Samudra Arktik"
+      },
+      "correctOption": "B",
+      "explanation": "Letak geografis Indonesia berada di posisi silang antara Benua Asia dan Australia serta Samudra Hindia dan Samudra Pasifik."
+    },
+    {
+      "id": "smp-ipas-009",
+      "topicId": "k5-ipas-04",
+      "difficulty": "mudah",
+      "questionText": "Indonesia dijuluki sebagai negara maritim karena ...",
+      "options": {
+        "A": "Sebagian besar penduduknya bekerja di pabrik",
+        "B": "Memiliki wilayah perairan laut yang sangat luas",
+        "C": "Seluruh wilayahnya berupa pegunungan tinggi",
+        "D": "Berada di daerah beriklim dingin sepanjang tahun"
+      },
+      "correctOption": "B",
+      "explanation": "Negara maritim adalah negara yang memiliki wilayah laut sangat luas dibandingkan daratannya serta kekayaan sumber daya laut yang melimpah."
+    },
+    {
+      "id": "smp-ipas-010",
+      "topicId": "k5-ipas-04",
+      "difficulty": "mudah",
+      "questionText": "Contoh sumber daya alam yang tidak dapat diperbarui adalah ...",
+      "options": {
+        "A": "Air sungai dan sinar matahari",
+        "B": "Angin dan tumbuhan hutan",
+        "C": "Minyak bumi dan batu bara",
+        "D": "Hewan ternak dan ikan laut"
+      },
+      "correctOption": "C",
+      "explanation": "Minyak bumi dan batu bara terbentuk dari fosil selama jutaan tahun sehingga persediaannya terbatas dan tidak dapat diperbarui dalam waktu singkat."
+    },
+    {
+      "id": "smp-ipas-011",
+      "topicId": "k5-ipas-05",
+      "difficulty": "mudah",
+      "questionText": "Rumah adat Tongkonan yang memiliki atap melengkung menyerupai perahu berasal dari daerah ...",
+      "options": {
+        "A": "Sumatera Barat",
+        "B": "Sulawesi Selatan",
+        "C": "Papua Pegunungan",
+        "D": "Jawa Tengah"
+      },
+      "correctOption": "B",
+      "explanation": "Tongkonan adalah rumah adat masyarakat suku Toraja yang berada di Provinsi Sulawesi Selatan."
+    },
+    {
+      "id": "smp-ipas-012",
+      "topicId": "k5-ipas-05",
+      "difficulty": "mudah",
+      "questionText": "Kerajaan bercorak Hindu tertua di Indonesia yang berada di Kalimantan Timur adalah Kerajaan ...",
+      "options": {
+        "A": "Sriwijaya",
+        "B": "Majapahit",
+        "C": "Kutai",
+        "D": "Demak"
+      },
+      "correctOption": "C",
+      "explanation": "Kerajaan Kutai (sekitar abad ke-4 Masehi) di Kalimantan Timur merupakan kerajaan Hindu tertua di Indonesia yang dibuktikan dengan ditemukannya prasasti Yupa."
+    },
+    {
+      "id": "smp-ipas-013",
+      "topicId": "k5-ipas-05",
+      "difficulty": "mudah",
+      "questionText": "Ikrar persatuan pemuda Indonesia yang menegaskan bertumpah darah satu, berbangsa satu, dan berbahasa satu diucapkan pada peristiwa ...",
+      "options": {
+        "A": "Kebangkitan Nasional 20 Mei 1908",
+        "B": "Sumpah Pemuda 28 Oktober 1928",
+        "C": "Proklamasi 17 Agustus 1945",
+        "D": "Pertempuran Surabaya 10 November 1945"
+      },
+      "correctOption": "B",
+      "explanation": "Sumpah Pemuda dibacakan pada penutupan Kongres Pemuda II tanggal 28 Oktober 1928 di Jakarta."
+    },
+    {
+      "id": "smp-ipas-014",
+      "topicId": "k5-ipas-06",
+      "difficulty": "mudah",
+      "questionText": "Kegiatan menyalurkan barang hasil panen petani dari desa ke pasar-pasar di kota termasuk kegiatan ekonomi berupa ...",
+      "options": {
+        "A": "Produksi",
+        "B": "Distribusi",
+        "C": "Konsumsi",
+        "D": "Investasi"
+      },
+      "correctOption": "B",
+      "explanation": "Distribusi adalah kegiatan menyalurkan barang atau jasa dari produsen kepada konsumen."
+    },
+    {
+      "id": "smp-ipas-015",
+      "topicId": "k5-ipas-06",
+      "difficulty": "mudah",
+      "questionText": "Penduduk yang tinggal di daerah dataran tinggi seperti Dieng dan Puncak umumnya banyak mengusahakan kegiatan ekonomi berupa ...",
+      "options": {
+        "A": "Penangkapan ikan tuna dan pembuatan garam",
+        "B": "Perkebunan teh, kopi, dan budidaya sayuran",
+        "C": "Pelabuhan kapal kargo internasional",
+        "D": "Penambangan pasir pantai"
+      },
+      "correctOption": "B",
+      "explanation": "Daerah dataran tinggi berhawa sejuk sangat cocok untuk perkebunan teh, kopi, buah-buahan, dan sayuran dataran tinggi."
+    },
+    {
+      "id": "smp-ipas-016",
+      "topicId": "k5-ipas-07",
+      "difficulty": "mudah",
+      "questionText": "Peristiwa terbitnya matahari di sebelah timur dan terbenam di sebelah barat serta pergantian siang dan malam disebabkan oleh ...",
+      "options": {
+        "A": "Revolusi Bumi mengelilingi Matahari",
+        "B": "Rotasi Bumi pada porosnya",
+        "C": "Revolusi Bulan mengelilingi Bumi",
+        "D": "Pergerakan Matahari mengelilingi Bumi"
+      },
+      "correctOption": "B",
+      "explanation": "Rotasi Bumi dari arah barat ke timur menyebabkan terjadinya siang dan malam serta gerak semu harian matahari dari timur ke barat."
+    },
+    {
+      "id": "smp-ipas-017",
+      "topicId": "k5-ipas-07",
+      "difficulty": "mudah",
+      "questionText": "Lama waktu yang diperlukan Bumi untuk melakukan satu kali revolusi mengelilingi Matahari adalah sekitar ...",
+      "options": {
+        "A": "24 jam",
+        "B": "29,5 hari",
+        "C": "365,25 hari",
+        "D": "12 jam"
+      },
+      "correctOption": "C",
+      "explanation": "Kala revolusi Bumi mengelilingi Matahari adalah 365,25 hari atau 1 tahun."
+    },
+    {
+      "id": "smp-ipas-018",
+      "topicId": "k5-ipas-08",
+      "difficulty": "mudah",
+      "questionText": "Pada siklus air, proses berubahnya uap air di udara menjadi titik-titik air yang membentuk awan disebut ...",
+      "options": {
+        "A": "Evaporasi",
+        "B": "Kondensasi",
+        "C": "Presipitasi",
+        "D": "Infiltrasi"
+      },
+      "correctOption": "B",
+      "explanation": "Kondensasi adalah proses pengembunan uap air menjadi titik-titik air akibat suhu dingin di atmosfer sehingga terbentuk awan."
+    },
+    {
+      "id": "smp-ipas-019",
+      "topicId": "k5-ipas-08",
+      "difficulty": "mudah",
+      "questionText": "Proses masuknya air hujan ke dalam pori-pori tanah untuk menjadi cadangan air tanah disebut ...",
+      "options": {
+        "A": "Transpirasi",
+        "B": "Evaporasi",
+        "C": "Infiltrasi",
+        "D": "Kondensasi"
+      },
+      "correctOption": "C",
+      "explanation": "Infiltrasi adalah peresapan air permukaan ke dalam lapisan tanah yang membentuk cadangan air tanah."
+    },
+    {
+      "id": "smp-ipas-020",
+      "topicId": "k5-ipas-08",
+      "difficulty": "mudah",
+      "questionText": "Salah satu upaya efektif di lingkungan rumah untuk membantu penyerapan air hujan dan mencegah genangan banjir adalah ...",
+      "options": {
+        "A": "Menutup seluruh halaman rumah dengan semen",
+        "B": "Membuang sampah plastik ke selokan",
+        "C": "Membuat lubang resapan biopori dan menanam pohon",
+        "D": "Menyalakan keran air terus-menerus"
+      },
+      "correctOption": "C",
+      "explanation": "Lubang resapan biopori dan tanaman mempercepat peresapan air hujan ke dalam tanah sehingga mengurangi genangan air."
+    },
+    {
+      "id": "smp-ipas-021",
+      "topicId": "k5-ipas-01",
+      "difficulty": "menengah",
+      "questionText": "Kaca spion pada mobil dan sepeda motor menggunakan cermin cembung karena cermin cembung selalu menghasilkan bayangan yang bersifat ...",
+      "options": {
+        "A": "Nyata, terbalik, dan diperbesar",
+        "B": "Maya, tegak, dan diperkecil sehingga jangkauan pandang lebih luas",
+        "C": "Maya, terbalik, dan sama besar dengan benda",
+        "D": "Nyata, tegak, dan sama besar dengan benda"
+      },
+      "correctOption": "B",
+      "explanation": "Cermin cembung selalu membentuk bayangan maya, tegak, dan diperkecil sehingga pengendara dapat melihat area di belakang kendaraan secara lebih luas."
+    },
+    {
+      "id": "smp-ipas-022",
+      "topicId": "k5-ipas-01",
+      "difficulty": "menengah",
+      "questionText": "Urutan jalannya getaran bunyi pada telinga manusia hingga terdengar oleh otak yang paling tepat adalah ...",
+      "options": {
+        "A": "Daun telinga -> gendang telinga -> tulang pendengaran -> koklea -> saraf pendengaran",
+        "B": "Daun telinga -> koklea -> gendang telinga -> tulang pendengaran -> saraf pendengaran",
+        "C": "Saluran telinga -> tulang pendengaran -> gendang telinga -> koklea -> otak",
+        "D": "Gendang telinga -> daun telinga -> koklea -> tulang pendengaran -> saraf pendengaran"
+      },
+      "correctOption": "A",
+      "explanation": "Gelombang bunyi ditangkap daun telinga, menggetarkan gendang telinga, diteruskan ke tulang pendengaran (martil, landasan, sanggurdi), menggetarkan cairan di koklea, lalu dikirim ke otak oleh saraf pendengaran."
+    },
+    {
+      "id": "smp-ipas-023",
+      "topicId": "k5-ipas-02",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan rantai makanan berikut: Rumput -> Kelinci -> Rubah -> Singa. Apabila populasi rubah menurun drastis akibat perburuan liar, dampak jangka pendek yang paling mungkin terjadi adalah ...",
+      "options": {
+        "A": "Populasi rumput meningkat pesat karena tidak dimakan",
+        "B": "Populasi kelinci meningkat karena pemangsanya berkurang",
+        "C": "Populasi singa bertambah banyak dengan cepat",
+        "D": "Populasi kelinci ikut punah bersama rubah"
+      },
+      "correctOption": "B",
+      "explanation": "Jika rubah berkurang, kelinci kehilangan pemangsa utamanya sehingga jumlah kelinci meningkat, sementara rumput akan lebih banyak dimakan kelinci dan singa kekurangan mangsa."
+    },
+    {
+      "id": "smp-ipas-024",
+      "topicId": "k5-ipas-02",
+      "difficulty": "menengah",
+      "questionText": "Dalam suatu ekosistem kebun terdapat tanaman sawi, ulat, burung pipit, belalang, katak, dan burung elang. Peristiwa tersebut membentuk jaring-jaring makanan karena ...",
+      "options": {
+        "A": "Semua hewan hanya memakan satu jenis makanan yang sama",
+        "B": "Terdapat beberapa rantai makanan yang saling terhubung dan bercabang",
+        "C": "Produsen berada di puncak piramida makanan",
+        "D": "Tidak ada konsumen tingkat dua di dalam kebun"
+      },
+      "correctOption": "B",
+      "explanation": "Jaring-jaring makanan terbentuk ketika beberapa rantai makanan saling berpotongan karena satu jenis makhluk hidup dapat memakan atau dimakan lebih dari satu spesies."
+    },
+    {
+      "id": "smp-ipas-025",
+      "topicId": "k5-ipas-02",
+      "difficulty": "menengah",
+      "questionText": "Di laut lepas, organisme mikroskopis yang berperan sebagai produsen utama karena mampu berfotosintesis adalah ...",
+      "options": {
+        "A": "Zooplankton",
+        "B": "Fitoplankton",
+        "C": "Ikan teri",
+        "D": "Kepiting bakau"
+      },
+      "correctOption": "B",
+      "explanation": "Fitoplankton adalah organisme mirip tumbuhan berukuran mikroskopis di perairan yang memiliki klorofil dan mampu melakukan fotosintesis."
+    },
+    {
+      "id": "smp-ipas-026",
+      "topicId": "k5-ipas-03",
+      "difficulty": "menengah",
+      "questionText": "Budi membuat magnet dengan melilitkan kawat tembaga berisolasi pada sebatang paku besi lalu menghubungkan kedua ujung kawat ke baterai. Cara pembuatan magnet tersebut disebut ...",
+      "options": {
+        "A": "Induksi magnetik",
+        "B": "Penggosokan searah",
+        "C": "Elektromagnet",
+        "D": "Demagnetisasi"
+      },
+      "correctOption": "C",
+      "explanation": "Elektromagnet adalah pembuatan magnet sementara dengan cara melilitkan kawat penghantar berarus listrik searah pada inti besi."
+    },
+    {
+      "id": "smp-ipas-027",
+      "topicId": "k5-ipas-03",
+      "difficulty": "menengah",
+      "questionText": "Rangkaian lampu di rumah-rumah umumnya dipasang secara paralel, bukan seri. Kelebihan rangkaian paralel dibandingkan rangkaian seri adalah ...",
+      "options": {
+        "A": "Membutuhkan kabel yang jauh lebih sedikit",
+        "B": "Jika satu lampu padam atau dimatikan, lampu lainnya tetap menyala",
+        "C": "Nyala lampu semakin redup jika jumlah lampu ditambah",
+        "D": "Semua lampu harus dinyalakan dengan satu sakelar saja"
+      },
+      "correctOption": "B",
+      "explanation": "Pada rangkaian paralel, setiap cabang lampu mendapat aliran listrik masing-masing sehingga padamnya satu lampu tidak memutus aliran listrik ke lampu lain."
+    },
+    {
+      "id": "smp-ipas-028",
+      "topicId": "k5-ipas-03",
+      "difficulty": "menengah",
+      "questionText": "Pada pembangkit listrik tenaga air (PLTA), urutan perubahan energi yang terjadi hingga menyalakan lampu di rumah adalah ...",
+      "options": {
+        "A": "Energi kimia -> energi panas -> energi listrik -> energi cahaya",
+        "B": "Energi gerak air -> energi listrik -> energi cahaya",
+        "C": "Energi cahaya -> energi kimia -> energi gerak -> energi bunyi",
+        "D": "Energi listrik -> energi gerak air -> energi panas"
+      },
+      "correctOption": "B",
+      "explanation": "Aliran air menggerakkan turbin dan generator (energi gerak) menghasilkan energi listrik, kemudian diubah menjadi energi cahaya pada lampu."
+    },
+    {
+      "id": "smp-ipas-029",
+      "topicId": "k5-ipas-04",
+      "difficulty": "menengah",
+      "questionText": "Hewan khas Indonesia seperti komodo, anoa, dan babirusa termasuk kelompok fauna tipe Peralihan yang banyak ditemukan di wilayah ...",
+      "options": {
+        "A": "Sumatera dan Kalimantan",
+        "B": "Jawa dan Bali",
+        "C": "Sulawesi dan Nusa Tenggara",
+        "D": "Papua dan Kepulauan Aru"
+      },
+      "correctOption": "C",
+      "explanation": "Fauna tipe Peralihan berada di antara garis Wallace dan garis Weber, meliputi wilayah Sulawesi, Maluku, dan Nusa Tenggara."
+    },
+    {
+      "id": "smp-ipas-030",
+      "topicId": "k5-ipas-04",
+      "difficulty": "menengah",
+      "questionText": "Keuntungan utama letak geografis Indonesia di jalur persilangan perdagangan dunia antara dua benua dan dua samudra adalah ...",
+      "options": {
+        "A": "Indonesia bebas dari ancaman gempa bumi",
+        "B": "Indonesia hanya memiliki dua musim dingin dan gugur",
+        "C": "Wilayah perairan Indonesia strategis sebagai jalur pelayaran dan perdagangan internasional",
+        "D": "Seluruh flora di Indonesia sama persis dengan flora Eropa"
+      },
+      "correctOption": "C",
+      "explanation": "Posisi silang di antara dua samudra dan dua benua menjadikan Indonesia jalur strategis pelayaran, perdagangan, dan pertukaran budaya dunia."
+    },
+    {
+      "id": "smp-ipas-031",
+      "topicId": "k5-ipas-05",
+      "difficulty": "menengah",
+      "questionText": "Kerajaan maritim bercorak Buddha yang berpusat di Sumatera dan pernah menguasai jalur perdagangan di Selat Malaka pada abad ke-7 hingga ke-12 adalah ...",
+      "options": {
+        "A": "Kerajaan Tarumanegara",
+        "B": "Kerajaan Sriwijaya",
+        "C": "Kerajaan Mataram Islam",
+        "D": "Kerajaan Singasari"
+      },
+      "correctOption": "B",
+      "explanation": "Sriwijaya dikenal sebagai kerajaan maritim terbesar pada masanya yang menguasai pelayaran dan perdagangan di Selat Malaka serta menjadi pusat pengajaran agama Buddha."
+    },
+    {
+      "id": "smp-ipas-032",
+      "topicId": "k5-ipas-05",
+      "difficulty": "menengah",
+      "questionText": "Tujuan utama Belanda menerapkan sistem tanam paksa (Cultuurstelsel) di Indonesia pada tahun 1830 adalah ...",
+      "options": {
+        "A": "Melatih petani Indonesia bertani secara modern",
+        "B": "Mengisi kas negara Belanda yang kosong akibat perang",
+        "C": "Membantu rakyat pribumi mengekspor rempah-rempah sendiri",
+        "D": "Membangun sekolah gratis bagi seluruh anak Indonesia"
+      },
+      "correctOption": "B",
+      "explanation": "Cultuurstelsel yang digagas Johannes van den Bosch bertujuan memperoleh keuntungan besar dari tanaman ekspor (kopi, tebu, nila) untuk mengisi kekosongan kas Belanda."
+    },
+    {
+      "id": "smp-ipas-033",
+      "topicId": "k5-ipas-05",
+      "difficulty": "menengah",
+      "questionText": "Peristiwa Rengasdengklok pada tanggal 16 Agustus 1945 terjadi karena perbedaan pendapat antara golongan muda dan golongan tua mengenai ...",
+      "options": {
+        "A": "Penentuan lagu kebangsaan Indonesia Raya",
+        "B": "Waktu dan cara pelaksanaan Proklamasi Kemerdekaan Indonesia",
+        "C": "Pemilihan lokasi ibu kota negara setelah merdeka",
+        "D": "Pembentukan tentara keamanan rakyat di daerah"
+      },
+      "correctOption": "B",
+      "explanation": "Golongan muda mendesak agar proklamasi segera dilakukan tanpa menunggu persetujuan Jepang (PPKI), sedangkan golongan tua menginginkan persiapan yang matang bersama PPKI."
+    },
+    {
+      "id": "smp-ipas-034",
+      "topicId": "k5-ipas-06",
+      "difficulty": "menengah",
+      "questionText": "Sebuah usaha konveksi membeli kain dari pabrik tekstil, menjahitnya menjadi seragam sekolah, lalu menjualnya ke toko seragam. Aktivitas menjahit kain menjadi seragam termasuk kegiatan ...",
+      "options": {
+        "A": "Konsumsi karena memakai bahan kain",
+        "B": "Produksi karena menambah nilai guna suatu barang",
+        "C": "Distribusi karena memindahkan barang ke toko",
+        "D": "Ekspor karena menjual barang jadi"
+      },
+      "correctOption": "B",
+      "explanation": "Produksi tidak hanya membuat barang baru dari awal, tetapi juga mengolah bahan baku menjadi barang jadi yang memiliki nilai guna lebih tinggi."
+    },
+    {
+      "id": "smp-ipas-035",
+      "topicId": "k5-ipas-06",
+      "difficulty": "menengah",
+      "questionText": "Tari Kecak dari Bali, batik dari Jawa, dan tenun ikat dari Nusa Tenggara Timur merupakan potensi daerah yang dapat dikembangkan melalui sektor ekonomi kreatif berupa ...",
+      "options": {
+        "A": "Pertambangan mineral dan energi",
+        "B": "Pariwisata budaya dan kerajinan tangan",
+        "C": "Perkebunan kelapa sawit skala besar",
+        "D": "Industri perakitan alat berat"
+      },
+      "correctOption": "B",
+      "explanation": "Warisan budaya lokal seperti seni pertunjukan dan kain tradisional merupakan modal utama ekonomi kreatif di bidang kerajinan dan pariwisata budaya."
+    },
+    {
+      "id": "smp-ipas-036",
+      "topicId": "k5-ipas-07",
+      "difficulty": "menengah",
+      "questionText": "Jika di Jakarta (WIB) pukul 10.00 pagi, maka waktu di Jayapura (WIT) pada saat yang sama adalah pukul ...",
+      "options": {
+        "A": "08.00",
+        "B": "09.00",
+        "C": "11.00",
+        "D": "12.00"
+      },
+      "correctOption": "D",
+      "explanation": "Waktu Indonesia Timur (WIT) lebih cepat 2 jam daripada Waktu Indonesia Barat (WIB), sehingga pukul 10.00 WIB sama dengan pukul 12.00 WIT."
+    },
+    {
+      "id": "smp-ipas-037",
+      "topicId": "k5-ipas-07",
+      "difficulty": "menengah",
+      "questionText": "Ketika Matahari, Bumi, dan Bulan berada pada satu garis lurus dengan posisi Bumi berada di antara Matahari dan Bulan, maka di Bumi dapat terjadi peristiwa ...",
+      "options": {
+        "A": "Gerhana matahari total",
+        "B": "Gerhana matahari cincin",
+        "C": "Gerhana bulan",
+        "D": "Fase bulan baru"
+      },
+      "correctOption": "C",
+      "explanation": "Gerhana bulan terjadi saat bayangan Bumi menutupi permukaan Bulan karena Bumi berada tepat di antara Matahari dan Bulan."
+    },
+    {
+      "id": "smp-ipas-038",
+      "topicId": "k5-ipas-07",
+      "difficulty": "menengah",
+      "questionText": "Kemiringan sumbu Bumi sebesar 23,5 derajat saat berevolusi mengelilingi Matahari mengakibatkan terjadinya peristiwa ...",
+      "options": {
+        "A": "Pembagian tiga zona waktu di Indonesia",
+        "B": "Pasang surut air laut setiap 12 jam",
+        "C": "Pergantian musim yang berbeda di belahan bumi utara dan selatan",
+        "D": "Gerak semu harian bintang di langit malam"
+      },
+      "correctOption": "C",
+      "explanation": "Revolusi Bumi dengan sumbu miring 23,5 derajat menyebabkan bagian bumi utara dan selatan menerima intensitas sinar matahari yang berbeda sepanjang tahun sehingga terjadi pergantian musim."
+    },
+    {
+      "id": "smp-ipas-039",
+      "topicId": "k5-ipas-08",
+      "difficulty": "menengah",
+      "questionText": "Penebangan hutan di daerah hulu sungai secara liar tanpa penanaman kembali dapat mengganggu siklus air, yaitu ...",
+      "options": {
+        "A": "Meningkatkan proses infiltrasi sehingga air tanah melimpah",
+        "B": "Mengurangi daya serap tanah sehingga memicu banjir saat hujan dan kekeringan saat kemarau",
+        "C": "Menghentikan penguapan air laut di samudra",
+        "D": "Mempercepat terbentuknya salju di daerah tropis"
+      },
+      "correctOption": "B",
+      "explanation": "Akar pepohonan di hutan membantu menahan dan menyerap air hujan ke dalam tanah; jika hutan gundul, air langsung mengalir di permukaan (banjir) dan cadangan air tanah berkurang."
+    },
+    {
+      "id": "smp-ipas-040",
+      "topicId": "k5-ipas-08",
+      "difficulty": "menengah",
+      "questionText": "Langkah berikut yang termasuk penerapan prinsip Reuse (menggunakan kembali) dalam pelestarian lingkungan sehari-hari adalah ...",
+      "options": {
+        "A": "Mengolah sampah organik sisa sayuran menjadi pupuk kompos",
+        "B": "Menggunakan tas kain belanja berulang kali saat berbelanja di pasar",
+        "C": "Menolak penggunaan sedotan plastik sekali pakai saat membeli minuman",
+        "D": "Mengirim botol plastik bekas ke pabrik untuk dilebur menjadi barang baru"
+      },
+      "correctOption": "B",
+      "explanation": "Reuse berarti memakai kembali barang yang masih layak digunakan tanpa mengubah bentuknya secara drastis, seperti memakai tas kain berulang kali."
+    }
+  ]
+}

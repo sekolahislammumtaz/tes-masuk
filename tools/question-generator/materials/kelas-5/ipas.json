@@ -1,0 +1,108 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "IPAS",
+  "subjectLabel": "IPAS",
+  "sources": [
+    {
+      "title": "Buku Siswa Ilmu Pengetahuan Alam dan Sosial (IPAS) SD Kelas V - Kemdikbudristek (Kurikulum Merdeka)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "title": "Buku Panduan Guru IPAS SD Kelas V - Kemdikbudristek",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k5-ipas-01",
+      "chapter": "Bab 1: Melihat karena Cahaya, Mendengar karena Bunyi",
+      "summary": "Cahaya dan bunyi adalah bentuk energi yang memungkinkan manusia melihat dan mendengar melalui indra mata dan telinga.",
+      "keyPoints": [
+        "Sifat cahaya: merambat lurus, dapat dipantulkan (cermin datar, cekung, cembung), dapat dibiaskan (membelok saat melewati dua medium berbeda), menembus benda bening, dan dapat diuraikan (dispersi pelangi).",
+        "Bagian mata: kornea (meneruskan cahaya), pupil dan iris (mengatur banyaknya cahaya), lensa mata (memfokuskan cahaya ke retina), retina (menangkap bayangan), dan saraf optik (mengirim sinyal ke otak).",
+        "Bunyi dihasilkan oleh benda yang bergetar dan merambat melalui medium padat, cair, atau gas (tidak dapat merambat di ruang hampa).",
+        "Telinga terbagi menjadi telinga luar (daun telinga, saluran telinga), telinga tengah (gendang telinga, tulang pendengaran: martil, landasan, sanggurdi), dan telinga dalam (koklea/rumah siput dan saraf pendengaran)."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-02",
+      "chapter": "Bab 2: Harmoni dalam Ekosistem",
+      "summary": "Hubungan timbal balik antara makhluk hidup dan lingkungannya membentuk ekosistem yang seimbang melalui rantai makanan dan jaring-jaring makanan.",
+      "keyPoints": [
+        "Komponen ekosistem terdiri atas komponen biotik (makhluk hidup: produsen, konsumen, dekomposer) dan abiotik (benda tak hidup: air, cahaya matahari, tanah, udara, suhu).",
+        "Produsen adalah makhluk hidup yang dapat membuat makanan sendiri melalui fotosintesis (tumbuhan hijau, fitoplankton).",
+        "Konsumen terdiri dari herbivor (pemakan tumbuhan, konsumen I), karnivor (pemakan daging), dan omnivor (pemakan tumbuhan dan daging).",
+        "Dekomposer atau pengurai (jamur dan bakteri) menguraikan sisa makhluk hidup yang mati menjadi zat hara bagi tanah.",
+        "Jaring-jaring makanan adalah gabungan beberapa rantai makanan yang saling berhubungan; gangguan pada satu populasi memengaruhi populasi lainnya."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-03",
+      "chapter": "Bab 3: Magnet, Listrik, dan Teknologi untuk Kehidupan",
+      "summary": "Magnet dan energi listrik memiliki sifat khas yang dimanfaatkan dalam berbagai teknologi untuk memudahkan aktivitas manusia.",
+      "keyPoints": [
+        "Magnet memiliki dua kutub (utara dan selatan); kutub senama tolak-menolak, sedangkan kutub tidak senama tarik-menarik.",
+        "Benda magnetis (feromagnetik) seperti besi, baja, nikel, dan kobalt dapat ditarik kuat oleh magnet; benda nonmagnetis seperti kayu, plastik, dan kaca tidak ditarik magnet.",
+        "Magnet dapat dibuat dengan cara digosok searah, induksi, dan elektromagnet (dialiri arus listrik searah).",
+        "Konduktor listrik mudah menghantarkan arus listrik (tembaga, besi, aluminium), sedangkan isolator tidak menghantarkan arus listrik (karet, plastik, kayu kering).",
+        "Energi listrik dapat berasal dari PLTA (air), PLTU (uap/batu bara), PLTS (surya), dan PLTB (angin), serta dapat diubah menjadi energi gerak, panas, cahaya, dan bunyi."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-04",
+      "chapter": "Bab 4: Kondisi Geografis dan Kekayaan Alam Indonesia",
+      "summary": "Letak strategis Indonesia di antara dua benua dan dua samudra menjadikannya negara maritim dan agraris yang kaya keanekaragaman hayati.",
+      "keyPoints": [
+        "Secara geografis Indonesia terletak di antara Benua Asia dan Benua Australia, serta di antara Samudra Hindia dan Samudra Pasifik.",
+        "Indonesia disebut negara maritim karena wilayah lautnya luas (sekitar dua pertiga wilayah) dan negara agraris karena sebagian besar penduduknya bermata pencaharian di bidang pertanian.",
+        "Persebaran fauna Indonesia terbagi menjadi tiga tipe yang dibatasi garis Wallace dan garis Weber: tipe Asiatis (barat: harimau, gajah, orangutan), tipe Peralihan (tengah: komodo, anoa, babirusa), dan tipe Australis (timur: cenderawasih, kanguru pohon, kasuari).",
+        "Sumber daya alam terdiri atas SDA yang dapat diperbarui (air, tumbuhan, hewan, angin, matahari) dan tidak dapat diperbarui (minyak bumi, batu bara, emas, timah)."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-05",
+      "chapter": "Bab 5: Keberagaman Budaya dan Sejarah Perjuangan Bangsa",
+      "summary": "Indonesia memiliki keragaman budaya serta sejarah panjang dari masa kerajaan hingga perjuangan mempertahankan kemerdekaan.",
+      "keyPoints": [
+        "Keragaman budaya Indonesia mencakup suku bangsa, bahasa daerah, rumah adat (seperti Rumah Gadang, Tongkonan, Honai, Joglo), tarian tradisional, alat musik, dan pakaian adat.",
+        "Kerajaan bercorak Hindu-Buddha di Indonesia antara lain Kutai, Tarumanegara, Sriwijaya, dan Majapahit; kerajaan bercorak Islam antara lain Samudera Pasai, Demak, Aceh, dan Gowa-Tallo.",
+        "Kedatangan bangsa Eropa (Portugis, Belanda, Inggris) dan pendudukan Jepang memicu perlawanan rakyat di berbagai daerah, dilanjutkan pergerakan nasional (Budi Utomo 1908, Sumpah Pemuda 1928).",
+        "Proklamasi Kemerdekaan Indonesia dibacakan oleh Soekarno dan Mohammad Hatta pada tanggal 17 Agustus 1945."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-06",
+      "chapter": "Bab 6: Perekonomian Daerah dan Warisan Budaya",
+      "summary": "Kondisi geografis daerah memengaruhi aktivitas ekonomi masyarakat dalam kegiatan produksi, distribusi, dan konsumsi.",
+      "keyPoints": [
+        "Kegiatan ekonomi terdiri atas tiga tahap utama: produksi (menghasilkan barang/jasa), distribusi (menyalurkan barang ke konsumen), dan konsumsi (menggunakan atau menghabiskan barang/jasa).",
+        "Jenis usaha ekonomi masyarakat meliputi pertanian, perkebunan, perikanan, peternakan, kehutanan, pertambangan, perindustrian, perdagangan, dan jasa.",
+        "Masyarakat daerah pantai cenderung berusaha di bidang perikanan dan pariwisata bahari, dataran rendah di pertanian pangan dan industri, sedangkan dataran tinggi di perkebunan teh, kopi, dan sayuran.",
+        "Pelestarian warisan budaya benda (candi, batik, keris) dan takbenda (tari, cerita rakyat, tradisi gotong royong) dapat mendorong ekonomi kreatif dan pariwisata daerah."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-07",
+      "chapter": "Bab 7: Bumi dan Antariksa",
+      "summary": "Bumi merupakan bagian dari tata surya yang mengalami gerak rotasi dan revolusi sehingga memengaruhi waktu, musim, dan kenampakan langit.",
+      "keyPoints": [
+        "Rotasi Bumi adalah perputaran Bumi pada porosnya selama sekitar 24 jam dari barat ke timur, mengakibatkan pergantian siang dan malam, gerak semu harian matahari, serta pembagian daerah waktu (WIB, WITA, WIT).",
+        "Revolusi Bumi adalah peredaran Bumi mengelilingi Matahari selama 365,25 hari (1 tahun), mengakibatkan pergantian musim, perubahan lama siang dan malam, serta gerak semu tahunan matahari.",
+        "Bulan adalah satelit alami Bumi yang mengalami perubahan bentuk penampakan (fase bulan: bulan baru, sabit, separuh, cembung, purnama).",
+        "Gerhana matahari terjadi saat Bulan berada di antara Matahari dan Bumi; gerhana bulan terjadi saat Bumi berada di antara Matahari dan Bulan."
+      ]
+    },
+    {
+      "topicId": "k5-ipas-08",
+      "chapter": "Bab 8: Siklus Air dan Pelestarian Lingkungan",
+      "summary": "Ketersediaan air tawar di Bumi terjaga melalui siklus air yang perlu didukung oleh upaya pelestarian lingkungan oleh manusia.",
+      "keyPoints": [
+        "Tahapan siklus air (siklus hidrologi): evaporasi (penguapan air laut/sungai), transpirasi (penguapan dari tumbuhan), kondensasi (pengembunan membentuk awan), presipitasi (hujan/salju), dan infiltrasi (penyerapan air ke dalam tanah).",
+        "Aktivitas manusia yang merusak siklus air dan lingkungan meliputi penebangan hutan liar (deforestasi), pembetonan lahan secara berlebihan, pembuangan limbah ke sungai, dan pembakaran sampah.",
+        "Upaya pelestarian lingkungan antara lain reboisasi (penanaman kembali hutan gundul), membuat lubang resapan biopori, menghemat air, menerapkan prinsip 3R (Reduce, Reuse, Recycle), dan menjaga daerah resapan air."
+      ]
+    }
+  ]
+}

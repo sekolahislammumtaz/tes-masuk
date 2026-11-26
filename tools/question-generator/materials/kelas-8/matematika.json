@@ -1,0 +1,86 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "MATEMATIKA",
+  "subjectLabel": "Matematika",
+  "sources": [
+    {
+      "title": "Buku Siswa Matematika untuk SMP/MTs Kelas VIII Kurikulum Merdeka (Mohammad Tohir dkk., Kemdikbudristek, 2022)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "title": "Sistem Informasi Perbukuan Indonesia (SIBI) - Kemdikbudristek",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k8-mtk-01",
+      "chapter": "Bab 1: Bilangan Berpangkat, Bentuk Akar, dan Notasi Ilmiah",
+      "summary": "Memahami sifat-sifat bilangan berpangkat bulat positif, nol, dan negatif, menyederhanakan dan mengoperasikan bentuk akar, merasionalkan penyebut, serta menuliskan bilangan dalam notasi ilmiah (bentuk baku).",
+      "keyPoints": [
+        "Sifat pangkat: a^m x a^n = a^(m+n), a^m / a^n = a^(m-n), (a^m)^n = a^(m x n), a^0 = 1 (a != 0), dan a^(-n) = 1/(a^n).",
+        "Bentuk akar: akar(a x b) = akar(a) x akar(b). Penjumlahan dan pengurangan hanya berlaku untuk akar sejenis: p akar(a) + q akar(a) = (p + q) akar(a).",
+        "Merasionalkan penyebut bentuk b/akar(a) dilakukan dengan mengalikan akar(a)/akar(a), dan bentuk c/(a + akar(b)) dikalikan sekawannya (a - akar(b))/(a - akar(b)).",
+        "Notasi ilmiah ditulis dalam bentuk a x 10^n dengan 1 <= a < 10 dan n bilangan bulat."
+      ]
+    },
+    {
+      "topicId": "k8-mtk-02",
+      "chapter": "Bab 2: Teorema Pythagoras dan Tripel Pythagoras",
+      "summary": "Membuktikan dan menerapkan Teorema Pythagoras untuk menentukan panjang sisi segitiga siku-siku, mengidentifikasi tripel Pythagoras dan jenis segitiga, serta menyelesaikan masalah sudut istimewa dan jarak dua titik.",
+      "keyPoints": [
+        "Pada segitiga siku-siku dengan sisi miring (hipotenusa) c serta sisi siku-siku a dan b berlaku c^2 = a^2 + b^2.",
+        "Jika c adalah sisi terpanjang: c^2 = a^2 + b^2 (siku-siku), c^2 < a^2 + b^2 (lancip), c^2 > a^2 + b^2 (tumpul).",
+        "Tripel Pythagoras terkenal: (3, 4, 5), (5, 12, 13), (7, 24, 25), (8, 15, 17) beserta kelipatannya.",
+        "Segitiga siku-siku istimewa sudut 45-45-90 memiliki perbandingan sisi 1 : 1 : akar(2), sedangkan sudut 30-60-90 memiliki perbandingan 1 : akar(3) : 2.",
+        "Jarak antara titik (x1, y1) dan (x2, y2) adalah akar((x2 - x1)^2 + (y2 - y1)^2)."
+      ]
+    },
+    {
+      "topicId": "k8-mtk-03",
+      "chapter": "Bab 3: Persamaan dan Pertidaksamaan Linear Satu Variabel (PLSV dan PtLSV)",
+      "summary": "Menyelesaikan Persamaan Linear Satu Variabel (PLSV) dan Pertidaksamaan Linear Satu Variabel (PtLSV), menentukan himpunan penyelesaian, serta memodelkan dan memecahkan masalah kontekstual.",
+      "keyPoints": [
+        "PLSV berbentuk ax + b = c dengan a != 0 dan memiliki tepat satu penyelesaian.",
+        "Kedua ruas persamaan atau pertidaksamaan dapat ditambah atau dikurangi bilangan yang sama tanpa mengubah tanda.",
+        "Pada PtLSV (<, <=, >, >=), jika kedua ruas dikali atau dibagi bilangan negatif, maka tanda pertidaksamaan harus dibalik.",
+        "Penerapan soal cerita memerlukan pemisalan variabel x, penyusunan model matematika, dan pengujian kesesuaian hasil dengan syarat soal."
+      ]
+    },
+    {
+      "topicId": "k8-mtk-04",
+      "chapter": "Bab 4: Relasi dan Fungsi",
+      "summary": "Memahami konsep relasi dan penyajiannya, membedakan fungsi (pemetaan) dan bukan fungsi, menentukan domain, kodomain, range, banyak fungsi dan korespondensi satu-satu, serta menghitung nilai dan rumus fungsi f(x).",
+      "keyPoints": [
+        "Relasi dapat disajikan dengan diagram panah, himpunan pasangan berurutan, dan koordinat Cartesius.",
+        "Fungsi dari A ke B memasangkan setiap anggota domain A dengan tepat satu anggota kodomain B.",
+        "Jika n(A) = a dan n(B) = b, banyak fungsi dari A ke B adalah b^a; jika n(A) = n(B) = n, banyak korespondensi satu-satu adalah n! = n x (n-1) x ... x 1.",
+        "Untuk fungsi linear f(x) = ax + b, nilai a dan b dapat dicari dari dua nilai fungsi yang diketahui menggunakan substitusi atau eliminasi."
+      ]
+    },
+    {
+      "topicId": "k8-mtk-05",
+      "chapter": "Bab 5: Persamaan Garis Lurus dan Gradien",
+      "summary": "Menentukan gradien (kemiringan) garis lurus dari grafik, dua titik, maupun persamaan garis, memahami hubungan gradien garis sejajar dan tegak lurus, serta menyusun persamaan garis lurus.",
+      "keyPoints": [
+        "Gradien garis melalui (x1, y1) dan (x2, y2) adalah m = (y2 - y1) / (x2 - x1).",
+        "Pada bentuk y = mx + c, gradiennya adalah m; pada bentuk ax + by + c = 0, gradiennya adalah m = -a/b.",
+        "Dua garis sejajar memiliki gradien sama (m1 = m2); dua garis saling tegak lurus memenuhi m1 x m2 = -1.",
+        "Persamaan garis bergradien m melalui (x1, y1) adalah y - y1 = m(x - x1)."
+      ]
+    },
+    {
+      "topicId": "k8-mtk-06",
+      "chapter": "Bab 6: Statistika dan Peluang Dasar",
+      "summary": "Menghitung ukuran pemusatan data (mean, median, modus), ukuran penyebaran data (jangkauan, kuartil Q1, Q2, Q3, jangkauan interkuartil, simpangan kuartil), serta menentukan ruang sampel dan peluang teoretik maupun frekuensi harapan.",
+      "keyPoints": [
+        "Mean (rata-rata) = jumlah seluruh data / banyak data; median = nilai tengah setelah data diurutkan; modus = data yang paling sering muncul.",
+        "Jangkauan (range) = data terbesar - data terkecil; jangkauan interkuartil = Q3 - Q1; simpangan kuartil = 1/2 x (Q3 - Q1).",
+        "Peluang kejadian A adalah P(A) = n(A) / n(S) dengan 0 <= P(A) <= 1, dan peluang komplemen P(A') = 1 - P(A).",
+        "Frekuensi harapan kejadian A dalam N kali percobaan adalah Fh(A) = P(A) x N."
+      ]
+    }
+  ]
+}

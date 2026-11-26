@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "subject": "MATEMATIKA",
+  "questions": [
+    {
+      "id": "smp-mtk-001",
+      "topicId": "k5-mtk-01",
+      "difficulty": "mudah",
+      "questionText": "Nilai tempat angka 6 pada bilangan 364.850 adalah ...",
+      "options": {
+        "A": "Ratus ribuan",
+        "B": "Puluh ribuan",
+        "C": "Ribuan",
+        "D": "Ratusan"
+      },
+      "correctOption": "B",
+      "explanation": "Pada bilangan 364.850, angka 3 menempati ratus ribuan, angka 6 menempati puluh ribuan (60.000), angka 4 menempati ribuan, angka 8 menempati ratusan, angka 5 menempati puluhan, dan angka 0 menempati satuan."
+    },
+    {
+      "id": "smp-mtk-002",
+      "topicId": "k5-mtk-01",
+      "difficulty": "mudah",
+      "questionText": "Lambang bilangan dari 'empat ratus lima puluh dua ribu tujuh ratus tiga puluh' adalah ...",
+      "options": {
+        "A": "452.730",
+        "B": "452.703",
+        "C": "425.730",
+        "D": "450.273"
+      },
+      "correctOption": "A",
+      "explanation": "Empat ratus lima puluh dua ribu ditulis 452.000 dan tujuh ratus tiga puluh ditulis 730, sehingga gabungannya adalah 452.730."
+    },
+    {
+      "id": "smp-mtk-003",
+      "topicId": "k5-mtk-01",
+      "difficulty": "mudah",
+      "questionText": "Urutan bilangan 64.520, 64.250, 65.420, dan 62.540 dari yang terkecil ke yang terbesar adalah ...",
+      "options": {
+        "A": "62.540, 64.520, 64.250, 65.420",
+        "B": "64.250, 62.540, 64.520, 65.420",
+        "C": "62.540, 64.250, 64.520, 65.420",
+        "D": "65.420, 64.520, 64.250, 62.540"
+      },
+      "correctOption": "C",
+      "explanation": "Bandingkan dari nilai tempat terbesar: 62.540 paling kecil, lalu antara 64.250 dan 64.520 lebih kecil 64.250, dan yang paling besar adalah 65.420."
+    },
+    {
+      "id": "smp-mtk-004",
+      "topicId": "k5-mtk-01",
+      "difficulty": "menengah",
+      "questionText": "Hasil dari 24.750 + 18.400 - 12.650 adalah ...",
+      "options": {
+        "A": "30.400",
+        "B": "31.500",
+        "C": "31.600",
+        "D": "30.500"
+      },
+      "correctOption": "D",
+      "explanation": "Hitung dari kiri ke kanan: 24.750 + 18.400 = 43.150, kemudian 43.150 - 12.650 = 30.500."
+    },
+    {
+      "id": "smp-mtk-005",
+      "topicId": "k5-mtk-01",
+      "difficulty": "menengah",
+      "questionText": "Sebuah toko buku memiliki 1.250 pak pensil dan setiap pak berisi 12 batang pensil. Seluruh pensil tersebut dibagikan sama banyak kepada 25 sekolah. Banyak pensil yang diterima setiap sekolah adalah ...",
+      "options": {
+        "A": "500 batang",
+        "B": "550 batang",
+        "C": "600 batang",
+        "D": "650 batang"
+      },
+      "correctOption": "C",
+      "explanation": "Jumlah seluruh pensil = 1.250 x 12 = 15.000 batang. Dibagikan kepada 25 sekolah: 15.000 / 25 = 600 batang per sekolah."
+    },
+    {
+      "id": "smp-mtk-006",
+      "topicId": "k5-mtk-01",
+      "difficulty": "menengah",
+      "questionText": "Selisih nilai angka 8 dan nilai angka 4 pada bilangan 582.410 adalah ...",
+      "options": {
+        "A": "79.600",
+        "B": "76.000",
+        "C": "79.400",
+        "D": "80.400"
+      },
+      "correctOption": "A",
+      "explanation": "Angka 8 berada di tempat puluh ribuan sehingga bernilai 80.000, sedangkan angka 4 berada di tempat ratusan sehingga bernilai 400. Selisihnya = 80.000 - 400 = 79.600."
+    },
+    {
+      "id": "smp-mtk-007",
+      "topicId": "k5-mtk-02",
+      "difficulty": "mudah",
+      "questionText": "Faktorisasi prima dari bilangan 60 adalah ...",
+      "options": {
+        "A": "2 x 3 x 5",
+        "B": "2^2 x 3 x 5",
+        "C": "2 x 3^2 x 5",
+        "D": "2^3 x 3 x 5"
+      },
+      "correctOption": "B",
+      "explanation": "Dengan pohon faktor: 60 = 2 x 30 = 2 x 2 x 15 = 2 x 2 x 3 x 5 = 2^2 x 3 x 5."
+    },
+    {
+      "id": "smp-mtk-008",
+      "topicId": "k5-mtk-02",
+      "difficulty": "mudah",
+      "questionText": "Kelipatan Persekutuan Terkecil (KPK) dari 12 dan 18 adalah ...",
+      "options": {
+        "A": "6",
+        "B": "24",
+        "C": "72",
+        "D": "36"
+      },
+      "correctOption": "D",
+      "explanation": "Faktorisasi prima: 12 = 2^2 x 3 dan 18 = 2 x 3^2. KPK mengambil semua faktor dengan pangkat tertinggi, yaitu 2^2 x 3^2 = 4 x 9 = 36."
+    },
+    {
+      "id": "smp-mtk-009",
+      "topicId": "k5-mtk-02",
+      "difficulty": "mudah",
+      "questionText": "Faktor Persekutuan Terbesar (FPB) dari 24 dan 36 adalah ...",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "6",
+        "D": "18"
+      },
+      "correctOption": "A",
+      "explanation": "Faktorisasi prima: 24 = 2^3 x 3 dan 36 = 2^2 x 3^2. FPB mengambil faktor yang sama dengan pangkat terkecil, yaitu 2^2 x 3 = 4 x 3 = 12."
+    },
+    {
+      "id": "smp-mtk-010",
+      "topicId": "k5-mtk-02",
+      "difficulty": "menengah",
+      "questionText": "KPK dan FPB dari 18, 24, dan 30 berturut-turut adalah ...",
+      "options": {
+        "A": "180 dan 6",
+        "B": "360 dan 6",
+        "C": "360 dan 12",
+        "D": "720 dan 3"
+      },
+      "correctOption": "B",
+      "explanation": "18 = 2 x 3^2, 24 = 2^3 x 3, dan 30 = 2 x 3 x 5. KPK = 2^3 x 3^2 x 5 = 360 dan FPB = 2 x 3 = 6."
+    },
+    {
+      "id": "smp-mtk-011",
+      "topicId": "k5-mtk-02",
+      "difficulty": "menengah",
+      "questionText": "Lampu A menyala setiap 12 detik, lampu B setiap 15 detik, dan lampu C setiap 20 detik. Jika ketiga lampu menyala bersama-sama pada pukul 08.15, maka ketiga lampu akan menyala bersama-sama lagi pada pukul ...",
+      "options": {
+        "A": "08.17",
+        "B": "08.18",
+        "C": "08.16",
+        "D": "08.20"
+      },
+      "correctOption": "C",
+      "explanation": "KPK dari 12, 15, dan 20 adalah 60 detik atau 1 menit. Jadi, ketiga lampu menyala bersama lagi pada pukul 08.15 + 1 menit = 08.16."
+    },
+    {
+      "id": "smp-mtk-012",
+      "topicId": "k5-mtk-02",
+      "difficulty": "menengah",
+      "questionText": "Ibu memiliki 48 kue lapis, 72 kue bolu, dan 96 kue lemper. Ketiga jenis kue akan dimasukkan ke dalam kotak dengan jumlah dan jenis yang sama banyak pada setiap kotak. Jumlah kotak terbanyak yang dapat dibuat Ibu adalah ...",
+      "options": {
+        "A": "12 kotak",
+        "B": "16 kotak",
+        "C": "36 kotak",
+        "D": "24 kotak"
+      },
+      "correctOption": "D",
+      "explanation": "Jumlah kotak terbanyak dicari menggunakan FPB dari 48, 72, dan 96. Karena 48 = 2^4 x 3, 72 = 2^3 x 3^2, dan 96 = 2^5 x 3, maka FPB = 2^3 x 3 = 24 kotak."
+    },
+    {
+      "id": "smp-mtk-013",
+      "topicId": "k5-mtk-03",
+      "difficulty": "mudah",
+      "questionText": "Pecahan yang senilai dengan 3/5 adalah ...",
+      "options": {
+        "A": "12/20",
+        "B": "6/15",
+        "C": "9/20",
+        "D": "15/30"
+      },
+      "correctOption": "A",
+      "explanation": "Kalikan pembilang dan penyebut pecahan 3/5 dengan 4 sehingga diperoleh (3 x 4)/(5 x 4) = 12/20."
+    },
+    {
+      "id": "smp-mtk-014",
+      "topicId": "k5-mtk-03",
+      "difficulty": "mudah",
+      "questionText": "Hasil dari 2/3 + 1/4 adalah ...",
+      "options": {
+        "A": "3/7",
+        "B": "7/12",
+        "C": "11/12",
+        "D": "13/12"
+      },
+      "correctOption": "C",
+      "explanation": "Samakan penyebut dengan KPK dari 3 dan 4 yaitu 12: 2/3 + 1/4 = 8/12 + 3/12 = 11/12."
+    },
+    {
+      "id": "smp-mtk-015",
+      "topicId": "k5-mtk-03",
+      "difficulty": "mudah",
+      "questionText": "Hasil dari 5/6 - 1/2 adalah ...",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "1/4",
+        "D": "2/3"
+      },
+      "correctOption": "B",
+      "explanation": "Ubah 1/2 menjadi 3/6 sehingga 5/6 - 3/6 = 2/6, lalu sederhanakan menjadi 1/3."
+    },
+    {
+      "id": "smp-mtk-016",
+      "topicId": "k5-mtk-03",
+      "difficulty": "menengah",
+      "questionText": "Urutan pecahan 3/4, 5/8, 2/3, dan 7/12 dari yang terbesar ke yang terkecil adalah ...",
+      "options": {
+        "A": "3/4, 5/8, 2/3, 7/12",
+        "B": "7/12, 5/8, 2/3, 3/4",
+        "C": "2/3, 3/4, 5/8, 7/12",
+        "D": "3/4, 2/3, 5/8, 7/12"
+      },
+      "correctOption": "D",
+      "explanation": "Samakan penyebut menjadi 24: 3/4 = 18/24, 2/3 = 16/24, 5/8 = 15/24, dan 7/12 = 14/24. Jadi urutan dari yang terbesar adalah 3/4, 2/3, 5/8, 7/12."
+    },
+    {
+      "id": "smp-mtk-017",
+      "topicId": "k5-mtk-03",
+      "difficulty": "menengah",
+      "questionText": "Hasil dari 3 1/4 + 2 2/5 - 1 1/2 adalah ...",
+      "options": {
+        "A": "4 3/20",
+        "B": "4 1/20",
+        "C": "4 7/20",
+        "D": "5 3/20"
+      },
+      "correctOption": "A",
+      "explanation": "Kelompokkan bilangan bulat dan pecahan: (3 + 2 - 1) + (1/4 + 2/5 - 1/2) = 4 + (5/20 + 8/20 - 10/20) = 4 + 3/20 = 4 3/20."
+    },
+    {
+      "id": "smp-mtk-018",
+      "topicId": "k5-mtk-03",
+      "difficulty": "menengah",
+      "questionText": "Pak Budi memiliki tali sepanjang 5 1/2 meter. Sebanyak 2 3/4 meter digunakan untuk mengikat pagar dan 1 1/3 meter digunakan untuk tali jemuran. Sisa tali Pak Budi adalah ...",
+      "options": {
+        "A": "1 1/12 meter",
+        "B": "1 5/12 meter",
+        "C": "1 7/12 meter",
+        "D": "2 5/12 meter"
+      },
+      "correctOption": "B",
+      "explanation": "5 1/2 - 2 3/4 - 1 1/3 = 11/2 - 11/4 - 4/3 = (66 - 33 - 16)/12 = 17/12 = 1 5/12 meter."
+    },
+    {
+      "id": "smp-mtk-019",
+      "topicId": "k5-mtk-04",
+      "difficulty": "mudah",
+      "questionText": "Hasil dari 3/4 x 8/9 adalah ...",
+      "options": {
+        "A": "1/3",
+        "B": "1/2",
+        "C": "2/3",
+        "D": "3/4"
+      },
+      "correctOption": "C",
+      "explanation": "Kalikan pembilang dengan pembilang dan penyebut dengan penyebut: (3 x 8)/(4 x 9) = 24/36. Setelah disederhanakan (dibagi 12) hasilnya adalah 2/3."
+    },
+    {
+      "id": "smp-mtk-020",
+      "topicId": "k5-mtk-04",
+      "difficulty": "mudah",
+      "questionText": "Bentuk persen dari pecahan 3/20 adalah ...",
+      "options": {
+        "A": "12%",
+        "B": "20%",
+        "C": "30%",
+        "D": "15%"
+      },
+      "correctOption": "D",
+      "explanation": "Ubah penyebut menjadi 100 dengan mengalikan pembilang dan penyebut dengan 5: (3 x 5)/(20 x 5) = 15/100 = 15%."
+    },
+    {
+      "id": "smp-mtk-021",
+      "topicId": "k5-mtk-04",
+      "difficulty": "mudah",
+      "questionText": "Bentuk desimal dari pecahan 3/8 adalah ...",
+      "options": {
+        "A": "0,375",
+        "B": "0,325",
+        "C": "0,35",
+        "D": "0,38"
+      },
+      "correctOption": "A",
+      "explanation": "Bagi pembilang dengan penyebut (3 : 8) atau ubah penyebut menjadi 1.000 dengan mengalikan 125: (3 x 125)/(8 x 125) = 375/1000 = 0,375."
+    },
+    {
+      "id": "smp-mtk-022",
+      "topicId": "k5-mtk-04",
+      "difficulty": "menengah",
+      "questionText": "Hasil dari 2 1/4 : 3/5 adalah ...",
+      "options": {
+        "A": "1 7/20",
+        "B": "3 3/4",
+        "C": "2 3/4",
+        "D": "3 1/4"
+      },
+      "correctOption": "B",
+      "explanation": "Ubah 2 1/4 menjadi 9/4, lalu kalikan dengan kebalikan 3/5: (9/4) x (5/3) = 45/12 = 15/4 = 3 3/4."
+    },
+    {
+      "id": "smp-mtk-023",
+      "topicId": "k5-mtk-04",
+      "difficulty": "menengah",
+      "questionText": "Ibu membeli 4,5 kg gula pasir yang akan dikemas ke dalam kantong plastik kecil berukuran 3/4 kg setiap kantong. Banyak kantong plastik yang diperlukan Ibu adalah ...",
+      "options": {
+        "A": "4 kantong",
+        "B": "5 kantong",
+        "C": "6 kantong",
+        "D": "8 kantong"
+      },
+      "correctOption": "C",
+      "explanation": "4,5 = 9/2. Banyak kantong = (9/2) : (3/4) = (9/2) x (4/3) = 36/6 = 6 kantong."
+    },
+    {
+      "id": "smp-mtk-024",
+      "topicId": "k5-mtk-04",
+      "difficulty": "menengah",
+      "questionText": "Di sebuah kelas terdapat 40 siswa. Sebanyak 35% siswa menyukai IPA, 2/5 bagian menyukai Matematika, dan sisanya menyukai Bahasa Indonesia. Banyak siswa yang menyukai Bahasa Indonesia adalah ...",
+      "options": {
+        "A": "8 siswa",
+        "B": "12 siswa",
+        "C": "14 siswa",
+        "D": "10 siswa"
+      },
+      "correctOption": "D",
+      "explanation": "Siswa penyuka IPA = 35% x 40 = 14 siswa. Penyuka Matematika = 2/5 x 40 = 16 siswa. Jadi penyuka Bahasa Indonesia = 40 - 14 - 16 = 10 siswa."
+    },
+    {
+      "id": "smp-mtk-025",
+      "topicId": "k5-mtk-05",
+      "difficulty": "mudah",
+      "questionText": "Sebuah persegi memiliki panjang sisi 14 cm. Keliling dan luas persegi tersebut berturut-turut adalah ...",
+      "options": {
+        "A": "56 cm dan 196 cm^2",
+        "B": "28 cm dan 196 cm^2",
+        "C": "56 cm dan 169 cm^2",
+        "D": "64 cm dan 196 cm^2"
+      },
+      "correctOption": "A",
+      "explanation": "Keliling persegi = 4 x s = 4 x 14 = 56 cm. Luas persegi = s x s = 14 x 14 = 196 cm^2."
+    },
+    {
+      "id": "smp-mtk-026",
+      "topicId": "k5-mtk-05",
+      "difficulty": "mudah",
+      "questionText": "Sebuah segitiga memiliki panjang alas 18 cm dan tinggi 12 cm. Luas segitiga tersebut adalah ...",
+      "options": {
+        "A": "54 cm^2",
+        "B": "108 cm^2",
+        "C": "180 cm^2",
+        "D": "216 cm^2"
+      },
+      "correctOption": "B",
+      "explanation": "Luas segitiga = 1/2 x alas x tinggi = 1/2 x 18 x 12 = 9 x 12 = 108 cm^2."
+    },
+    {
+      "id": "smp-mtk-027",
+      "topicId": "k5-mtk-05",
+      "difficulty": "mudah",
+      "questionText": "Sebuah persegi panjang mempunyai panjang 22 cm dan lebar 15 cm. Keliling persegi panjang tersebut adalah ...",
+      "options": {
+        "A": "37 cm",
+        "B": "64 cm",
+        "C": "74 cm",
+        "D": "330 cm"
+      },
+      "correctOption": "C",
+      "explanation": "Keliling persegi panjang = 2 x (panjang + lebar) = 2 x (22 + 15) = 2 x 37 = 74 cm."
+    },
+    {
+      "id": "smp-mtk-028",
+      "topicId": "k5-mtk-05",
+      "difficulty": "menengah",
+      "questionText": "Sebuah jajar genjang memiliki panjang alas 16 cm, sisi miring 10 cm, dan tinggi 8 cm. Keliling dan luas jajar genjang tersebut berturut-turut adalah ...",
+      "options": {
+        "A": "52 cm dan 160 cm^2",
+        "B": "48 cm dan 128 cm^2",
+        "C": "64 cm dan 80 cm^2",
+        "D": "52 cm dan 128 cm^2"
+      },
+      "correctOption": "D",
+      "explanation": "Keliling = 2 x (alas + sisi miring) = 2 x (16 + 10) = 52 cm. Luas = alas x tinggi = 16 x 8 = 128 cm^2."
+    },
+    {
+      "id": "smp-mtk-029",
+      "topicId": "k5-mtk-05",
+      "difficulty": "menengah",
+      "questionText": "Sebuah trapesium sama kaki memiliki panjang sisi sejajar 12 cm dan 20 cm, serta tinggi 9 cm. Luas trapesium tersebut adalah ...",
+      "options": {
+        "A": "144 cm^2",
+        "B": "124 cm^2",
+        "C": "180 cm^2",
+        "D": "288 cm^2"
+      },
+      "correctOption": "A",
+      "explanation": "Luas trapesium = 1/2 x (sisi sejajar 1 + sisi sejajar 2) x tinggi = 1/2 x (12 + 20) x 9 = 16 x 9 = 144 cm^2."
+    },
+    {
+      "id": "smp-mtk-030",
+      "topicId": "k5-mtk-05",
+      "difficulty": "menengah",
+      "questionText": "Keliling sebuah taman berbentuk persegi panjang adalah 96 meter. Jika panjang taman tersebut 30 meter, maka luas taman adalah ...",
+      "options": {
+        "A": "480 m^2",
+        "B": "540 m^2",
+        "C": "510 m^2",
+        "D": "600 m^2"
+      },
+      "correctOption": "B",
+      "explanation": "Keliling = 2 x (p + l), maka 96 = 2 x (30 + l), sehingga 30 + l = 48 dan l = 18 m. Luas taman = 30 x 18 = 540 m^2."
+    },
+    {
+      "id": "smp-mtk-031",
+      "topicId": "k5-mtk-06",
+      "difficulty": "mudah",
+      "questionText": "Besar sudut terkecil yang dibentuk oleh jarum pendek dan jarum panjang pada pukul 03.00 adalah ...",
+      "options": {
+        "A": "60 derajat",
+        "B": "120 derajat",
+        "C": "90 derajat",
+        "D": "150 derajat"
+      },
+      "correctOption": "C",
+      "explanation": "Pada pukul 03.00, jarum pendek menunjuk angka 3 dan jarum panjang menunjuk angka 12. Jaraknya 3 angka, sehingga besar sudutnya = 3 x 30 derajat = 90 derajat."
+    },
+    {
+      "id": "smp-mtk-032",
+      "topicId": "k5-mtk-06",
+      "difficulty": "mudah",
+      "questionText": "Sudut yang memiliki besar 135 derajat termasuk ke dalam jenis sudut ...",
+      "options": {
+        "A": "Lancip",
+        "B": "Siku-siku",
+        "C": "Lurus",
+        "D": "Tumpul"
+      },
+      "correctOption": "D",
+      "explanation": "Sudut tumpul adalah sudut yang besarnya lebih dari 90 derajat dan kurang dari 180 derajat. Jadi 135 derajat termasuk sudut tumpul."
+    },
+    {
+      "id": "smp-mtk-033",
+      "topicId": "k5-mtk-06",
+      "difficulty": "mudah",
+      "questionText": "Pada sebuah segitiga ABC, besar sudut A adalah 55 derajat dan sudut B adalah 75 derajat. Besar sudut C adalah ...",
+      "options": {
+        "A": "50 derajat",
+        "B": "40 derajat",
+        "C": "60 derajat",
+        "D": "65 derajat"
+      },
+      "correctOption": "A",
+      "explanation": "Jumlah ketiga sudut dalam segitiga adalah 180 derajat. Jadi sudut C = 180 - (55 + 75) = 180 - 130 = 50 derajat."
+    },
+    {
+      "id": "smp-mtk-034",
+      "topicId": "k5-mtk-06",
+      "difficulty": "menengah",
+      "questionText": "Besar sudut terkecil yang dibentuk oleh kedua jarum jam pada pukul 04.30 adalah ...",
+      "options": {
+        "A": "30 derajat",
+        "B": "45 derajat",
+        "C": "60 derajat",
+        "D": "75 derajat"
+      },
+      "correctOption": "B",
+      "explanation": "Pada pukul 04.30, jarum panjang tepat di angka 6 (180 derajat) dan jarum pendek tepat di tengah antara angka 4 dan 5 (4,5 x 30 = 135 derajat). Selisihnya adalah 180 - 135 = 45 derajat."
+    },
+    {
+      "id": "smp-mtk-035",
+      "topicId": "k5-mtk-06",
+      "difficulty": "menengah",
+      "questionText": "Pada sebuah trapesium siku-siku ABCD, terdapat dua sudut siku-siku (90 derajat) dan satu sudut lancip berukuran 65 derajat. Besar sudut keempat pada trapesium tersebut adalah ...",
+      "options": {
+        "A": "105 derajat",
+        "B": "125 derajat",
+        "C": "115 derajat",
+        "D": "135 derajat"
+      },
+      "correctOption": "C",
+      "explanation": "Jumlah keempat sudut segi empat selalu 360 derajat. Maka sudut keempat = 360 - (90 + 90 + 65) = 360 - 245 = 115 derajat."
+    },
+    {
+      "id": "smp-mtk-036",
+      "topicId": "k5-mtk-07",
+      "difficulty": "mudah",
+      "questionText": "Data nilai ulangan Matematika 8 siswa kelas V adalah: 70, 80, 90, 80, 75, 85, 80, 95. Nilai yang paling sering muncul dan nilai tertinggi berturut-turut adalah ...",
+      "options": {
+        "A": "75 dan 95",
+        "B": "80 dan 90",
+        "C": "85 dan 95",
+        "D": "80 dan 95"
+      },
+      "correctOption": "D",
+      "explanation": "Nilai 80 muncul sebanyak 3 kali (paling sering), sedangkan nilai terbesar pada data tersebut adalah 95."
+    },
+    {
+      "id": "smp-mtk-037",
+      "topicId": "k5-mtk-07",
+      "difficulty": "mudah",
+      "questionText": "Pada sebuah diagram gambar (piktogram) penjualan buah, satu gambar apel mewakili 15 kg apel. Jika pada hari Minggu terdapat 6 gambar apel, maka banyak apel yang terjual pada hari Minggu adalah ...",
+      "options": {
+        "A": "90 kg",
+        "B": "60 kg",
+        "C": "75 kg",
+        "D": "105 kg"
+      },
+      "correctOption": "A",
+      "explanation": "Banyak apel terjual = jumlah gambar x skala = 6 x 15 kg = 90 kg."
+    },
+    {
+      "id": "smp-mtk-038",
+      "topicId": "k5-mtk-07",
+      "difficulty": "menengah",
+      "questionText": "Data tinggi badan (dalam cm) lima orang siswa adalah 142, 145, 140, 148, dan 150. Rata-rata tinggi badan kelima siswa tersebut adalah ...",
+      "options": {
+        "A": "144 cm",
+        "B": "145 cm",
+        "C": "146 cm",
+        "D": "147 cm"
+      },
+      "correctOption": "B",
+      "explanation": "Jumlah tinggi badan = 142 + 145 + 140 + 148 + 150 = 725 cm. Rata-rata = 725 / 5 = 145 cm."
+    },
+    {
+      "id": "smp-mtk-039",
+      "topicId": "k5-mtk-07",
+      "difficulty": "menengah",
+      "questionText": "Data pengunjung perpustakaan selama lima hari tercatat: Senin 32 orang, Selasa 45 orang, Rabu 28 orang, Kamis 50 orang, dan Jumat 40 orang. Selisih banyak pengunjung terbanyak dan tersedikit adalah ...",
+      "options": {
+        "A": "18 orang",
+        "B": "20 orang",
+        "C": "22 orang",
+        "D": "24 orang"
+      },
+      "correctOption": "C",
+      "explanation": "Pengunjung terbanyak terjadi pada hari Kamis (50 orang) dan tersedikit pada hari Rabu (28 orang). Selisihnya = 50 - 28 = 22 orang."
+    },
+    {
+      "id": "smp-mtk-040",
+      "topicId": "k5-mtk-07",
+      "difficulty": "menengah",
+      "questionText": "Rata-rata nilai ulangan dari 4 siswa adalah 82. Ketika nilai ulangan milik Rina digabungkan, rata-rata nilai kelima siswa menjadi 84. Nilai ulangan milik Rina adalah ...",
+      "options": {
+        "A": "86",
+        "B": "88",
+        "C": "90",
+        "D": "92"
+      },
+      "correctOption": "D",
+      "explanation": "Jumlah nilai 4 siswa = 4 x 82 = 328. Jumlah nilai 5 siswa = 5 x 84 = 420. Jadi nilai Rina = 420 - 328 = 92."
+    }
+  ]
+}

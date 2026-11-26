@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "subject": "BAHASA_INDONESIA",
+  "questions": [
+    {
+      "id": "sma-bind-001",
+      "topicId": "k8-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Bagian pembuka dalam teks laporan hasil observasi yang berisi pengertian umum atau klasifikasi objek yang diamati disebut ...",
+      "options": {
+        "A": "deskripsi bagian",
+        "B": "deskripsi manfaat",
+        "C": "definisi umum",
+        "D": "argumen penutup"
+      },
+      "correctOption": "C",
+      "explanation": "Struktur teks laporan hasil observasi dimulai dengan definisi umum (pernyataan umum), diikuti deskripsi bagian, dan diakhiri deskripsi manfaat atau simpulan."
+    },
+    {
+      "id": "sma-bind-002",
+      "topicId": "k8-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Kalimat di bawah ini yang termasuk kalimat definisi adalah ...",
+      "options": {
+        "A": "Bus kota itu berwarna biru cerah dengan tiga puluh kursi penumpang.",
+        "B": "Transportasi umum merupakan sarana angkutan yang disediakan untuk digunakan masyarakat secara bersama-sama.",
+        "C": "Banyak penumpang berdiri di dekat pintu keluar saat jam pulang kerja.",
+        "D": "Petugas bus memeriksa kartu elektronik milik setiap penumpang dengan ramah."
+      },
+      "correctOption": "B",
+      "explanation": "Kalimat definisi menjelaskan pengertian suatu objek secara umum dan ditandai dengan kata kopula seperti adalah, ialah, atau merupakan."
+    },
+    {
+      "id": "sma-bind-003",
+      "topicId": "k8-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan kalimat berikut: \"Siswa SMP Negeri 4 mengamati pertumbuhan tanaman hidroponik di kebun sekolah.\" Kata yang termasuk verba (kata kerja) pada kalimat tersebut adalah ...",
+      "options": {
+        "A": "siswa",
+        "B": "mengamati",
+        "C": "tanaman",
+        "D": "hidroponik"
+      },
+      "correctOption": "B",
+      "explanation": "Kata \"mengamati\" menunjukkan tindakan atau aktivitas sehingga termasuk verba (kata kerja), sedangkan siswa, tanaman, dan hidroponik tergolong nomina."
+    },
+    {
+      "id": "sma-bind-004",
+      "topicId": "k8-bind-02",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan kalimat berikut: \"Bersatu kita teguh, bercerai kita runtuh!\" Ungkapan singkat yang padat, mencolok, dan mudah diingat tersebut merupakan contoh ...",
+      "options": {
+        "A": "iklan komersial",
+        "B": "slogan",
+        "C": "ulasan",
+        "D": "pengumuman"
+      },
+      "correctOption": "B",
+      "explanation": "Slogan adalah perkataan atau kalimat pendek yang menarik dan mudah diingat untuk menyampaikan semangat, tujuan, atau prinsip suatu gerakan."
+    },
+    {
+      "id": "sma-bind-005",
+      "topicId": "k8-bind-02",
+      "difficulty": "mudah",
+      "questionText": "Sebuah poster yang dipasang di puskesmas menampilkan gambar cuci tangan pakai sabun disertai tulisan \"Lindungi Keluarga dari Kuman, Cuci Tangan Sebelum Makan!\". Dilihat dari tujuannya, poster tersebut termasuk jenis ...",
+      "options": {
+        "A": "iklan niaga",
+        "B": "iklan layanan masyarakat",
+        "C": "iklan penawaran jasa",
+        "D": "iklan lowongan kerja"
+      },
+      "correctOption": "B",
+      "explanation": "Poster tersebut tidak menawarkan barang atau jasa untuk keuntungan komersial, melainkan mengajak masyarakat menerapkan perilaku hidup bersih dan sehat (nonkomersial)."
+    },
+    {
+      "id": "sma-bind-006",
+      "topicId": "k8-bind-02",
+      "difficulty": "mudah",
+      "questionText": "Manakah kalimat berikut yang merupakan kalimat imperatif (perintah/imbauan) dalam sebuah poster hemat energi?",
+      "options": {
+        "A": "Penggunaan listrik di kota besar terus meningkat setiap tahun.",
+        "B": "Banyak warga belum mengetahui cara menghemat daya listrik di rumah.",
+        "C": "Matikan lampu dan peralatan elektronik yang tidak digunakan!",
+        "D": "Lampu LED memiliki daya tahan yang lebih lama dibandingkan lampu pijar."
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat imperatif bertujuan memerintah atau mengimbau pembaca melakukan tindakan langsung, seperti \"Matikan lampu...\"."
+    },
+    {
+      "id": "sma-bind-007",
+      "topicId": "k8-bind-03",
+      "difficulty": "mudah",
+      "questionText": "Ciri utama artikel ilmiah populer dibandingkan karya ilmiah murni adalah ...",
+      "options": {
+        "A": "berisi cerita khayalan yang sepenuhnya bersifat fiktif",
+        "B": "menyajikan informasi ilmiah dengan bahasa ringan agar mudah dipahami masyarakat umum",
+        "C": "hanya boleh dibaca oleh kalangan dosen dan peneliti di laboratorium",
+        "D": "tidak memerlukan fakta maupun data pendukung dari hasil pengamatan"
+      },
+      "correctOption": "B",
+      "explanation": "Artikel ilmiah populer tetap berpijak pada fakta dan gagasan ilmiah, tetapi disajikan dengan bahasa komunikatif dan populer agar mudah dipahami pembaca umum."
+    },
+    {
+      "id": "sma-bind-008",
+      "topicId": "k8-bind-03",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan kalimat berikut: \"Saat musim ujian tiba, banyak pelajar harus memeras otak demi meraih nilai memuaskan.\" Makna frasa \"memeras otak\" pada kalimat tersebut bersifat ...",
+      "options": {
+        "A": "denotatif",
+        "B": "konotatif",
+        "C": "lugas",
+        "D": "leksikal"
+      },
+      "correctOption": "B",
+      "explanation": "Frasa \"memeras otak\" bukan berarti memeras organ otak secara fisik (denotatif), melainkan bermakna kias atau konotatif yaitu berpikir sangat keras."
+    },
+    {
+      "id": "sma-bind-009",
+      "topicId": "k8-bind-03",
+      "difficulty": "mudah",
+      "questionText": "Seorang penulis artikel ilmiah populer ingin mengetahui kebiasaan membaca 100 siswa SMP secara cepat melalui daftar pertanyaan tertulis. Teknik pengumpulan data yang paling tepat digunakan adalah ...",
+      "options": {
+        "A": "kuesioner (angket)",
+        "B": "observasi alam",
+        "C": "eksperimen kimia",
+        "D": "studi naskah kuno"
+      },
+      "correctOption": "A",
+      "explanation": "Kuesioner atau angket adalah teknik pengumpulan data menggunakan daftar pertanyaan tertulis yang dibagikan kepada sejumlah responden."
+    },
+    {
+      "id": "sma-bind-010",
+      "topicId": "k8-bind-04",
+      "difficulty": "mudah",
+      "questionText": "Dalam teks ulasan atau resensi buku fiksi, bagian yang berisi ringkasan singkat jalan cerita tanpa membocorkan akhir cerita secara berlebihan disebut ...",
+      "options": {
+        "A": "identitas karya",
+        "B": "sinopsis",
+        "C": "evaluasi",
+        "D": "rekomendasi"
+      },
+      "correctOption": "B",
+      "explanation": "Sinopsis adalah ringkasan alur atau gambaran isi cerita dalam karya fiksi yang ditulis pada bagian teks ulasan."
+    },
+    {
+      "id": "sma-bind-011",
+      "topicId": "k8-bind-04",
+      "difficulty": "mudah",
+      "questionText": "Penggunaan konjungsi kausalitas (sebab-akibat) yang tepat dalam ulasan novel terdapat pada kalimat ...",
+      "options": {
+        "A": "Novel ini sangat menarik, sedangkan sampul bukunya terkesan terlalu sederhana.",
+        "B": "Alur cerita terasa lambat pada bab awal karena penulis terlalu banyak menguraikan latar tempat.",
+        "C": "Pembaca dapat memilih novel cetak atau versi buku elektronik sesuai kebutuhan.",
+        "D": "Tokoh utama digambarkan sebagai anak yang jujur dan gemar menolong."
+      },
+      "correctOption": "B",
+      "explanation": "Kata hubung \"karena\" menyatakan hubungan sebab-akibat (kausalitas) antara lambatnya alur cerita dan uraian latar yang panjang."
+    },
+    {
+      "id": "sma-bind-012",
+      "topicId": "k8-bind-05",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan larik puisi berikut: \"Gemericik air sungai memeluk batu-batu sunyi.\" Larik tersebut membangkitkan citraan ...",
+      "options": {
+        "A": "penglihatan (visual)",
+        "B": "pendengaran (auditori)",
+        "C": "penciuman (olfaktori)",
+        "D": "pengecapan"
+      },
+      "correctOption": "B",
+      "explanation": "Kata \"gemericik\" merangsang indra pendengaran pembaca sehingga termasuk citraan auditori."
+    },
+    {
+      "id": "sma-bind-013",
+      "topicId": "k8-bind-05",
+      "difficulty": "mudah",
+      "questionText": "Puisi yang menggunakan kata-kata polos, lugas, dan maknanya langsung dapat dipahami pembaca tanpa banyak perlambangan disebut puisi ...",
+      "options": {
+        "A": "prismatis",
+        "B": "diafan",
+        "C": "epigram",
+        "D": "balada"
+      },
+      "correctOption": "B",
+      "explanation": "Puisi diafan (puisi polos) memakai kata-kata yang tidak banyak mengandung kiasan rumit sehingga maknanya jernih dan mudah ditangkap."
+    },
+    {
+      "id": "sma-bind-014",
+      "topicId": "k8-bind-05",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan larik puisi berikut: \"Dingin angin malam menusuk kulitku yang gemetar.\" Citraan yang paling dominan pada larik tersebut adalah citraan ...",
+      "options": {
+        "A": "taktil (perabaan)",
+        "B": "auditori (pendengaran)",
+        "C": "olfaktori (penciuman)",
+        "D": "visual (penglihatan)"
+      },
+      "correctOption": "A",
+      "explanation": "Sensasi \"dingin\" yang \"menusuk kulit\" dirasakan oleh indra peraba/kulit, sehingga termasuk citraan taktil."
+    },
+    {
+      "id": "sma-bind-015",
+      "topicId": "k8-bind-06",
+      "difficulty": "mudah",
+      "questionText": "Metode berpidato dengan cara menyiapkan catatan kecil berisi garis-garis besar materi tanpa membaca teks secara utuh disebut metode ...",
+      "options": {
+        "A": "manuskrip",
+        "B": "memoriter",
+        "C": "ekstemporan",
+        "D": "impromptu"
+      },
+      "correctOption": "C",
+      "explanation": "Metode ekstemporan adalah teknik berpidato dengan menyiapkan kerangka atau catatan garis besar isi pidato, lalu mengembangkannya secara lisan di hadapan hadirin."
+    },
+    {
+      "id": "sma-bind-016",
+      "topicId": "k8-bind-06",
+      "difficulty": "mudah",
+      "questionText": "Bagian penutup sebuah teks pidato umumnya berisi ...",
+      "options": {
+        "A": "salam pembuka dan penghormatan kepada tamu undangan",
+        "B": "rincian latar belakang masalah dan data statistik lengkap",
+        "C": "simpulan, ajakan, permohonan maaf, dan salam penutup",
+        "D": "perkenalan diri pembicara beserta riwayat pendidikannya"
+      },
+      "correctOption": "C",
+      "explanation": "Struktur penutup pidato memuat ringkasan atau simpulan, imbauan/harapan, ucapan terima kasih serta permohonan maaf atas kekurangan, dan salam penutup."
+    },
+    {
+      "id": "sma-bind-017",
+      "topicId": "k8-bind-06",
+      "difficulty": "mudah",
+      "questionText": "Kalimat sapaan pembuka pidato resmi di lingkungan sekolah yang paling santun dan efektif adalah ...",
+      "options": {
+        "A": "Kepada seluruh hadirin sekalian yang terhormat, dengarkanlah pidato saya.",
+        "B": "Yang terhormat Ibu Kepala Sekolah, Bapak dan Ibu Guru, serta teman-teman yang saya banggakan.",
+        "C": "Yang paling terhormat para guru-guru dan semua murid-murid di sekolah ini.",
+        "D": "Untuk Bapak Kepala Sekolah dan semua teman-teman, waktu dan tempat saya persilakan."
+      },
+      "correctOption": "B",
+      "explanation": "Pilihan B menyusun sapaan secara runtut berdasarkan urutan penghormatan serta tidak mengandung pemborosan kata seperti \"para guru-guru\" atau \"hadirin sekalian\"."
+    },
+    {
+      "id": "sma-bind-018",
+      "topicId": "k8-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Penggunaan tanda koma yang tepat dalam perincian sesuai EYD V terdapat pada kalimat ...",
+      "options": {
+        "A": "Peneliti membawa buku catatan, kamera, dan alat ukur ke lapangan.",
+        "B": "Peneliti membawa buku catatan, kamera dan, alat ukur ke lapangan.",
+        "C": "Peneliti membawa, buku catatan, kamera, dan alat ukur ke lapangan.",
+        "D": "Peneliti membawa buku catatan kamera dan alat ukur ke lapangan."
+      },
+      "correctOption": "A",
+      "explanation": "Sesuai EYD V, tanda koma dipakai di antara unsur-unsur dalam perincian lebih dari dua unsur, termasuk sebelum kata hubung \"dan\" pada unsur terakhir."
+    },
+    {
+      "id": "sma-bind-019",
+      "topicId": "k8-bind-04",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan kalimat berikut: \"Pengulas menilai bahwa alur cerita dalam novel tersebut sangat menegangkan sejak halaman pertama.\" Kata \"bahwa\" pada kalimat tersebut berfungsi sebagai konjungsi ...",
+      "options": {
+        "A": "temporal",
+        "B": "penerang",
+        "C": "pemilihan",
+        "D": "syarat"
+      },
+      "correctOption": "B",
+      "explanation": "Konjungsi penerang (seperti bahwa, yakni, yaitu) berfungsi menerangkan kata atau klausa yang mendahuluinya."
+    },
+    {
+      "id": "sma-bind-020",
+      "topicId": "k8-bind-06",
+      "difficulty": "mudah",
+      "questionText": "Bentuk nominalisasi (pembentukan kata benda) dari kata kerja \"melestarikan\" yang tepat untuk melengkapi kalimat \"... lingkungan sekolah menjadi tanggung jawab seluruh warga sekolah\" adalah ...",
+      "options": {
+        "A": "dilestarikan",
+        "B": "pelestarian",
+        "C": "terlestarikan",
+        "D": "melestari"
+      },
+      "correctOption": "B",
+      "explanation": "Nominalisasi mengubah kata kerja menjadi kata benda menggunakan imbuhan seperti pe-an, ke-an, atau -an. Bentuk nominalisasi dari melestarikan adalah pelestarian."
+    },
+    {
+      "id": "sma-bind-021",
+      "topicId": "k8-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Bacalah paragraf teks LHO berikut! \"Sepeda listrik merupakan alat transportasi roda dua yang digerakkan oleh motor listrik bertenaga baterai isi ulang. Baterai tersebut umumnya membutuhkan waktu pengisian daya sekitar empat hingga enam jam untuk menempuh jarak 40 kilometer. Kendaraan ini memiliki pedal kayuh seperti sepeda biasa sehingga tetap dapat dikayuh ketika daya baterai habis.\" Gagasan utama paragraf tersebut adalah ...",
+      "options": {
+        "A": "cara merawat baterai sepeda listrik agar tahan lama",
+        "B": "pengertian dan karakteristik kerja sepeda listrik",
+        "C": "keunggulan sepeda listrik dibandingkan sepeda motor bensin",
+        "D": "harga jual sepeda listrik di pasar kendaraan modern"
+      },
+      "correctOption": "B",
+      "explanation": "Kalimat pertama mendefinisikan sepeda listrik, sedangkan kalimat kedua dan ketiga memerinci kemampuan baterai serta fitur pedal kayuhnya."
+    },
+    {
+      "id": "sma-bind-022",
+      "topicId": "k8-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Cermati kalimat-kalimat berikut!\n(1) Mangga arumanis memiliki daging buah berwarna kuning tua dan berserat halus.\n(2) Pohon mangga adalah tanaman buah tahunan yang berasal dari wilayah Asia Selatan.\n(3) Daun pohon mangga berbentuk memanjang dengan ujung meruncing dan tulang daun menyirip.\n(4) Buah mangga yang sudah matang mengeluarkan aroma harum yang khas.\n\nKalimat definisi ditunjukkan oleh nomor ...",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correctOption": "B",
+      "explanation": "Kalimat (2) menggunakan kopula \"adalah\" untuk menyatakan definisi umum pohon mangga, sedangkan kalimat (1), (3), dan (4) merupakan kalimat deskripsi ciri fisik."
+    },
+    {
+      "id": "sma-bind-023",
+      "topicId": "k8-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Penggunaan tanda titik koma (;) yang tepat untuk memisahkan bagian-bagian perincian dalam kalimat majemuk sesuai EYD V terdapat pada kalimat ...",
+      "options": {
+        "A": "Agenda pengamatan meliputi; pencatatan suhu udara; pengukuran tinggi tanaman; dan pemotretan daun.",
+        "B": "Tim pertama bertugas mengamati jenis serangga di taman; tim kedua mencatat jenis tumbuhan berbunga; dan tim ketiga mendata jumlah pengunjung.",
+        "C": "Setiap pengamat wajib membawa; buku catatan, pensil, dan penggaris.",
+        "D": "Hari ini cuaca sangat cerah; sehingga pengamatan dapat berjalan lancar."
+      },
+      "correctOption": "B",
+      "explanation": "Sesuai EYD V, tanda titik koma dipakai untuk memisahkan bagian-bagian kalimat perincian yang setara atau bagian kalimat majemuk setara sebagai pengganti kata hubung."
+    },
+    {
+      "id": "sma-bind-024",
+      "topicId": "k8-bind-02",
+      "difficulty": "menengah",
+      "questionText": "Sebuah iklan produk botol minum berbunyi: \"Tetap Segar Sepanjang Hari Tanpa Sampah Plastik Sekali Pakai! Gunakan Botol Baja Tahan Karat EcoCool, Menjaga Minuman Tetap Dingin 12 Jam.\" Unsur persuasif yang paling menonjol dalam iklan tersebut adalah ...",
+      "options": {
+        "A": "ancaman hukum bagi pengguna plastik sekali pakai",
+        "B": "manfaat ganda berupa kesegaran minuman dan kepedulian terhadap pengurangan sampah plastik",
+        "C": "penawaran potongan harga khusus bagi pembeli pertama",
+        "D": "perbandingan harga botol baja dengan harga air mineral kemasan"
+      },
+      "correctOption": "B",
+      "explanation": "Iklan tersebut membujuk calon pembeli melalui dua nilai manfaat: menjaga suhu minuman tetap dingin selama 12 jam sekaligus mengurangi sampah plastik sekali pakai."
+    },
+    {
+      "id": "sma-bind-025",
+      "topicId": "k8-bind-02",
+      "difficulty": "menengah",
+      "questionText": "Perbedaan mendasar antara iklan, slogan, dan poster terletak pada unsur penyajiannya. Pernyataan berikut yang paling tepat menjelaskan perbedaan ketiganya adalah ...",
+      "options": {
+        "A": "Iklan hanya menggunakan kata-kata tanpa gambar, sedangkan slogan selalu memuat suara dan gerak.",
+        "B": "Slogan mengutamakan kekuatan kata-kata pendek tanpa gambar wajib, poster memadukan kata dan gambar di media cetak/pajang, sedangkan iklan dapat memadukan kata, gambar, suara, dan gerak.",
+        "C": "Poster selalu bersifat komersial untuk menjual barang, sedangkan iklan hanya bersifat sosial.",
+        "D": "Iklan tidak boleh dipasang di ruang publik, sedangkan slogan hanya boleh disampaikan melalui radio."
+      },
+      "correctOption": "B",
+      "explanation": "Slogan mengandalkan teks ringkas yang mudah diingat, poster mengandalkan perpaduan teks dan gambar pada media visual di tempat umum, sedangkan iklan dapat memakai kombinasi teks, gambar, audio, maupun video."
+    },
+    {
+      "id": "sma-bind-026",
+      "topicId": "k8-bind-03",
+      "difficulty": "menengah",
+      "questionText": "Bacalah penggalan artikel ilmiah populer berikut! \"Tidur yang cukup berperan penting dalam menjaga daya ingat pelajar. Otak dapat diibaratkan seperti perpustakaan yang sedang menata ulang ribuan buku pada malam hari. Ketika waktu tidur kurang dari tujuh jam, proses penataan informasi tersebut terganggu sehingga siswa lebih sulit berkonsentrasi keesokan paginya.\" Kalimat kedua pada paragraf tersebut menggunakan teknik pengembangan ...",
+      "options": {
+        "A": "analogi",
+        "B": "definisi",
+        "C": "pertentangan",
+        "D": "kronologi"
+      },
+      "correctOption": "A",
+      "explanation": "Kalimat kedua membandingkan dua hal berbeda (cara kerja otak saat tidur dengan perpustakaan yang menata buku) berdasarkan kesamaan prosesnya, yang disebut analogi."
+    },
+    {
+      "id": "sma-bind-027",
+      "topicId": "k8-bind-03",
+      "difficulty": "menengah",
+      "questionText": "Bacalah paragraf berikut!\n(1) Berdasarkan survei Kementerian Kesehatan tahun 2023, konsumsi minuman berpemanis di kalangan remaja terus meningkat.\n(2) Kandungan gula tambahan yang berlebihan dapat meningkatkan risiko gangguan metabolisme.\n(3) Oleh karena itu, sekolah sudah seharusnya membatasi penjualan minuman berkadar gula tinggi di kantin.\n(4) Setiap kemasan minuman resmi wajib mencantumkan informasi nilai gizi pada labelnya.\n\nKalimat yang merupakan opini penulis ditunjukkan oleh nomor ...",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat (3) mengandung pendapat dan anjuran subjektif penulis yang ditandai dengan frasa \"sudah seharusnya\", sedangkan kalimat (1), (2), dan (4) merujuk pada data dan fakta."
+    },
+    {
+      "id": "sma-bind-028",
+      "topicId": "k8-bind-03",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kalimat berikut: \"Minat baca masyarakat di kota besar mulai bergeser ke buku digital. ..., buku cetak tetap memiliki penggemar setia karena dianggap lebih nyaman dibaca dalam waktu lama.\" Konjungsi antarkalimat yang paling tepat untuk mengisi bagian rumpang tersebut adalah ...",
+      "options": {
+        "A": "Oleh karena itu",
+        "B": "Dengan demikian",
+        "C": "Meskipun demikian",
+        "D": "Selain itu"
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat pertama dan kedua menyatakan hubungan pertentangan (pergeseran ke buku digital versus ketertarikan tetap pada buku cetak), sehingga konjungsi antarkalimat yang tepat adalah Meskipun demikian."
+    },
+    {
+      "id": "sma-bind-029",
+      "topicId": "k8-bind-04",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kutipan ulasan buku berikut! \"Novel Senja di Pelabuhan Kecil berhasil menghadirkan latar suasana kota pesisir pada tahun 1980-an dengan sangat hidup. Bahasa yang digunakan pengarang mengalir lancar dan mudah diikuti pembaca remaja. Sayangnya, penyelesaian konflik tokoh utama terasa terlalu terburu-buru pada dua bab terakhir.\" Kutipan tersebut merupakan bagian struktur teks ulasan yang disebut ...",
+      "options": {
+        "A": "identitas buku",
+        "B": "orientasi",
+        "C": "evaluasi (kelebihan dan kekurangan)",
+        "D": "sinopsis lengkap"
+      },
+      "correctOption": "C",
+      "explanation": "Paragraf tersebut menguraikan penilaian kelebihan karya (latar hidup, bahasa mengalir) dan kekurangannya (penyelesaian konflik terburu-buru), yang merupakan bagian evaluasi."
+    },
+    {
+      "id": "sma-bind-030",
+      "topicId": "k8-bind-04",
+      "difficulty": "menengah",
+      "questionText": "Manakah di bawah ini yang merupakan kalimat majemuk bertingkat (kalimat kompleks) hubungan syarat?",
+      "options": {
+        "A": "Pembaca akan mudah memahami pesan cerpen ini apabila mencermati dialog antartokohnya secara saksama.",
+        "B": "Buku kumpulan puisi tersebut dicetak ulang karena mendapat sambutan hangat dari pembaca.",
+        "C": "Meskipun sampul bukunya sederhana, isi cerita di dalamnya sarat akan nilai kemanusiaan.",
+        "D": "Pengarang mulai menulis naskah drama itu ketika masih duduk di bangku sekolah menengah."
+      },
+      "correctOption": "A",
+      "explanation": "Konjungsi \"apabila\" (atau jika/kalau) menandai anak kalimat hubungan syarat, sedangkan karena menyatakan sebab, meskipun menyatakan konsesif, dan ketika menyatakan waktu."
+    },
+    {
+      "id": "sma-bind-031",
+      "topicId": "k8-bind-04",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kutipan cerita berikut! \"Setiap sore, Pak Kartono duduk di beranda kayu sambil memperbaiki jam dinding tua milik warga kampung. Meskipun penglihatannya tak lagi setajam dahulu, ketelitiannya tetap menjadi buah bibir di desa itu.\" Makna ungkapan \"buah bibir\" dalam kutipan fiksi tersebut adalah ...",
+      "options": {
+        "A": "bahan pembicaraan orang banyak",
+        "B": "ejekan yang menyakitkan hati",
+        "C": "penghargaan resmi dari pemerintah",
+        "D": "barang berharga yang diwariskan"
+      },
+      "correctOption": "A",
+      "explanation": "Ungkapan \"buah bibir\" bermakna konotatif sebagai topik pembicaraan atau perbincangan banyak orang (dalam konteks ini karena ketelitiannya yang dikagumi)."
+    },
+    {
+      "id": "sma-bind-032",
+      "topicId": "k8-bind-05",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan penggalan puisi berikut!\nDi atas perahu tua yang rapuh,\nAyah mendayung menembus kabut subuh,\nKeringatnya jatuh menyatu dengan asin laut,\nDemi sepiring nasi agar anak-anaknya tak ikut larut.\n\nTema dan suasana yang paling tepat menggambarkan penggalan puisi tersebut adalah ...",
+      "options": {
+        "A": "keindahan wisata bahari dengan suasana gembira",
+        "B": "perjuangan seorang ayah mencari nafkah dengan suasana haru",
+        "C": "persahabatan para nelayan dengan suasana jenaka",
+        "D": "keputusasaan menghadapi badai laut dengan suasana marah"
+      },
+      "correctOption": "B",
+      "explanation": "Puisi melukiskan kerja keras ayah melaut sejak subuh meski perahunya tua demi menafkahi anak-anaknya, sehingga bertema perjuangan orang tua dengan suasana mengharukan."
+    },
+    {
+      "id": "sma-bind-033",
+      "topicId": "k8-bind-05",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan larik puisi berikut!\n(1) Langit senja menyalakan jingga di ufuk barat.\n(2) Bau tanah basah meruap usai hujan reda.\n(3) Seruling bambu merintih pelan dari balik bukit.\n(4) Ombak memecah karang, menyisakan buih putih.\n\nLarik puisi yang mengandung citraan penciuman (olfaktori) ditunjukkan oleh nomor ...",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correctOption": "B",
+      "explanation": "Frasa \"bau tanah basah meruap\" melibatkan indra penciuman sehingga merupakan citraan olfaktori. Larik (1) dan (4) visual, sedangkan larik (3) auditori."
+    },
+    {
+      "id": "sma-bind-034",
+      "topicId": "k8-bind-05",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan larik puisi berikut: \"Rindu ini menumpuk setinggi gunung, menenggelamkan seluruh sabarku.\" Majas yang paling dominan dalam larik tersebut adalah ...",
+      "options": {
+        "A": "simile",
+        "B": "hiperbola",
+        "C": "litotes",
+        "D": "eufemisme"
+      },
+      "correctOption": "B",
+      "explanation": "Majas hiperbola melebih-lebihkan keadaan secara ekstrem untuk memberi kesan mendalam, seperti \"rindu menumpuk setinggi gunung\" dan \"menenggelamkan seluruh sabarku\"."
+    },
+    {
+      "id": "sma-bind-035",
+      "topicId": "k8-bind-06",
+      "difficulty": "menengah",
+      "questionText": "Bacalah penggalan pidato berikut! \"Hadirin yang berbahagia, sampah plastik yang kita buang sembarangan hari ini akan menjadi ancaman nyata bagi masa depan anak cucu kita. Apakah kita tega mewariskan bumi yang sesak oleh limbah kepada generasi penerus? Oleh sebab itu, mari kita mulai memilah sampah dari rumah sejak hari ini.\" Kata emotif yang digunakan pembicara untuk menggugah kepedulian hadirin pada penggalan pidato tersebut adalah ...",
+      "options": {
+        "A": "memilah dan hari ini",
+        "B": "ancaman nyata dan tega",
+        "C": "rumah dan generasi",
+        "D": "sampah plastik dan limbah"
+      },
+      "correctOption": "B",
+      "explanation": "Kata \"ancaman nyata\" dan \"tega\" membangkitkan rasa khawatir dan tanggung jawab emosional pendengar sehingga termasuk kata emotif dalam pidato persuasif."
+    },
+    {
+      "id": "sma-bind-036",
+      "topicId": "k8-bind-06",
+      "difficulty": "menengah",
+      "questionText": "Dalam sebuah acara perpisahan kelas, ketua OSIS ditunjuk secara mendadak untuk menyampaikan sambutan di panggung tanpa sempat membuat teks maupun catatan apa pun. Metode berpidato yang digunakan ketua OSIS tersebut adalah ...",
+      "options": {
+        "A": "impromptu",
+        "B": "manuskrip",
+        "C": "memoriter",
+        "D": "ekstemporan"
+      },
+      "correctOption": "A",
+      "explanation": "Metode impromptu adalah penyampaian pidato secara spontan atau serta-merta tanpa persiapan naskah ataupun catatan sebelumnya."
+    },
+    {
+      "id": "sma-bind-037",
+      "topicId": "k8-bind-06",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan kalimat pidato berikut: \"Dengan adanya ... ruang baca di setiap sudut sekolah, diharapkan minat baca siswa dapat meningkat pesat.\" Kata hasil nominalisasi yang paling tepat untuk melengkapi kalimat tersebut adalah ...",
+      "options": {
+        "A": "disediakan",
+        "B": "penyediaan",
+        "C": "menyediakan",
+        "D": "tersedia"
+      },
+      "correctOption": "B",
+      "explanation": "Setelah frasa \"dengan adanya\" diperlukan nomina (kata benda) hasil nominalisasi kata kerja \"menyediakan\", yaitu \"penyediaan\"."
+    },
+    {
+      "id": "sma-bind-038",
+      "topicId": "k8-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Cermati penulisan kata serapan dan istilah baku berikut!\n(1) apotek, (2) antri, (3) aktifitas, (4) risiko.\nKata yang penulisannya SUDAH baku sesuai KBBI dan EYD V ditunjukkan oleh nomor ...",
+      "options": {
+        "A": "(1) dan (2)",
+        "B": "(1) dan (4)",
+        "C": "(2) dan (3)",
+        "D": "(3) dan (4)"
+      },
+      "correctOption": "B",
+      "explanation": "Bentuk baku dalam KBBI adalah apotek (bukan apotik), antre (bukan antri), aktivitas (bukan aktifitas), dan risiko (bukan resiko). Jadi yang sudah baku adalah (1) dan (4)."
+    },
+    {
+      "id": "sma-bind-039",
+      "topicId": "k8-bind-03",
+      "difficulty": "menengah",
+      "questionText": "Bacalah paragraf berikut! \"Pemanfaatan panel surya di atap rumah semakin diminati warga perkotaan. Selain menekan biaya tagihan listrik bulanan, penggunaan energi matahari juga membantu mengurangi emisi karbon. Meskipun biaya pemasangan awalnya cukup tinggi, investasi tersebut akan kembali dalam beberapa tahun pemakaian.\" Simpulan yang paling tepat berdasarkan paragraf tersebut adalah ...",
+      "options": {
+        "A": "Panel surya hanya dapat dipasang oleh warga berpenghasilan tinggi di perkotaan.",
+        "B": "Penggunaan panel surya menguntungkan secara ekonomi dan ramah lingkungan meski membutuhkan biaya awal.",
+        "C": "Tagihan listrik rumah tangga akan hilang seluruhnya apabila memasang satu panel surya.",
+        "D": "Biaya pemasangan panel surya lebih murah dibandingkan seluruh peralatan listrik rumah tangga."
+      },
+      "correctOption": "B",
+      "explanation": "Paragraf menyebutkan manfaat ekonomi (menekan tagihan listrik, balik modal dalam beberapa tahun) dan manfaat lingkungan (mengurangi emisi karbon), meskipun biaya pemasangan awalnya tinggi."
+    },
+    {
+      "id": "sma-bind-040",
+      "topicId": "k8-bind-04",
+      "difficulty": "menengah",
+      "questionText": "Manakah kalimat ulasan karya fiksi di bawah ini yang menggunakan huruf kapital dan tanda baca sesuai kaidah EYD V?",
+      "options": {
+        "A": "Novel Negeri Lima Menara karya Ahmad Fuadi mengisahkan persahabatan enam santri di Pondok Madani.",
+        "B": "Cerpen berjudul Robohnya Surau Kami Karya A.A. Navis sangat populer di kalangan pelajar.",
+        "C": "Kumpulan puisi berjudul Hujan Bulan Juni karya Sapardi Djoko Damono Menggambarkan ketulusan cinta.",
+        "D": "Dalam novel Perahu Kertas, Dewi Lestari menuliskan kisah Perjalanan mimpi dua anak muda."
+      },
+      "correctOption": "A",
+      "explanation": "Pada pilihan A, judul novel (Negeri Lima Menara), kata tugas \"karya\", nama pengarang (Ahmad Fuadi), dan nama tempat (Pondok Madani) ditulis tepat. Pilihan B salah mengapitalkan \"Karya\" dan tidak mengapit judul cerpen dengan tanda petik; pilihan C salah mengapitalkan \"Menggambarkan\"; pilihan D salah mengapitalkan kata biasa \"Perjalanan\"."
+    }
+  ]
+}

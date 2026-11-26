@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "subject": "AGAMA_ISLAM",
+  "questions": [
+    {
+      "id": "sma-pai-001",
+      "topicId": "k8-pai-01",
+      "difficulty": "mudah",
+      "questionText": "Menurut QS. Ar-Rum ayat 41, kerusakan yang terjadi di darat dan di laut disebabkan oleh ...",
+      "options": {
+        "A": "Perubahan musim yang tidak menentu",
+        "B": "Perbuatan tangan manusia sendiri",
+        "C": "Jumlah penduduk bumi yang semakin sedikit",
+        "D": "Aktivitas hewan liar di hutan"
+      },
+      "correctOption": "B",
+      "explanation": "QS. Ar-Rum ayat 41 menegaskan bahwa telah tampak kerusakan di darat dan di laut disebabkan oleh perbuatan tangan manusia."
+    },
+    {
+      "id": "sma-pai-002",
+      "topicId": "k8-pai-01",
+      "difficulty": "mudah",
+      "questionText": "Sikap seorang pelajar yang mencerminkan pengamalan ajaran Islam tentang pelestarian alam adalah ...",
+      "options": {
+        "A": "Membuang sampah plastik ke sungai agar cepat hanyut",
+        "B": "Membiarkan keran air tetap terbuka setelah selesai berwudu",
+        "C": "Memilah sampah dan menanam pohon di lingkungan sekolah",
+        "D": "Membakar sampah dedaunan di dekat kelas saat jam belajar"
+      },
+      "correctOption": "C",
+      "explanation": "Memilah sampah dan menanam pohon adalah tindakan nyata menjaga kelestarian lingkungan serta mencegah kerusakan alam."
+    },
+    {
+      "id": "sma-pai-003",
+      "topicId": "k8-pai-02",
+      "difficulty": "mudah",
+      "questionText": "Kitab suci yang diturunkan Allah Swt. kepada Nabi Dawud a.s. untuk menjadi pedoman umat Bani Israil adalah ...",
+      "options": {
+        "A": "Taurat",
+        "B": "Zabur",
+        "C": "Injil",
+        "D": "Al-Qur'an"
+      },
+      "correctOption": "B",
+      "explanation": "Kitab Zabur diturunkan kepada Nabi Dawud a.s., Taurat kepada Nabi Musa a.s., Injil kepada Nabi Isa a.s., dan Al-Qur'an kepada Nabi Muhammad saw."
+    },
+    {
+      "id": "sma-pai-004",
+      "topicId": "k8-pai-02",
+      "difficulty": "mudah",
+      "questionText": "Wahyu Allah Swt. yang diturunkan kepada para nabi dalam bentuk lembaran-lembaran terpisah yang belum dibukukan menjadi kitab disebut ...",
+      "options": {
+        "A": "Mushaf",
+        "B": "Suhuf",
+        "C": "Hadis",
+        "D": "Fatwa"
+      },
+      "correctOption": "B",
+      "explanation": "Suhuf adalah lembaran-lembaran wahyu Allah Swt. yang diturunkan kepada nabi tertentu seperti Nabi Ibrahim a.s. dan Nabi Musa a.s."
+    },
+    {
+      "id": "sma-pai-005",
+      "topicId": "k8-pai-03",
+      "difficulty": "mudah",
+      "questionText": "Sifat dapat dipercaya dalam menjaga titipan, rahasia, maupun tanggung jawab pekerjaan disebut ...",
+      "options": {
+        "A": "Istiqamah",
+        "B": "Amanah",
+        "C": "Qanaah",
+        "D": "Tawadu"
+      },
+      "correctOption": "B",
+      "explanation": "Amanah artinya dapat dipercaya dan menunaikan tanggung jawab yang dibebankan dengan penuh kesungguhan."
+    },
+    {
+      "id": "sma-pai-006",
+      "topicId": "k8-pai-03",
+      "difficulty": "mudah",
+      "questionText": "Kesesuaian antara perkataan, niat dalam hati, dan perbuatan nyata merupakan pengertian dari sifat ...",
+      "options": {
+        "A": "Jujur",
+        "B": "Dermawan",
+        "C": "Pemaaf",
+        "D": "Sabar"
+      },
+      "correctOption": "A",
+      "explanation": "Jujur (shiddiq) adalah keselarasan antara hati, ucapan, dan perbuatan dengan kenyataan yang sebenarnya."
+    },
+    {
+      "id": "sma-pai-007",
+      "topicId": "k8-pai-04",
+      "difficulty": "mudah",
+      "questionText": "Salat sunah dua rakaat yang dilaksanakan ketika terjadi peristiwa gerhana matahari disebut salat ...",
+      "options": {
+        "A": "Istisqa",
+        "B": "Kusuf",
+        "C": "Istikharah",
+        "D": "Tahajud"
+      },
+      "correctOption": "B",
+      "explanation": "Salat gerhana matahari disebut salat Kusuf, sedangkan salat gerhana bulan disebut salat Khusuf."
+    },
+    {
+      "id": "sma-pai-008",
+      "topicId": "k8-pai-04",
+      "difficulty": "mudah",
+      "questionText": "Ketika terjadi musim kemarau berkepanjangan sehingga masyarakat mengalami kekeringan, umat Islam disunahkan melaksanakan salat ...",
+      "options": {
+        "A": "Istisqa",
+        "B": "Khusuf",
+        "C": "Dhuha",
+        "D": "Witir"
+      },
+      "correctOption": "A",
+      "explanation": "Salat Istisqa adalah salat sunah dua rakaat yang dilaksanakan untuk memohon turunnya hujan kepada Allah Swt."
+    },
+    {
+      "id": "sma-pai-009",
+      "topicId": "k8-pai-04",
+      "difficulty": "mudah",
+      "questionText": "Hukum melaksanakan salat jenazah atas seorang Muslim yang telah meninggal dunia adalah ...",
+      "options": {
+        "A": "Fardu ain",
+        "B": "Fardu kifayah",
+        "C": "Sunah muakkad",
+        "D": "Sunah ghairu muakkad"
+      },
+      "correctOption": "B",
+      "explanation": "Salat jenazah hukumnya fardu kifayah, yakni kewajiban kolektif yang gugur apabila sudah dilaksanakan oleh sebagian umat Islam."
+    },
+    {
+      "id": "sma-pai-010",
+      "topicId": "k8-pai-05",
+      "difficulty": "mudah",
+      "questionText": "Lembaga pusat pengembangan ilmu pengetahuan dan perpustakaan terbesar pada masa Dinasti Abbasiyah di Baghdad adalah ...",
+      "options": {
+        "A": "Baitul Mal",
+        "B": "Baitul Hikmah",
+        "C": "Darul Arqam",
+        "D": "Universitas Al-Azhar"
+      },
+      "correctOption": "B",
+      "explanation": "Baitul Hikmah adalah pusat kajian, penerjemahan, dan perpustakaan termasyhur pada masa Dinasti Abbasiyah."
+    },
+    {
+      "id": "sma-pai-011",
+      "topicId": "k8-pai-05",
+      "difficulty": "mudah",
+      "questionText": "Ilmuwan Muslim pada masa Dinasti Abbasiyah yang dikenal sebagai Bapak Aljabar dan pengarang kitab Al-Jabr wal Muqabalah adalah ...",
+      "options": {
+        "A": "Ibnu Sina",
+        "B": "Al-Khawarizmi",
+        "C": "Jabir bin Hayyan",
+        "D": "Al-Kindi"
+      },
+      "correctOption": "B",
+      "explanation": "Muhammad bin Musa Al-Khawarizmi berjasa besar dalam matematika, khususnya aljabar dan konsep algoritma."
+    },
+    {
+      "id": "sma-pai-012",
+      "topicId": "k8-pai-06",
+      "difficulty": "mudah",
+      "questionText": "Konsep sikap tengah, adil, dan tidak berlebih-lebihan dalam beragama disebut ...",
+      "options": {
+        "A": "Wasathiyah",
+        "B": "Taqlid",
+        "C": "Fanatisme",
+        "D": "Takabur"
+      },
+      "correctOption": "A",
+      "explanation": "Wasathiyah adalah sikap moderat (jalan tengah) dalam beragama, sesuai sebutan ummatan wasathan dalam QS. Al-Baqarah ayat 143."
+    },
+    {
+      "id": "sma-pai-013",
+      "topicId": "k8-pai-07",
+      "difficulty": "mudah",
+      "questionText": "Malaikat yang bertugas mencabut nyawa seluruh makhluk hidup atas perintah Allah Swt. adalah ...",
+      "options": {
+        "A": "Israfil",
+        "B": "Izrail",
+        "C": "Mikail",
+        "D": "Malik"
+      },
+      "correctOption": "B",
+      "explanation": "Malaikat Izrail bertugas mencabut nyawa, Israfil meniup sangkakala, Mikail membagi rezeki, dan Malik menjaga neraka."
+    },
+    {
+      "id": "sma-pai-014",
+      "topicId": "k8-pai-07",
+      "difficulty": "mudah",
+      "questionText": "Sifat wajib bagi seorang rasul yang berarti cerdas dan mampu menyelesaikan persoalan umat dengan bijaksana adalah ...",
+      "options": {
+        "A": "Shiddiq",
+        "B": "Amanah",
+        "C": "Tabligh",
+        "D": "Fathanah"
+      },
+      "correctOption": "D",
+      "explanation": "Fathanah berarti cerdas atau bijaksana, yang merupakan salah satu dari empat sifat wajib rasul."
+    },
+    {
+      "id": "sma-pai-015",
+      "topicId": "k8-pai-08",
+      "difficulty": "mudah",
+      "questionText": "Dalam istilah syariat Islam, segala jenis minuman atau zat yang memabukkan dan menghilangkan akal sehat disebut ...",
+      "options": {
+        "A": "Maisir",
+        "B": "Khamr",
+        "C": "Riba",
+        "D": "Ghibah"
+      },
+      "correctOption": "B",
+      "explanation": "Khamr adalah segala sesuatu yang memabukkan dan merusak kesadaran akal, sedangkan maisir adalah perjudian."
+    },
+    {
+      "id": "sma-pai-016",
+      "topicId": "k8-pai-08",
+      "difficulty": "mudah",
+      "questionText": "Menurut QS. Al-Maidah ayat 91, salah satu dampak buruk yang diinginkan setan melalui minuman keras dan perjudian adalah ...",
+      "options": {
+        "A": "Menimbulkan permusuhan dan kebencian antarmanusia",
+        "B": "Mempererat hubungan persaudaraan di masyarakat",
+        "C": "Meningkatkan semangat belajar generasi muda",
+        "D": "Melatih ketekunan dalam mencari nafkah"
+      },
+      "correctOption": "A",
+      "explanation": "QS. Al-Maidah ayat 91 menyebutkan bahwa setan ingin menimbulkan permusuhan dan kebencian serta menghalangi manusia mengingat Allah melalui khamr dan judi."
+    },
+    {
+      "id": "sma-pai-017",
+      "topicId": "k8-pai-09",
+      "difficulty": "mudah",
+      "questionText": "Istilah dalam ajaran Islam untuk perilaku berbakti, menghormati, dan berbuat baik kepada kedua orang tua adalah ...",
+      "options": {
+        "A": "Birrul walidain",
+        "B": "Husnuzan",
+        "C": "Silaturahmi",
+        "D": "Tawakal"
+      },
+      "correctOption": "A",
+      "explanation": "Birrul walidain berarti berbakti dan memuliakan kedua orang tua baik ketika masih hidup maupun setelah wafat."
+    },
+    {
+      "id": "sma-pai-018",
+      "topicId": "k8-pai-09",
+      "difficulty": "mudah",
+      "questionText": "Berikut ini yang merupakan adab terpuji seorang siswa kepada guru saat pelajaran berlangsung adalah ...",
+      "options": {
+        "A": "Mengobrol dengan teman sebangku saat guru menjelaskan",
+        "B": "Memperhatikan penjelasan guru dengan sopan dan penuh hormat",
+        "C": "Menyela pembicaraan guru dengan nada tinggi",
+        "D": "Bermain gawai secara sembunyi-sembunyi di bawah meja"
+      },
+      "correctOption": "B",
+      "explanation": "Menghormati guru di kelas diwujudkan dengan menyimak penjelasan secara sungguh-sungguh dan bersikap sopan."
+    },
+    {
+      "id": "sma-pai-019",
+      "topicId": "k8-pai-10",
+      "difficulty": "mudah",
+      "questionText": "Kriteria makanan yang dianjurkan dalam Al-Qur'an adalah halalan thayyiban. Arti dari kata thayyiban adalah ...",
+      "options": {
+        "A": "Mahal dan langka",
+        "B": "Baik, bersih, dan menyehatkan",
+        "C": "Berporsi sangat besar",
+        "D": "Berasal dari luar negeri"
+      },
+      "correctOption": "B",
+      "explanation": "Thayyiban berarti baik, bersih, bergizi, dan tidak membahayakan kesehatan tubuh serta akal."
+    },
+    {
+      "id": "sma-pai-020",
+      "topicId": "k8-pai-10",
+      "difficulty": "mudah",
+      "questionText": "Meskipun termasuk bangkai, hewan berikut yang tetap halal dikonsumsi menurut syariat Islam adalah ...",
+      "options": {
+        "A": "Ayam dan bebek",
+        "B": "Ikan dan belalang",
+        "C": "Kambing dan kelinci",
+        "D": "Burung merpati dan angsa"
+      },
+      "correctOption": "B",
+      "explanation": "Dalam hadis Nabi Muhammad saw. dijelaskan bahwa dihalalkan dua jenis bangkai, yaitu bangkai ikan dan bangkai belalang."
+    },
+    {
+      "id": "sma-pai-021",
+      "topicId": "k8-pai-01",
+      "difficulty": "menengah",
+      "questionText": "Dalam ilmu tajwid, huruf Ra dibaca tarqiq (tipis) apabila berada pada kondisi berikut, yaitu ...",
+      "options": {
+        "A": "Huruf Ra berharakat fathah di awal kata",
+        "B": "Huruf Ra berharakat dammah di tengah kata",
+        "C": "Huruf Ra berharakat kasrah pada kata yang dibaca",
+        "D": "Huruf Ra sukun yang didahului huruf berharakat fathah"
+      },
+      "correctOption": "C",
+      "explanation": "Huruf Ra dibaca tarqiq (tipis) apabila berharakat kasrah, sedangkan Ra berharakat fathah, dammah, atau sukun yang didahului fathah/dammah dibaca tafkhim (tebal)."
+    },
+    {
+      "id": "sma-pai-022",
+      "topicId": "k8-pai-01",
+      "difficulty": "menengah",
+      "questionText": "Pesan utama yang terkandung dalam QS. Ibrahim ayat 32 terkait pemanfaatan sumber daya alam oleh manusia adalah ...",
+      "options": {
+        "A": "Alam diciptakan agar manusia mengeksploitasinya tanpa batas demi keuntungan materi",
+        "B": "Sungai, lautan, dan hujan ditundukkan Allah sebagai nikmat yang wajib disyukuri dan dikelola bijak",
+        "C": "Manusia dilarang berlayar di lautan karena berpotensi merusak ekosistem ikan",
+        "D": "Buah-buahan di bumi hanya diperuntukkan bagi penduduk yang tinggal di daerah subur"
+      },
+      "correctOption": "B",
+      "explanation": "QS. Ibrahim ayat 32 mengingatkan banyaknya nikmat alam seperti hujan, tumbuhan, sungai, dan laut yang ditundukkan bagi manusia agar disyukuri dan dimanfaatkan secara bertanggung jawab."
+    },
+    {
+      "id": "sma-pai-023",
+      "topicId": "k8-pai-02",
+      "difficulty": "menengah",
+      "questionText": "Kedudukan Al-Qur'an sebagai muhaimin terhadap kitab-kitab suci sebelumnya mengandung arti bahwa Al-Qur'an berfungsi ...",
+      "options": {
+        "A": "Menghapus kewajiban beriman kepada nabi-nabi terdahulu",
+        "B": "Mengganti bahasa seluruh kitab suci menjadi bahasa daerah",
+        "C": "Menjadi batu ujian, pembenar, dan penyempurna ajaran kitab sebelumnya",
+        "D": "Membatasi ajarannya hanya untuk penduduk Semenanjung Arabia"
+      },
+      "correctOption": "C",
+      "explanation": "Al-Qur'an sebagai muhaimin (QS. Al-Maidah: 48) berarti menjaga, membenarkan isi asli yang masih murni, serta menyempurnakan syariat kitab-kitab terdahulu."
+    },
+    {
+      "id": "sma-pai-024",
+      "topicId": "k8-pai-03",
+      "difficulty": "menengah",
+      "questionText": "Dina menemukan dompet berisi uang dan kartu identitas di halaman sekolah, lalu ia menyerahkannya kepada guru piket tanpa mengambil sepeser pun meskipun tidak ada yang melihat. Perilaku Dina menunjukkan sifat ...",
+      "options": {
+        "A": "Amanah kepada diri sendiri dan sesama manusia",
+        "B": "Toleransi antarumat beragama",
+        "C": "Taat kepada pemimpin organisasi",
+        "D": "Berprasangka baik terhadap teman"
+      },
+      "correctOption": "A",
+      "explanation": "Menjaga barang temuan dan mengembalikannya kepada pemilik melalui pihak berwenang meski tidak diawasi menunjukkan integritas amanah dan kejujuran."
+    },
+    {
+      "id": "sma-pai-025",
+      "topicId": "k8-pai-03",
+      "difficulty": "menengah",
+      "questionText": "Berikut ini yang merupakan contoh penerapan amanah terhadap diri sendiri bagi seorang pelajar adalah ...",
+      "options": {
+        "A": "Menyampaikan pesan guru kepada orang tua tanpa mengubah isinya",
+        "B": "Menjaga kesehatan tubuh, mengatur waktu belajar, dan tidak menyontek saat ujian",
+        "C": "Membantu teman mengerjakan tugas kelompok di rumah",
+        "D": "Menyerahkan uang kas kelas kepada bendahara tepat waktu"
+      },
+      "correctOption": "B",
+      "explanation": "Amanah terhadap diri sendiri diwujudkan dengan memelihara potensi diri, menjaga kesehatan, disiplin belajar, dan menjauhi perbuatan yang merugikan diri seperti menyontek."
+    },
+    {
+      "id": "sma-pai-026",
+      "topicId": "k8-pai-04",
+      "difficulty": "menengah",
+      "questionText": "Keistimewaan tata cara pelaksanaan salat gerhana (Kusuf atau Khusuf) dibandingkan salat sunah dua rakaat pada umumnya adalah ...",
+      "options": {
+        "A": "Dilaksanakan dengan empat kali takbir tanpa rukuk dan sujud",
+        "B": "Setiap rakaat terdiri atas dua kali berdiri membaca Al-Fatihah dan dua kali rukuk",
+        "C": "Hanya boleh dikerjakan secara munfarid di dalam rumah",
+        "D": "Dilaksanakan sebanyak empat rakaat dengan satu kali salam"
+      },
+      "correctOption": "B",
+      "explanation": "Salat gerhana dilakukan 2 rakaat, namun di setiap rakaat ada 2 kali berdiri (membaca Al-Fatihah dan surah) dan 2 kali rukuk sehingga totalnya 4 kali rukuk dan 4 kali sujud."
+    },
+    {
+      "id": "sma-pai-027",
+      "topicId": "k8-pai-04",
+      "difficulty": "menengah",
+      "questionText": "Dalam pelaksanaan salat jenazah, bacaan yang dibaca oleh jamaah tepat setelah takbir ketiga adalah ...",
+      "options": {
+        "A": "Surah Al-Fatihah",
+        "B": "Shalawat kepada Nabi Muhammad saw.",
+        "C": "Doa memohonkan ampunan dan rahmat bagi jenazah",
+        "D": "Doa iftitah sebelum membaca surah pendek"
+      },
+      "correctOption": "C",
+      "explanation": "Urutan salat jenazah: takbir 1 membaca Al-Fatihah, takbir 2 membaca shalawat Nabi, takbir 3 berdoa khusus untuk jenazah, dan takbir 4 berdoa lalu salam."
+    },
+    {
+      "id": "sma-pai-028",
+      "topicId": "k8-pai-04",
+      "difficulty": "menengah",
+      "questionText": "Ketika menyalatkan jenazah seorang perempuan secara berjamaah, posisi berdiri imam yang paling sesuai sunah adalah sejajar dengan ...",
+      "options": {
+        "A": "Bagian kepala jenazah",
+        "B": "Bagian tengah atau pinggul jenazah",
+        "C": "Bagian ujung kaki jenazah",
+        "D": "Sisi kiri keranda jenazah"
+      },
+      "correctOption": "B",
+      "explanation": "Posisi imam pada salat jenazah laki-laki sejajar dengan kepala jenazah, sedangkan untuk jenazah perempuan sejajar dengan bagian tengah atau pinggulnya."
+    },
+    {
+      "id": "sma-pai-029",
+      "topicId": "k8-pai-05",
+      "difficulty": "menengah",
+      "questionText": "Salah satu karya fenomenal Ibnu Sina di bidang ilmu kedokteran yang menjadi rujukan utama di Eropa selama berabad-abad berjudul ...",
+      "options": {
+        "A": "Al-Qanun fi ath-Thibb",
+        "B": "Muqaddimah",
+        "C": "Ihya Ulumuddin",
+        "D": "Al-Muwaththa"
+      },
+      "correctOption": "A",
+      "explanation": "Al-Qanun fi ath-Thibb (The Canon of Medicine) adalah ensiklopedia kedokteran karya Ibnu Sina yang digunakan luas di dunia Islam maupun universitas Eropa."
+    },
+    {
+      "id": "sma-pai-030",
+      "topicId": "k8-pai-05",
+      "difficulty": "menengah",
+      "questionText": "Faktor utama yang mendorong pesatnya perkembangan ilmu pengetahuan pada masa Dinasti Abbasiyah di bawah pemerintahan Harun ar-Rasyid dan Al-Ma'mun adalah ...",
+      "options": {
+        "A": "Larangan bagi masyarakat mempelajari ilmu umum selain sastra",
+        "B": "Dukungan penuh negara terhadap riset, penerjemahan naskah ilmiah, dan pendirian perpustakaan",
+        "C": "Penutupan jalur perdagangan antara Timur dan Barat",
+        "D": "Penghentian kegiatan dakwah di luar wilayah Baghdad"
+      },
+      "correctOption": "B",
+      "explanation": "Para khalifah Abbasiyah memberi penghargaan tinggi kepada ilmuwan, membiayai penerjemahan karya ilmu pengetahuan dari Yunani, Persia, dan India di Baitul Hikmah."
+    },
+    {
+      "id": "sma-pai-031",
+      "topicId": "k8-pai-06",
+      "difficulty": "menengah",
+      "questionText": "Bentuk toleransi antarumat beragama yang sesuai dengan batasan syariat Islam menurut QS. Al-Kafirun ayat 6 adalah ...",
+      "options": {
+        "A": "Mengikuti tata cara ibadah agama lain secara bergantian setiap pekan",
+        "B": "Menghormati kebebasan pemeluk agama lain beribadah tanpa ikut menjalankan ritual ibadahnya",
+        "C": "Menganggap seluruh tata cara ibadah di dunia memiliki ajaran akidah yang sama",
+        "D": "Menghindari kerja sama sosial dengan tetangga yang berbeda agama"
+      },
+      "correctOption": "B",
+      "explanation": "Prinsip 'lakum dinukum waliyadin' (bagimu agamamu dan bagiku agamaku) mengajarkan toleransi sosial sekaligus menjaga kemurnian akidah dan ibadah."
+    },
+    {
+      "id": "sma-pai-032",
+      "topicId": "k8-pai-06",
+      "difficulty": "menengah",
+      "questionText": "Perilaku siswa berikut ini yang menunjukkan sikap beragama secara moderat (wasathiyah) adalah ...",
+      "options": {
+        "A": "Menolak berteman dengan siswa yang berbeda pendapat dalam masalah cabang fikih",
+        "B": "Mengutamakan dialog damai, menghargai perbedaan, serta tetap tekun beribadah",
+        "C": "Meninggalkan ibadah wajib karena sibuk mengikuti kegiatan ekstrakurikuler",
+        "D": "Memaksakan pemahaman keagamaan pribadi kepada orang lain dengan kekerasan"
+      },
+      "correctOption": "B",
+      "explanation": "Moderasi beragama memadukan keteguhan menjalankan ajaran agama dengan sikap terbuka, adil, dan anti-kekerasan dalam menyikapi perbedaan."
+    },
+    {
+      "id": "sma-pai-033",
+      "topicId": "k8-pai-07",
+      "difficulty": "menengah",
+      "questionText": "Pasangan rasul berikut yang seluruhnya termasuk ke dalam golongan Rasul Ulul Azmi adalah ...",
+      "options": {
+        "A": "Nabi Nuh a.s., Nabi Yusuf a.s., dan Nabi Musa a.s.",
+        "B": "Nabi Ibrahim a.s., Nabi Musa a.s., dan Nabi Isa a.s.",
+        "C": "Nabi Adam a.s., Nabi Nuh a.s., dan Nabi Sulaiman a.s.",
+        "D": "Nabi Dawud a.s., Nabi Isa a.s., dan Nabi Muhammad saw."
+      },
+      "correctOption": "B",
+      "explanation": "Lima Rasul Ulul Azmi adalah Nabi Nuh a.s., Nabi Ibrahim a.s., Nabi Musa a.s., Nabi Isa a.s., dan Nabi Muhammad saw."
+    },
+    {
+      "id": "sma-pai-034",
+      "topicId": "k8-pai-07",
+      "difficulty": "menengah",
+      "questionText": "Sifat mustahil bagi para rasul yang merupakan kebalikan langsung dari sifat wajib tabligh adalah ...",
+      "options": {
+        "A": "Kidzib",
+        "B": "Khianat",
+        "C": "Kitman",
+        "D": "Baladah"
+      },
+      "correctOption": "C",
+      "explanation": "Tabligh berarti menyampaikan wahyu, sedangkan kebalikannya adalah kitman yang berarti menyembunyikan wahyu."
+    },
+    {
+      "id": "sma-pai-035",
+      "topicId": "k8-pai-07",
+      "difficulty": "menengah",
+      "questionText": "Salah satu hikmah mengimani keberadaan Malaikat Raqib dan Atid dalam kehidupan seorang remaja adalah ...",
+      "options": {
+        "A": "Merasa bebas berbuat sesuka hati ketika berada di tempat sepi",
+        "B": "Senantiasa menjaga ucapan, tulisan di media sosial, dan perbuatan karena selalu dicatat",
+        "C": "Menunggu datangnya hujan tanpa melakukan usaha apa pun",
+        "D": "Berusaha melihat wujud malaikat melalui ilmu pengetahuan modern"
+      },
+      "correctOption": "B",
+      "explanation": "Keyakinan bahwa Malaikat Raqib mencatat amal baik dan Atid mencatat amal buruk menumbuhkan kesadaran moral dan kehati-hatian kapan pun dan di mana pun."
+    },
+    {
+      "id": "sma-pai-036",
+      "topicId": "k8-pai-08",
+      "difficulty": "menengah",
+      "questionText": "Ketika mendengar kabar bahwa temannya menjelek-jelekkan namanya di grup percakapan, langkah pertama yang paling tepat menurut akhlak Islam untuk mencegah pertengkaran adalah ...",
+      "options": {
+        "A": "Langsung membalas dengan kata-kata kasar di grup yang sama",
+        "B": "Menyebarkan informasi tersebut ke kelas lain agar mendapat dukungan",
+        "C": "Melakukan tabayyun atau mengecek kebenaran berita secara tenang dan bijak",
+        "D": "Memutuskan hubungan pertemanan selamanya tanpa meminta penjelasan"
+      },
+      "correctOption": "C",
+      "explanation": "Tabayyun (klarifikasi kebenaran berita) mencegah kesalahpahaman, fitnah, dan pertengkaran sebagaimana diperintahkan dalam QS. Al-Hujurat ayat 6."
+    },
+    {
+      "id": "sma-pai-037",
+      "topicId": "k8-pai-09",
+      "difficulty": "menengah",
+      "questionText": "Apabila orang tua memerintahkan anaknya untuk melakukan perbuatan yang bertentangan dengan akidah atau syariat Islam, sikap anak yang paling tepat adalah ...",
+      "options": {
+        "A": "Tetap menuruti perintah tersebut karena takut dianggap durhaka",
+        "B": "Menolak perintah kemaksiatan itu dengan bahasa yang lemah lembut dan tetap berbuat baik",
+        "C": "Membentak orang tua agar sadar bahwa perintahnya keliru",
+        "D": "Meninggalkan rumah dan memutus hubungan keluarga"
+      },
+      "correctOption": "B",
+      "explanation": "Sesuai QS. Luqman ayat 15, tidak ada ketaatan kepada makhluk dalam bermaksiat kepada Allah, namun anak wajib menolak secara santun dan tetap mempergauli orang tua dengan baik."
+    },
+    {
+      "id": "sma-pai-038",
+      "topicId": "k8-pai-09",
+      "difficulty": "menengah",
+      "questionText": "Bentuk bakti seorang anak kepada orang tua yang telah meninggal dunia antara lain dapat dilakukan dengan cara ...",
+      "options": {
+        "A": "Membangun makam yang sangat mewah melebihi rumah tinggal",
+        "B": "Mendoakan ampunan baginya, melunasi utangnya, dan menyambung silaturahmi dengan sahabatnya",
+        "C": "Menyimpan seluruh harta warisan tanpa pernah bersedekah",
+        "D": "Menangis meratapi kepergiannya setiap hari tanpa beraktivitas"
+      },
+      "correctOption": "B",
+      "explanation": "Bentuk birrul walidain setelah orang tua wafat antara lain mendoakan, memohonkan ampunan, menunaikan janji atau melunasi utang, serta memuliakan sahabat orang tua."
+    },
+    {
+      "id": "sma-pai-039",
+      "topicId": "k8-pai-10",
+      "difficulty": "menengah",
+      "questionText": "Buah mangga pada dasarnya adalah makanan yang halal. Namun, jika buah mangga tersebut diperoleh dengan cara mencuri dari kebun tetangga tanpa izin, hukum mengonsumsinya menjadi ...",
+      "options": {
+        "A": "Halal karena zat buahnya suci",
+        "B": "Makruh karena menimbulkan rasa bersalah",
+        "C": "Haram lighairihi karena cara memperolehnya batil",
+        "D": "Mubah apabila dimakan bersama teman"
+      },
+      "correctOption": "C",
+      "explanation": "Haram lighairihi terjadi ketika benda yang zatnya halal menjadi haram dikonsumsi akibat cara memperolehnya melanggar syariat Islam seperti mencuri."
+    },
+    {
+      "id": "sma-pai-040",
+      "topicId": "k8-pai-10",
+      "difficulty": "menengah",
+      "questionText": "Selain bangkai ikan dan belalang, terdapat dua jenis darah yang dihalalkan untuk dikonsumsi menurut ajaran Islam, yaitu ...",
+      "options": {
+        "A": "Darah ayam dan darah sapi yang dibekukan",
+        "B": "Hati dan limpa",
+        "C": "Darah kambing dan darah unta yang dimasak",
+        "D": "Sumsum tulang dan lemak daging"
+      },
+      "correctOption": "B",
+      "explanation": "Dalam hadis riwayat Ahmad dan Ibnu Majah, Rasulullah saw. menjelaskan bahwa dihalalkan dua bangkai (ikan dan belalang) serta dua darah (hati dan limpa)."
+    }
+  ]
+}

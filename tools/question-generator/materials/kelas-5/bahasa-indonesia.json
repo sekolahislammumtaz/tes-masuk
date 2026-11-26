@@ -1,0 +1,95 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "BAHASA_INDONESIA",
+  "subjectLabel": "Bahasa Indonesia",
+  "sources": [
+    {
+      "title": "Buku Siswa Bahasa Indonesia: Bergerak Bersama untuk SD Kelas V (Kurikulum Merdeka, Kemdikbudristek)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k5-bind-01",
+      "chapter": "Bab 1: Aku yang Unik",
+      "summary": "Mengenal sifat dan karakter diri melalui penggunaan kata sifat, imbuhan pe-, sinonim dan antonim, serta kalimat majemuk setara.",
+      "keyPoints": [
+        "Imbuhan pe- membentuk kata benda atau kata sifat yang menyatakan pelaku atau sifat (contoh: pe + sabar = penyabar, pe + tolong = penolong, pe + bohong = pembohong, pe + malas = pemalas).",
+        "Sinonim adalah kata-kata yang memiliki makna sama atau mirip (contoh: ramah = bersahabat), sedangkan antonim adalah kata yang maknanya berlawanan (contoh: hemat >< boros).",
+        "Kalimat majemuk setara menggabungkan dua klausa sederajat dengan konjungsi setara: penambahan (dan, serta), perlawanan (tetapi, sedangkan, melainkan), dan pemilihan (atau)."
+      ]
+    },
+    {
+      "topicId": "k5-bind-02",
+      "chapter": "Bab 2: Buku Jendela Dunia",
+      "summary": "Memahami unsur intrinsik cerita fiksi, gaya bahasa (majas), perbedaan teks fiksi dan nonfiksi, serta penulisan kalimat langsung dan tidak langsung.",
+      "keyPoints": [
+        "Unsur intrinsik cerita meliputi tema, tokoh dan penokohan, latar (tempat, waktu, suasana), alur, sudut pandang, serta amanat.",
+        "Majas perbandingan yang dipelajari: simile (menggunakan kata pembanding seperti, bagaikan, laksana), metafora (perbandingan langsung tanpa kata hubung), dan personifikasi (benda mati seolah berperilaku seperti manusia).",
+        "Kalimat langsung menggunakan tanda petik ganda (\"...\") untuk mengutip ucapan persis pembicara, sedangkan kalimat tidak langsung menyampaikan isi ucapan tanpa tanda petik dan mengubah kata ganti orang."
+      ]
+    },
+    {
+      "topicId": "k5-bind-03",
+      "chapter": "Bab 3: Ekspresi Diri melalui Hobi",
+      "summary": "Mengenal teks prosedur dan surat pribadi, serta kaidah pembentukan kata berawalan me- dan akhiran -lah serta -kan.",
+      "keyPoints": [
+        "Teks prosedur menjelaskan langkah-langkah membuat atau melakukan sesuatu secara urut (tujuan, alat dan bahan, langkah-langkah).",
+        "Awalan me- meluluhkan huruf awal kata dasar k, t, s, p yang diikuti huruf vokal (contoh: me + sapu = menyapu, me + tulis = menulis, me + pukul = memukul, me + kirim = mengirim).",
+        "Akhiran -lah memberi penekanan atau memperhalus kalimat perintah, sedangkan akhiran -kan membentuk kata kerja perintah atau kausatif (melakukan untuk orang lain)."
+      ]
+    },
+    {
+      "topicId": "k5-bind-04",
+      "chapter": "Bab 4: Belajar Berwirausaha",
+      "summary": "Memahami isi teks wawancara dengan kata tanya 5W+1H (ADIKSIMBA), makna idiom/ungkapan, dan cara menggali informasi dari narasumber.",
+      "keyPoints": [
+        "Kata tanya ADIKSIMBA (Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana) atau 5W+1H digunakan untuk menyusun pertanyaan wawancara dan menggali informasi teks.",
+        "Idiom atau ungkapan adalah gabungan kata yang membentuk makna baru yang tidak dapat diartikan secara harfiah (contoh: gulung tikar = bangkrut, banting tulang = bekerja keras, ringan tangan = suka membantu).",
+        "Laporan hasil wawancara memuat latar belakang, waktu dan tempat, identitas narasumber dan pewawancara, serta ringkasan hasil tanya jawab."
+      ]
+    },
+    {
+      "topicId": "k5-bind-05",
+      "chapter": "Bab 5: Menjadi Warga Dunia",
+      "summary": "Membedakan singkatan dan akronim, mengidentifikasi kalimat fakta dan opini dalam informasi atau iklan, serta literasi digital dasar.",
+      "keyPoints": [
+        "Singkatan adalah bentuk pendek berupa huruf atau gabungan huruf yang dieja huruf demi huruf atau merupakan kependekan baku (contoh: KTP, SD, dll., Yth.).",
+        "Akronim adalah kependekan berupa gabungan huruf atau suku kata yang dilafalkan sebagai kata wajar (contoh: Posyandu, Pemilu, Bulog, Puskesmas).",
+        "Fakta adalah pernyataan yang benar-benar terjadi dan dapat dibuktikan kebenarannya, sedangkan opini adalah pendapat, penilaian, atau perkiraan yang kebenarannya bersifat relatif."
+      ]
+    },
+    {
+      "topicId": "k5-bind-06",
+      "chapter": "Bab 6: Cinta Indonesia",
+      "summary": "Menerapkan kaidah penggunaan huruf kapital, penulisan angka dan bilangan sesuai EYD V, kalimat perintah/imbauan, serta memahami teks pengumuman.",
+      "keyPoints": [
+        "Huruf kapital digunakan pada awal kalimat, nama orang, nama hari dan bulan, nama geografi yang diikuti nama diri (contoh: Sungai Kapuas, Gunung Bromo), serta nama bangsa, suku, dan bahasa.",
+        "Penulisan nama jenis yang berasal dari nama daerah tidak menggunakan huruf kapital (contoh: jeruk bali, gula jawa, kacang bogor).",
+        "Teks pengumuman berisi informasi resmi bagi khalayak dengan struktur: kepala pengumuman, isi (hari/tanggal, waktu, tempat, acara), dan penutup atau pembuat pengumuman."
+      ]
+    },
+    {
+      "topicId": "k5-bind-07",
+      "chapter": "Bab 7: Sayangi Bumi",
+      "summary": "Menentukan ide pokok paragraf, menyusun ringkasan teks eksplanasi sederhana, serta menggunakan kalimat majemuk bertingkat hubungan sebab-akibat dan imbuhan pe-an.",
+      "keyPoints": [
+        "Ide pokok adalah gagasan utama yang menjadi inti pembahasan dalam suatu paragraf dan umumnya terdapat pada kalimat utama.",
+        "Kalimat majemuk bertingkat hubungan sebab-akibat menghubungkan induk kalimat dan anak kalimat menggunakan konjungsi seperti karena, sebab, sehingga, atau akibatnya.",
+        "Imbuhan pe-an menyatakan proses atau tempat terjadinya suatu perbuatan (contoh: penghijauan, penanaman, pembuangan)."
+      ]
+    },
+    {
+      "topicId": "k5-bind-08",
+      "chapter": "Bab 8: Bergerak Bersama",
+      "summary": "Menulis kalimat efektif, menyampaikan saran dan tanggapan yang santun, mengenal naskah pidato singkat, serta memahami pesan dalam pantun nasihat.",
+      "keyPoints": [
+        "Kalimat efektif singkat, jelas, padu, memiliki subjek dan predikat yang jelas, serta menghindari pemborosan kata (pleonasme seperti para siswa-siswa atau agar supaya).",
+        "Kalimat saran dan tanggapan disampaikan dengan bahasa santun menggunakan kata seperti sebaiknya, alangkah baiknya, atau menurut pendapat saya disertai alasan logis.",
+        "Pantun bersajak a-b-a-b, terdiri atas empat baris dalam satu bait (baris 1-2 sampiran, baris 3-4 isi), dengan 8-12 suku kata per baris."
+      ]
+    }
+  ]
+}

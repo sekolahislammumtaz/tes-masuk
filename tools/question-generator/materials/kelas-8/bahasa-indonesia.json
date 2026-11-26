@@ -1,0 +1,75 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "curriculum": "Kurikulum Merdeka",
+  "subject": "BAHASA_INDONESIA",
+  "subjectLabel": "Bahasa Indonesia",
+  "sources": [
+    {
+      "title": "Buku Siswa Bahasa Indonesia untuk SMP Kelas VIII (Kurikulum Merdeka, Kemdikbudristek)",
+      "url": "https://buku.kemdikbud.go.id"
+    }
+  ],
+  "topics": [
+    {
+      "topicId": "k8-bind-01",
+      "chapter": "Bab 1: Menulis Teks Laporan Hasil Observasi",
+      "summary": "Memahami struktur, gagasan utama, data faktual, kaidah kebahasaan (verba, nomina, kalimat definisi, kalimat deskripsi), serta penggunaan tanda baca dalam teks laporan hasil observasi (LHO).",
+      "keyPoints": [
+        "Struktur teks LHO terdiri atas definisi umum (pembuka), deskripsi bagian, dan deskripsi manfaat atau simpulan.",
+        "Kalimat definisi menjelaskan pengertian umum suatu objek menggunakan kata kopula (adalah, ialah, merupakan, yakni, yaitu), sedangkan kalimat deskripsi menggambarkan ciri fisik atau sifat objek secara rinci.",
+        "Penulisan LHO menggunakan verba (kata kerja), nomina (kata benda), data faktual hasil pengamatan objektif, serta tanda baca koma, titik dua, dan titik koma sesuai EYD V."
+      ]
+    },
+    {
+      "topicId": "k8-bind-02",
+      "chapter": "Bab 2: Membuat Iklan, Slogan, dan Poster",
+      "summary": "Membedakan iklan, slogan, dan poster, menganalisis pesan iklan komersial dan nonkomersial, serta menulis kalimat persuasif dan imperatif yang efektif.",
+      "keyPoints": [
+        "Iklan bertujuan mempromosikan barang/jasa atau mengajak khalayak melalui media cetak, elektronik, maupun digital; slogan berupa kalimat pendek yang mencolok dan mudah diingat; poster memadukan teks dan gambar pada media cetak/visual di tempat strategis.",
+        "Iklan komersial bertujuan memperoleh keuntungan ekonomi dari penjualan produk atau jasa, sedangkan iklan nonkomersial (layanan masyarakat) bertujuan menyosialisasikan gagasan atau ajakan kebaikan umum.",
+        "Kaidah kebahasaan iklan dan poster menggunakan kalimat persuasif (membujuk/mengajak) serta kalimat imperatif (perintah/imbauan) yang singkat, jelas, dan menarik."
+      ]
+    },
+    {
+      "topicId": "k8-bind-03",
+      "chapter": "Bab 3: Menulis Artikel Ilmiah Populer",
+      "summary": "Mengidentifikasi fakta dan opini dalam artikel ilmiah populer, teknik pengumpulan data, penggunaan konjungsi kohesi, serta membedakan makna denotatif dan konotatif.",
+      "keyPoints": [
+        "Artikel ilmiah populer adalah karya tulis yang menyajikan gagasan ilmiah secara objektif dengan bahasa yang ringan dan mudah dipahami masyarakat umum.",
+        "Pengumpulan data artikel dilakukan melalui wawancara, penyebaran kuesioner, pengamatan langsung, dan studi pustaka; informasi terdiri atas fakta objektif dan opini penulis.",
+        "Kaidah kebahasaannya meliputi penggunaan kalimat perbandingan, analogi, sinonim/antonim, konjungsi antarkalimat/kohesi, serta pembedaan makna denotatif (sebenarnya) dan konotatif (kias)."
+      ]
+    },
+    {
+      "topicId": "k8-bind-04",
+      "chapter": "Bab 4: Mengulas Karya Fiksi",
+      "summary": "Menganalisis unsur karya fiksi, menyusun teks ulasan (resensi) beserta penilaian kelebihan dan kekurangan karya, serta menerapkan kalimat kompleks dan konjungsi kausalitas.",
+      "keyPoints": [
+        "Teks ulasan karya fiksi memuat identitas karya, orientasi, sinopsis ringkas, analisis unsur intrinsik (tema, tokoh, latar, alur, amanat), serta evaluasi kelebihan dan kekurangan karya.",
+        "Kalimat kompleks (majemuk bertingkat) memiliki klausa utama dan klausa bawahan yang dihubungkan dengan konjungsi seperti karena, sehingga, meskipun, bahwa, atau ketika.",
+        "Pengulasan menggunakan konjungsi kausalitas (sebab, karena, oleh karena itu), konjungsi penerang (bahwa, yakni, yaitu), serta diksi bermakna lugas dan kias secara tepat."
+      ]
+    },
+    {
+      "topicId": "k8-bind-05",
+      "chapter": "Bab 5: Menciptakan Puisi",
+      "summary": "Memahami unsur pembangun puisi, membedakan puisi diafan dan prismatis, serta menganalisis diksi, citraan, majas, dan rima dalam puisi.",
+      "keyPoints": [
+        "Puisi diafan menggunakan bahasa polos dan makna langsung sehingga mudah dipahami, sedangkan puisi prismatis kaya akan majas, lambang, dan kata kias sehingga bermakna lebih dalam.",
+        "Citraan (imaji) dalam puisi membangkitkan pengalaman indra pembaca: citraan visual (penglihatan), auditori (pendengaran), taktil (perabaan), olfaktori (penciuman), dan kinestetik (gerak).",
+        "Keindahan bunyi dan makna puisi dibangun melalui pemilihan diksi, rima (persamaan bunyi), irama, serta majas (metafora, personifikasi, simile, hiperbola)."
+      ]
+    },
+    {
+      "topicId": "k8-bind-06",
+      "chapter": "Bab 6: Menulis Teks Pidato",
+      "summary": "Menyusun teks pidato yang runtut dengan memperhatikan sapaan santun, kata emotif, nominalisasi, kalimat persuasif, serta metode penyampaian pidato.",
+      "keyPoints": [
+        "Struktur teks pidato meliputi pembukaan (salam, sapaan kehormatan, ucapan syukur), isi (paparan gagasan, fakta, dan argumen logis), serta penutup (simpulan, ajakan, permohonan maaf, salam penutup).",
+        "Kaidah kebahasaan pidato mencakup sapaan santun sesuai hierarki hadirin, kata emotif untuk menggugah perasaan pendengar, dan nominalisasi (pembentukan kata benda dengan imbuhan pe-an, ke-an, -an).",
+        "Empat metode berpidato meliputi metode manuskrip (membaca naskah), memoriter (menghafal), impromptu (spontan), dan ekstemporan (membawa catatan garis besar)."
+      ]
+    }
+  ]
+}

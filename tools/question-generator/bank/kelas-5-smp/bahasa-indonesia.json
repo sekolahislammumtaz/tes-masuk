@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMP",
+  "grade": 5,
+  "subject": "BAHASA_INDONESIA",
+  "questions": [
+    {
+      "id": "smp-bind-001",
+      "topicId": "k5-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Bentuk kata berimbuhan yang tepat apabila awalan pe- digabungkan dengan kata dasar \"sabar\" adalah ...",
+      "options": {
+        "A": "pesabar",
+        "B": "pensabar",
+        "C": "penyabar",
+        "D": "pemsabar"
+      },
+      "correctOption": "C",
+      "explanation": "Awalan pe- yang bertemu kata dasar berawalan huruf s yang diikuti huruf vokal mengalami peluluhan menjadi peny-, sehingga pe- + sabar menjadi penyabar."
+    },
+    {
+      "id": "smp-bind-002",
+      "topicId": "k5-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Rani anak yang sangat ramah kepada tetangga baru. Sinonim dari kata \"ramah\" pada kalimat tersebut adalah ...",
+      "options": {
+        "A": "angkuh",
+        "B": "bersahabat",
+        "C": "pemalu",
+        "D": "pendiam"
+      },
+      "correctOption": "B",
+      "explanation": "Sinonim adalah kata yang maknanya sama atau mirip. Kata ramah berarti manis tutur kata dan sikapnya serta baik hati dan menarik budi bahasanya, yang bersinonim dengan bersahabat."
+    },
+    {
+      "id": "smp-bind-003",
+      "topicId": "k5-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Bima gemar menabung sejak kecil, sedangkan adiknya gemar berbelanja barang yang tidak perlu. Antonim dari kata \"hemat\" yang sesuai dengan sifat adik Bima adalah ...",
+      "options": {
+        "A": "cermat",
+        "B": "pelit",
+        "C": "boros",
+        "D": "rajin"
+      },
+      "correctOption": "C",
+      "explanation": "Antonim adalah kata yang berlawanan makna. Lawan kata dari hemat (berhati-hati dalam membelanjakan uang) adalah boros."
+    },
+    {
+      "id": "smp-bind-004",
+      "topicId": "k5-bind-01",
+      "difficulty": "mudah",
+      "questionText": "Dina suka membaca buku cerita, ... adiknya lebih suka menggambar pemandangan. Kata penghubung (konjungsi) yang tepat untuk melengkapi kalimat majemuk setara perlawanan tersebut adalah ...",
+      "options": {
+        "A": "dan",
+        "B": "atau",
+        "C": "serta",
+        "D": "sedangkan"
+      },
+      "correctOption": "D",
+      "explanation": "Kalimat tersebut membandingkan dua kegemaran yang berbeda sehingga memerlukan konjungsi pertentangan/perlawanan yang tepat, yaitu sedangkan."
+    },
+    {
+      "id": "smp-bind-005",
+      "topicId": "k5-bind-02",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan kalimat berikut: \"Ombak di pantai itu berlarian mengejar tepian pasir.\" Kalimat tersebut mengandung majas ...",
+      "options": {
+        "A": "simile",
+        "B": "personifikasi",
+        "C": "metafora",
+        "D": "hiperbola"
+      },
+      "correctOption": "B",
+      "explanation": "Majas personifikasi menggambarkan benda mati (ombak) seolah-olah memiliki sifat atau melakukan aktivitas seperti manusia (berlarian mengejar)."
+    },
+    {
+      "id": "smp-bind-006",
+      "topicId": "k5-bind-02",
+      "difficulty": "mudah",
+      "questionText": "Pesan moral atau nasihat baik yang ingin disampaikan pengarang kepada pembaca melalui sebuah cerita disebut ...",
+      "options": {
+        "A": "latar",
+        "B": "alur",
+        "C": "amanat",
+        "D": "penokohan"
+      },
+      "correctOption": "C",
+      "explanation": "Dalam unsur intrinsik cerita, amanat adalah pesan moral atau pelajaran berharga yang ingin disampaikan penulis kepada pembaca."
+    },
+    {
+      "id": "smp-bind-007",
+      "topicId": "k5-bind-03",
+      "difficulty": "mudah",
+      "questionText": "Bentuk kata berimbuhan yang benar ketika awalan me- digabungkan dengan kata dasar \"sapu\" adalah ...",
+      "options": {
+        "A": "mesapu",
+        "B": "mensapu",
+        "C": "menyapu",
+        "D": "mengsapu"
+      },
+      "correctOption": "C",
+      "explanation": "Berdasarkan kaidah peluluhan awalan me-, kata dasar berawalan huruf s yang diikuti huruf vokal luluh menjadi meny-, sehingga me- + sapu menjadi menyapu."
+    },
+    {
+      "id": "smp-bind-008",
+      "topicId": "k5-bind-03",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan penggalan langkah berikut: \"(1) Tuangkan air hangat ke dalam gelas. (2) Masukkan satu sendok teh madu. (3) Aduk hingga madu larut merata.\" Penggalan bacaan tersebut merupakan bagian dari teks ...",
+      "options": {
+        "A": "narasi",
+        "B": "prosedur",
+        "C": "deskripsi",
+        "D": "pengumuman"
+      },
+      "correctOption": "B",
+      "explanation": "Teks yang berisi langkah-langkah berurutan untuk membuat atau melakukan sesuatu dengan kalimat perintah disebut teks prosedur."
+    },
+    {
+      "id": "smp-bind-009",
+      "topicId": "k5-bind-03",
+      "difficulty": "mudah",
+      "questionText": "... buku catatanmu sebelum mengikuti pelajaran Bahasa Indonesia! Kata berakhiran -kan yang tepat untuk melengkapi kalimat perintah tersebut adalah ...",
+      "options": {
+        "A": "Siapkan",
+        "B": "Siaplah",
+        "C": "Persiapan",
+        "D": "Disiapkan"
+      },
+      "correctOption": "A",
+      "explanation": "Kalimat perintah aktif tersebut membutuhkan kata kerja transitif berakhiran -kan, yaitu siapkan (Siapkan buku catatanmu)."
+    },
+    {
+      "id": "smp-bind-010",
+      "topicId": "k5-bind-04",
+      "difficulty": "mudah",
+      "questionText": "Karena selalu jujur dan mau membantu teman yang kesulitan, Sinta dikenal sebagai anak yang ringan tangan. Arti ungkapan \"ringan tangan\" pada kalimat tersebut adalah ...",
+      "options": {
+        "A": "suka memukul",
+        "B": "suka menolong",
+        "C": "cepat lelah",
+        "D": "senang mencuri"
+      },
+      "correctOption": "B",
+      "explanation": "Idiom ringan tangan berarti suka membantu atau suka menolong sesama."
+    },
+    {
+      "id": "smp-bind-011",
+      "topicId": "k5-bind-04",
+      "difficulty": "mudah",
+      "questionText": "Bayu ingin mengetahui alasan seorang pengusaha kue memilih berjualan secara daring. Kata tanya yang paling tepat digunakan Bayu saat wawancara adalah ...",
+      "options": {
+        "A": "Siapa",
+        "B": "Kapan",
+        "C": "Mengapa",
+        "D": "Di mana"
+      },
+      "correctOption": "C",
+      "explanation": "Kata tanya mengapa digunakan untuk menanyakan sebab atau alasan terjadinya suatu hal atau pengambilan keputusan."
+    },
+    {
+      "id": "smp-bind-012",
+      "topicId": "k5-bind-05",
+      "difficulty": "mudah",
+      "questionText": "Manakah di bawah ini yang termasuk akronim?",
+      "options": {
+        "A": "KTP",
+        "B": "SMP",
+        "C": "Posyandu",
+        "D": "Yth."
+      },
+      "correctOption": "C",
+      "explanation": "Posyandu (Pos Pelayanan Terpadu) adalah akronim karena berupa gabungan suku kata yang dilafalkan seperti kata biasa. KTP, SMP, dan Yth. adalah singkatan."
+    },
+    {
+      "id": "smp-bind-013",
+      "topicId": "k5-bind-05",
+      "difficulty": "mudah",
+      "questionText": "Manakah kalimat berikut yang merupakan fakta?",
+      "options": {
+        "A": "Perpustakaan sekolah kami adalah tempat paling nyaman di seluruh kota.",
+        "B": "Indonesia memproklamasikan kemerdekaannya pada tanggal 17 Agustus 1945.",
+        "C": "Sebaiknya siswa membaca buku cerita minimal dua jam setiap malam.",
+        "D": "Menu nasi goreng buatan kantin sangat lezat dan tidak ada tandingannya."
+      },
+      "correctOption": "B",
+      "explanation": "Tanggal kemerdekaan Indonesia (17 Agustus 1945) adalah peristiwa nyata yang dapat dibuktikan kebenarannya secara objektif, sedangkan pilihan lain berisi pendapat atau saran."
+    },
+    {
+      "id": "smp-bind-014",
+      "topicId": "k5-bind-06",
+      "difficulty": "mudah",
+      "questionText": "Penulisan huruf kapital yang benar sesuai kaidah EYD V terdapat pada kalimat ...",
+      "options": {
+        "A": "Keluarga kami berlibur ke danau toba bersama Paman pada bulan desember.",
+        "B": "Siswa kelas lima mengunjungi Museum Nasional di Jakarta pada hari Minggu.",
+        "C": "Ayah mendaki gunung semeru bersama rombongan pendaki pada bulan Agustus.",
+        "D": "Ibu membeli buah mangga di pasar tradisional pada hari jumat pagi."
+      },
+      "correctOption": "B",
+      "explanation": "Pada pilihan B, penulisan nama lembaga/tempat (Museum Nasional), nama kota (Jakarta), dan nama hari (Minggu) semuanya memakai huruf awal kapital secara tepat, sedangkan pilihan lain salah menulis nama geografi, bulan, atau hari."
+    },
+    {
+      "id": "smp-bind-015",
+      "topicId": "k5-bind-06",
+      "difficulty": "mudah",
+      "questionText": "Penulisan kata depan \"di\" yang benar terdapat pada kalimat ...",
+      "options": {
+        "A": "Buku gambar itu diletakkan dimeja belajar.",
+        "B": "Ibu membeli buah mangga dipasar tradisional.",
+        "C": "Adik sedang bermain layang-layang di lapangan.",
+        "D": "Surat undangan itu di kirim melalui pos."
+      },
+      "correctOption": "C",
+      "explanation": "Kata depan \"di\" yang menunjukkan tempat ditulis terpisah (di lapangan), sedangkan imbuhan \"di-\" pada kata kerja pasif ditulis serangkai (diletakkan, dikirim)."
+    },
+    {
+      "id": "smp-bind-016",
+      "topicId": "k5-bind-07",
+      "difficulty": "mudah",
+      "questionText": "Lingkungan sekolah menjadi bersih dan asri ... seluruh siswa rutin melaksanakan piket kelas. Konjungsi yang tepat untuk melengkapi kalimat majemuk bertingkat sebab-akibat tersebut adalah ...",
+      "options": {
+        "A": "tetapi",
+        "B": "karena",
+        "C": "sehingga",
+        "D": "walaupun"
+      },
+      "correctOption": "B",
+      "explanation": "Klausa kedua (seluruh siswa rutin melaksanakan piket kelas) merupakan penyebab dari kondisi pada klausa pertama, sehingga konjungsi yang tepat adalah karena."
+    },
+    {
+      "id": "smp-bind-017",
+      "topicId": "k5-bind-07",
+      "difficulty": "mudah",
+      "questionText": "Bacalah paragraf berikut! \"Sampah plastik membutuhkan waktu ratusan tahun untuk terurai di dalam tanah. Penumpukan sampah plastik di sungai dapat menyumbat aliran air dan memicu banjir saat musim hujan. Selain itu, plastik yang terbakar menghasilkan asap berbahaya bagi pernapasan.\" Ide pokok paragraf tersebut adalah ...",
+      "options": {
+        "A": "cara mendaur ulang sampah plastik di rumah",
+        "B": "dampak buruk sampah plastik bagi lingkungan dan kesehatan",
+        "C": "penyebab terjadinya banjir di kota besar setiap tahun",
+        "D": "jenis-jenis plastik yang mudah terurai oleh tanah"
+      },
+      "correctOption": "B",
+      "explanation": "Seluruh kalimat dalam paragraf membahas akibat negatif sampah plastik terhadap tanah, aliran sungai, dan kesehatan pernapasan."
+    },
+    {
+      "id": "smp-bind-018",
+      "topicId": "k5-bind-08",
+      "difficulty": "mudah",
+      "questionText": "Perhatikan pantun berikut!\nJalan-jalan ke Kota Blitar,\nJangan lupa membeli sukun.\nJika ingin menjadi pintar,\nHaruslah belajar dengan tekun.\n\nBagian isi pada pantun tersebut terletak pada baris ke-...",
+      "options": {
+        "A": "1 dan 2",
+        "B": "2 dan 3",
+        "C": "3 dan 4",
+        "D": "1 dan 4"
+      },
+      "correctOption": "C",
+      "explanation": "Dalam struktur pantun empat baris, baris ke-1 dan ke-2 merupakan sampiran, sedangkan baris ke-3 dan ke-4 merupakan isi atau pesan pantun."
+    },
+    {
+      "id": "smp-bind-019",
+      "topicId": "k5-bind-08",
+      "difficulty": "mudah",
+      "questionText": "Manakah kalimat berikut yang termasuk kalimat efektif?",
+      "options": {
+        "A": "Para siswa-siswa kelas lima sedang berbaris di halaman.",
+        "B": "Siswa kelas lima sedang berbaris di halaman sekolah.",
+        "C": "Semua para murid kelas lima berkumpul di halaman sekolah.",
+        "D": "Murid-murid kelas lima saling berbaris-baris di halaman."
+      },
+      "correctOption": "B",
+      "explanation": "Pilihan A dan C mengalami pemborosan kata penunjuk jamak (para siswa-siswa, semua para murid), sedangkan pilihan D tidak baku. Pilihan B hemat, jelas, dan efektif."
+    },
+    {
+      "id": "smp-bind-020",
+      "topicId": "k5-bind-02",
+      "difficulty": "mudah",
+      "questionText": "Kalimat di bawah ini yang mengandung majas metafora adalah ...",
+      "options": {
+        "A": "Suaranya merdu bagaikan buluh perindu.",
+        "B": "Angin malam berbisik lembut di telingaku.",
+        "C": "Raka menjadi bintang kelas karena selalu meraih peringkat pertama.",
+        "D": "Tubuhnya kurus kering seperti lidi."
+      },
+      "correctOption": "C",
+      "explanation": "Majas metafora membandingkan dua hal secara langsung tanpa kata hubung pembanding. Frasa \"bintang kelas\" berarti siswa paling berprestasi di kelas."
+    },
+    {
+      "id": "smp-bind-021",
+      "topicId": "k5-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan pernyataan berikut: \"Meskipun sempat gugup sebelum lomba pidato, Arya tetap naik ke panggung. Ia tidak mau mengecewakan teman-temannya yang sudah mendukungnya. Baginya, kekalahan bukan alasan untuk menyerah.\" Kata sifat yang paling tepat untuk menggambarkan watak Arya berdasarkan paragraf tersebut adalah ...",
+      "options": {
+        "A": "pemalu dan tertutup",
+        "B": "percaya diri dan pantang menyerah",
+        "C": "ceroboh dan tergesa-gesa",
+        "D": "keras kepala dan sombong"
+      },
+      "correctOption": "B",
+      "explanation": "Arya tetap berani tampil di panggung meski gugup serta menganggap kekalahan bukan alasan untuk berhenti berusaha, yang menunjukkan sikap percaya diri (berani) dan pantang menyerah."
+    },
+    {
+      "id": "smp-bind-022",
+      "topicId": "k5-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Bacalah dua kalimat berikut!\n(1) Fajar ingin mengikuti kegiatan pramuka.\n(2) Fajar ingin mengikuti kegiatan paduan suara.\nPenggabungan kedua kalimat tersebut menjadi satu kalimat majemuk setara pemilihan yang benar adalah ...",
+      "options": {
+        "A": "Fajar ingin mengikuti kegiatan pramuka sehingga paduan suara.",
+        "B": "Fajar ingin mengikuti kegiatan pramuka sedangkan paduan suara.",
+        "C": "Fajar ingin mengikuti kegiatan pramuka atau paduan suara.",
+        "D": "Fajar ingin mengikuti kegiatan pramuka tetapi paduan suara."
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat majemuk setara pemilihan menggunakan kata hubung \"atau\" untuk menyatakan pilihan di antara dua hal."
+    },
+    {
+      "id": "smp-bind-023",
+      "topicId": "k5-bind-02",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kutipan cerita berikut! \"Saat bel istirahat berbunyi, Dodi melihat sebuah dompet terjatuh di dekat kantin. Tanpa ragu, Dodi mengambil dompet itu dan menyerahkannya kepada guru piket agar diumumkan kepada pemiliknya. Pemilik dompet itu pun berterima kasih dengan mata berkaca-kaca.\" Amanat yang sesuai dengan kutipan cerita tersebut adalah ...",
+      "options": {
+        "A": "Kita harus selalu membawa dompet saat pergi ke kantin sekolah.",
+        "B": "Jangan mudah memercayai orang lain ketika berada di tempat ramai.",
+        "C": "Bersikap jujurlah dengan mengembalikan barang temuan kepada pemiliknya.",
+        "D": "Sebaiknya kita beristirahat di dalam kelas saja agar barang tidak hilang."
+      },
+      "correctOption": "C",
+      "explanation": "Tindakan Dodi menyerahkan dompet temuan kepada guru piket menunjukkan teladan kejujuran untuk mengembalikan barang yang bukan hak kita."
+    },
+    {
+      "id": "smp-bind-024",
+      "topicId": "k5-bind-02",
+      "difficulty": "menengah",
+      "questionText": "Penggunaan tanda baca pada kalimat langsung berikut ini yang paling tepat adalah ...",
+      "options": {
+        "A": "Ibu berpesan \"Jangan lupa membawa jas hujan karena langit mendung.\"",
+        "B": "Ibu berpesan, \"Jangan lupa membawa jas hujan karena langit mendung.\"",
+        "C": "\"Jangan lupa membawa jas hujan karena langit mendung.\" pesan Ibu.",
+        "D": "Ibu berpesan: \"jangan lupa membawa jas hujan karena langit mendung.\""
+      },
+      "correctOption": "B",
+      "explanation": "Dalam kalimat langsung, bagian pengiring di awal kalimat dipisahkan dengan tanda koma sebelum tanda petik pembuka, huruf pertama petikan ditulis kapital, dan tanda titik berada di dalam tanda petik penutup."
+    },
+    {
+      "id": "smp-bind-025",
+      "topicId": "k5-bind-02",
+      "difficulty": "menengah",
+      "questionText": "Ubahlah kalimat langsung berikut menjadi kalimat tidak langsung yang tepat: Kakak berkata kepada Adi, \"Tolong ambilkan buku catatanku di atas meja!\"",
+      "options": {
+        "A": "Kakak meminta kepada Adi agar diambilkan buku catatannya di atas meja.",
+        "B": "Kakak berkata kepada Adi bahwa tolong ambilkan buku catatanku di atas meja.",
+        "C": "Adi berkata kepada Kakak untuk mengambil buku catatanku di atas meja.",
+        "D": "Kakak meminta kepada Adi bahwa buku catatanmu ada di atas meja."
+      },
+      "correctOption": "A",
+      "explanation": "Saat diubah menjadi kalimat tidak langsung, tanda petik dihilangkan, kata ganti \"-ku\" berubah menjadi \"-nya\" (catatan Kakak), dan kalimat perintah diubah menjadi bentuk tidak langsung dengan kata hubung \"agar/untuk\"."
+    },
+    {
+      "id": "smp-bind-026",
+      "topicId": "k5-bind-03",
+      "difficulty": "menengah",
+      "questionText": "Cermati kelompok kata berikut: (1) menulis, (2) memancing, (3) mengkritik, (4) mengarang. Kata berawalan me- yang kata dasarnya TIDAK mengalami peluluhan huruf awal terdapat pada nomor ...",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correctOption": "C",
+      "explanation": "Kata \"mengkritik\" berasal dari me- + kritik. Gugus konsonan awal \"kr\" tidak luluh. Sementara itu, tulis (t), pancing (p), dan karang (k) semuanya luluh karena diikuti huruf vokal."
+    },
+    {
+      "id": "smp-bind-027",
+      "topicId": "k5-bind-03",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan petunjuk acak membuat teh manis hangat berikut!\n(1) Aduk hingga gula larut seluruhnya.\n(2) Masukkan satu kantong teh celup dan dua sendok gula pasir ke dalam cangkir.\n(3) Tuangkan air panas secukupnya ke dalam cangkir.\n(4) Celupkan kantong teh beberapa kali hingga air berubah kecokelatan, lalu angkat kantong teh.\n\nUrutan langkah yang paling logis dan tepat adalah ...",
+      "options": {
+        "A": "(2) - (3) - (4) - (1)",
+        "B": "(2) - (1) - (3) - (4)",
+        "C": "(3) - (2) - (1) - (4)",
+        "D": "(3) - (4) - (2) - (1)"
+      },
+      "correctOption": "A",
+      "explanation": "Urutan paling logis adalah menyiapkan teh dan gula dalam cangkir (2), menuang air panas (3), mencelupkan lalu mengangkat kantong teh (4), dan mengaduk hingga gula larut (1)."
+    },
+    {
+      "id": "smp-bind-028",
+      "topicId": "k5-bind-04",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kutipan teks wawancara berikut!\nPewawancara: \"Sejak kapan Ibu mulai merintis usaha keripik singkong ini?\"\nNarasumber: \"Saya memulainya sekitar lima tahun lalu, tepatnya tahun 2021, dari dapur rumah dengan modal tabungan pribadi.\"\n\nInformasi yang TIDAK terdapat dalam jawaban narasumber adalah ...",
+      "options": {
+        "A": "tahun dimulainya usaha keripik singkong",
+        "B": "tempat awal menjalankan usaha tersebut",
+        "C": "asal modal yang digunakan untuk memulai usaha",
+        "D": "jumlah keuntungan yang diperoleh setiap bulan"
+      },
+      "correctOption": "D",
+      "explanation": "Narasumber menyebutkan tahun mulai (2021), tempat awal (dapur rumah), dan sumber modal (tabungan pribadi), tetapi tidak menyebutkan jumlah keuntungan bulanan."
+    },
+    {
+      "id": "smp-bind-029",
+      "topicId": "k5-bind-04",
+      "difficulty": "menengah",
+      "questionText": "Setelah berbulan-bulan sepi pembeli akibat kenaikan harga bahan baku, toko kue di ujung jalan itu akhirnya terpaksa gulung tikar. Makna ungkapan \"gulung tikar\" pada kalimat tersebut adalah ...",
+      "options": {
+        "A": "membuka cabang usaha baru",
+        "B": "mengalami kebangkrutan atau tutup usaha",
+        "C": "membersihkan ruangan toko setelah tutup",
+        "D": "menurunkan harga jual barang dagangan"
+      },
+      "correctOption": "B",
+      "explanation": "Idiom gulung tikar berarti bangkrut atau terpaksa menghentikan usaha karena merugi."
+    },
+    {
+      "id": "smp-bind-030",
+      "topicId": "k5-bind-05",
+      "difficulty": "menengah",
+      "questionText": "Cermati kalimat-kalimat berikut!\n(1) Museum Geologi Bandung dibuka setiap hari Selasa hingga Minggu.\n(2) Harga tiket masuk untuk pelajar sebesar Rp2.000,00.\n(3) Koleksi fosil di museum ini sangat mengagumkan dan layak menjadi objek wisata terbaik.\n(4) Di dalamnya tersimpan berbagai jenis batuan dan kerangka hewan purba.\n\nKalimat yang berisi opini ditunjukkan oleh nomor ...",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat (3) memuat kata sifat penilaian subjektif (\"sangat mengagumkan\" dan \"layak menjadi objek wisata terbaik\"), sedangkan kalimat (1), (2), dan (4) berisi fakta objektif."
+    },
+    {
+      "id": "smp-bind-031",
+      "topicId": "k5-bind-05",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kalimat berikut: \"Setiap hari Senin, peserta didik kelas lima mengikuti upacara bendera di halaman sekolah, lalu belajar bersama secara daring apabila terjadi hujan lebat.\" Kata \"daring\" pada kalimat tersebut merupakan akronim dari ...",
+      "options": {
+        "A": "dalam jaringan",
+        "B": "data ringkas",
+        "C": "dari lingkungan",
+        "D": "daftar ringan"
+      },
+      "correctOption": "A",
+      "explanation": "Daring adalah akronim baku dalam KBBI yang berasal dari gabungan frasa \"dalam jaringan\" (online)."
+    },
+    {
+      "id": "smp-bind-032",
+      "topicId": "k5-bind-06",
+      "difficulty": "menengah",
+      "questionText": "Penulisan huruf kapital yang tepat untuk nama jenis dan nama geografi sesuai EYD V terdapat pada kalimat ...",
+      "options": {
+        "A": "Ayah membeli oleh-oleh Jeruk Bali dan Kacang Bogor di pasar.",
+        "B": "Paman pulang dari pulau Jawa membawa oleh-oleh gula Jawa.",
+        "C": "Ibu membeli pisang ambon dan gula jawa saat berkunjung ke Pulau Jawa.",
+        "D": "Kami melihat sapi Bali sedang merumput di dekat selat Bali."
+      },
+      "correctOption": "C",
+      "explanation": "Sesuai EYD V, nama jenis atau makanan khas daerah ditulis huruf kecil semua (pisang ambon, gula jawa), sedangkan nama geografi yang diikuti nama diri ditulis kapital (Pulau Jawa)."
+    },
+    {
+      "id": "smp-bind-033",
+      "topicId": "k5-bind-06",
+      "difficulty": "menengah",
+      "questionText": "Bacalah penggalan pengumuman berikut!\n\"Diberitahukan kepada seluruh siswa kelas V SD Harapan Bangsa bahwa kegiatan lomba kebersihan kelas akan dilaksanakan pada hari Jumat, 14 November 2026 pukul 08.00 WIB. Setiap kelas dimohon menyiapkan peralatan kebersihan masing-masing.\"\n\nTujuan utama pengumuman tersebut adalah ...",
+      "options": {
+        "A": "mengajak warga sekitar membersihkan selokan kampung pada hari Jumat",
+        "B": "menginformasikan pelaksanaan lomba kebersihan kelas bagi siswa kelas V",
+        "C": "mengumumkan nama kelas yang menjadi pemenang lomba kebersihan",
+        "D": "meminta guru wali kelas membeli peralatan kebersihan baru"
+      },
+      "correctOption": "B",
+      "explanation": "Pengumuman ditujukan kepada siswa kelas V SD Harapan Bangsa untuk mengabarkan waktu pelaksanaan lomba kebersihan kelas serta imbauan menyiapkan alat."
+    },
+    {
+      "id": "smp-bind-034",
+      "topicId": "k5-bind-07",
+      "difficulty": "menengah",
+      "questionText": "Bacalah teks eksplanasi singkat berikut! \"Hujan asam terjadi ketika gas buangan kendaraan dan pabrik bercampur dengan uap air di atmosfer. Pencampuran tersebut membentuk zat asam yang kemudian turun ke bumi bersama air hujan. Akibatnya, air danau menjadi asam dan merusak daun tanaman.\" Berdasarkan teks tersebut, penyebab utama terjadinya hujan asam adalah ...",
+      "options": {
+        "A": "kerusakan daun tanaman di sekitar kawasan danau",
+        "B": "air danau yang menguap terlalu cepat pada siang hari",
+        "C": "gas buangan kendaraan dan pabrik yang bercampur dengan uap air di atmosfer",
+        "D": "turunnya curah hujan lebat secara terus-menerus di daerah pegunungan"
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat pertama menjelaskan secara langsung bahwa hujan asam terjadi ketika gas buangan kendaraan dan pabrik bercampur dengan uap air di atmosfer."
+    },
+    {
+      "id": "smp-bind-035",
+      "topicId": "k5-bind-07",
+      "difficulty": "menengah",
+      "questionText": "Kegiatan \"penghijauan\" di lahan gundul sangat penting dilakukan untuk mencegah tanah longsor. Makna kata berimbuhan pe-an pada kata \"penghijauan\" dalam kalimat tersebut adalah ...",
+      "options": {
+        "A": "tempat untuk menanam tanaman hijau",
+        "B": "alat yang digunakan untuk membuat hijau",
+        "C": "proses atau perbuatan membuat sesuatu menjadi hijau",
+        "D": "orang yang bertugas menjaga kelestarian hutan"
+      },
+      "correctOption": "C",
+      "explanation": "Imbuhan pe-an pada kata \"penghijauan\" menyatakan proses, cara, atau perbuatan menjadikan suatu lahan kembali hijau oleh pepohonan."
+    },
+    {
+      "id": "smp-bind-036",
+      "topicId": "k5-bind-08",
+      "difficulty": "menengah",
+      "questionText": "Bacalah kalimat tidak efektif berikut: \"Agar supaya lingkungan kelas tetap nyaman, semua para siswa harus menjaga kebersihan dengan sangat baik sekali.\" Perbaikan kalimat tersebut agar menjadi kalimat efektif adalah ...",
+      "options": {
+        "A": "Supaya agar lingkungan kelas tetap nyaman, semua siswa harus menjaga kebersihan dengan sangat baik sekali.",
+        "B": "Agar lingkungan kelas tetap nyaman, para siswa harus menjaga kebersihan dengan baik.",
+        "C": "Untuk agar lingkungan kelas tetap nyaman, para siswa-siswa harus menjaga kebersihan dengan baik.",
+        "D": "Agar supaya lingkungan kelas nyaman, siswa harus menjaga kebersihan sekali."
+      },
+      "correctOption": "B",
+      "explanation": "Kalimat asli mengandung tiga pleonasme (agar supaya, semua para siswa, sangat baik sekali). Pilihan B menghilangkan seluruh pemborosan kata tersebut sehingga efektif."
+    },
+    {
+      "id": "smp-bind-037",
+      "topicId": "k5-bind-08",
+      "difficulty": "menengah",
+      "questionText": "Pada saat diskusi kelas, Riko melihat temannya sering memotong pembicaraan orang lain yang sedang berpendapat. Kalimat saran yang paling santun untuk disampaikan Riko adalah ...",
+      "options": {
+        "A": "Kamu tidak boleh bicara kalau temanmu belum selesai, itu sangat tidak sopan!",
+        "B": "Diamlah dulu sebentar karena suaramu mengganggu jalannya diskusi kelas ini.",
+        "C": "Sebaiknya kita mendengarkan pendapat teman sampai selesai terlebih dahulu sebelum menanggapinya.",
+        "D": "Menurutku, kamu keluar saja dari kelompok diskusi kalau tidak bisa menghargai orang lain."
+      },
+      "correctOption": "C",
+      "explanation": "Kalimat saran yang baik menggunakan kata anjuran yang santun seperti \"sebaiknya\" dan tidak menyalahkan secara kasar."
+    },
+    {
+      "id": "smp-bind-038",
+      "topicId": "k5-bind-08",
+      "difficulty": "menengah",
+      "questionText": "Bacalah pantun berikut!\nBuah manggis di atas peti,\nDibeli paman dari daerah pesisir.\n...\n...\n\nBaris isi yang paling tepat untuk melengkapi pantun nasihat agar bersajak a-b-a-b adalah ...",
+      "options": {
+        "A": "Mari kita saling menghormati, / Agar hidup rukun dan damai.",
+        "B": "Janganlah suka menyakiti hati, / Agar pertemanan tidak berakhir.",
+        "C": "Rajin-rajinlah menggosok gigi, / Supaya sehat setiap hari.",
+        "D": "Belajar tekun sejak pagi, / Supaya menjadi anak yang mahir."
+      },
+      "correctOption": "B",
+      "explanation": "Sampiran berakhir dengan bunyi -ti (peti) dan -ir (pesisir). Baris isi pada pilihan B berakhir dengan -ti (hati) dan -ir (berakhir), sehingga rima a-b-a-b terpenuhi dan maknanya padu."
+    },
+    {
+      "id": "smp-bind-039",
+      "topicId": "k5-bind-01",
+      "difficulty": "menengah",
+      "questionText": "Bacalah teks singkat berikut! \"Meskipun berasal dari suku dan daerah yang berbeda, siswa kelas V selalu bermain bersama saat istirahat. Mereka tidak pernah membeda-bedakan teman dalam belajar kelompok.\" Kata berimbuhan pe- yang bermakna \"orang yang memiliki sifat\" yang tepat untuk melengkapi karakter mereka adalah ...",
+      "options": {
+        "A": "pendatang",
+        "B": "pemurah",
+        "C": "penghuni",
+        "D": "penulis"
+      },
+      "correctOption": "B",
+      "explanation": "Kata \"pemurah\" (pe + murah) bermakna orang yang memiliki sifat murah hati/baik, sedangkan pendatang, penghuni, dan penulis menyatakan pelaku tindakan, bukan sifat."
+    },
+    {
+      "id": "smp-bind-040",
+      "topicId": "k5-bind-06",
+      "difficulty": "menengah",
+      "questionText": "Sesuai kaidah EYD V, kata kekerabatan yang berfungsi sebagai sapaan maupun yang diikuti nama diri harus diawali huruf kapital. Kalimat yang menerapkan aturan tersebut secara tepat adalah ...",
+      "options": {
+        "A": "Setiap akhir pekan, saya menemani paman Budi memancing di tepi sungai.",
+        "B": "\"Apakah ibu sudah membeli tiket kereta?\" tanya Rina kepada kakaknya.",
+        "C": "\"Kapan Paman akan berangkat ke Bandung?\" tanya Rina kepada Paman Ahmad.",
+        "D": "Adik memberikan bingkisan buah segar kepada Bibi dan neneknya di desa."
+      },
+      "correctOption": "C",
+      "explanation": "Pada pilihan C, kata \"Paman\" pertama adalah sapaan langsung dan \"Paman Ahmad\" diikuti nama diri, sehingga keduanya tepat diawali huruf kapital. Pada pilihan A, \"paman Budi\" kurang kapital; pada B, \"ibu\" sapaan kurang kapital; pada D, \"Bibi\" bukan sapaan dan tidak diikuti nama sehingga seharusnya huruf kecil."
+    }
+  ]
+}

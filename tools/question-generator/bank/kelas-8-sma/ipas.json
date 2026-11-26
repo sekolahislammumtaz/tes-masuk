@@ -1,0 +1,567 @@
+{
+  "targetExamLevel": "SMA",
+  "grade": 8,
+  "subject": "IPAS",
+  "questions": [
+    {
+      "id": "sma-ipas-001",
+      "topicId": "k8-ipas-01",
+      "difficulty": "mudah",
+      "questionText": "Jika sebuah mikroskop menggunakan lensa okuler dengan perbesaran 10x dan lensa objektif dengan perbesaran 40x, maka perbesaran total bayangan objek yang diamati adalah ...",
+      "options": {
+        "A": "50 kali",
+        "B": "300 kali",
+        "C": "400 kali",
+        "D": "4.000 kali"
+      },
+      "correctOption": "C",
+      "explanation": "Perbesaran total mikroskop cahaya dihitung dengan mengalikan perbesaran lensa okuler dan lensa objektif: 10 x 40 = 400 kali."
+    },
+    {
+      "id": "sma-ipas-002",
+      "topicId": "k8-ipas-01",
+      "difficulty": "mudah",
+      "questionText": "Organel sel yang hanya terdapat pada sel tumbuhan dan berfungsi sebagai tempat berlangsungnya proses fotosintesis adalah ...",
+      "options": {
+        "A": "Mitokondria",
+        "B": "Kloroplas",
+        "C": "Ribosom",
+        "D": "Lisosom"
+      },
+      "correctOption": "B",
+      "explanation": "Kloroplas mengandung pigmen klorofil yang berfungsi menangkap energi cahaya untuk fotosintesis pada sel tumbuhan."
+    },
+    {
+      "id": "sma-ipas-003",
+      "topicId": "k8-ipas-02",
+      "difficulty": "mudah",
+      "questionText": "Enzim yang terdapat di dalam air liur (saliva) di rongga mulut untuk mengubah amilum menjadi maltosa adalah ...",
+      "options": {
+        "A": "Pepsin",
+        "B": "Renin",
+        "C": "Amilase",
+        "D": "Lipase"
+      },
+      "correctOption": "C",
+      "explanation": "Kelenjar ludah menghasilkan enzim amilase (ptialin) yang memecah karbohidrat kompleks (amilum) menjadi gula sederhana (maltosa)."
+    },
+    {
+      "id": "sma-ipas-004",
+      "topicId": "k8-ipas-02",
+      "difficulty": "mudah",
+      "questionText": "Pertukaran gas oksigen dan karbon dioksida di dalam paru-paru manusia terjadi secara difusi pada bagian ...",
+      "options": {
+        "A": "Trakea",
+        "B": "Bronkus",
+        "C": "Alveolus",
+        "D": "Laring"
+      },
+      "correctOption": "C",
+      "explanation": "Alveolus berupa gelembung-gelembung udara berdinding tipis yang dikelilingi kapiler darah sebagai tempat pertukaran O2 dan CO2."
+    },
+    {
+      "id": "sma-ipas-005",
+      "topicId": "k8-ipas-03",
+      "difficulty": "mudah",
+      "questionText": "Seorang siswa mendorong meja dengan gaya sebesar 50 N sehingga meja berpindah sejauh 4 meter searah dengan arah gaya. Besar usaha yang dilakukan siswa tersebut adalah ...",
+      "options": {
+        "A": "12,5 Joule",
+        "B": "54 Joule",
+        "C": "200 Joule",
+        "D": "400 Joule"
+      },
+      "correctOption": "C",
+      "explanation": "Usaha dihitung dengan rumus W = F x s = 50 N x 4 m = 200 Joule."
+    },
+    {
+      "id": "sma-ipas-006",
+      "topicId": "k8-ipas-03",
+      "difficulty": "mudah",
+      "questionText": "Alat berikut yang bekerja menggunakan prinsip pesawat sederhana jenis bidang miring adalah ...",
+      "options": {
+        "A": "Gunting dan jungkat-jungkit",
+        "B": "Katrol sumur timba",
+        "C": "Sekrup dan jalan berkelok di pegunungan",
+        "D": "Gerobak beroda satu"
+      },
+      "correctOption": "C",
+      "explanation": "Sekrup (ulir miring) dan jalan berkelok di lereng pegunungan memanfaatkan prinsip bidang miring untuk mengurangi gaya yang dibutuhkan saat menanjak atau menembus kayu."
+    },
+    {
+      "id": "sma-ipas-007",
+      "topicId": "k8-ipas-04",
+      "difficulty": "mudah",
+      "questionText": "Sebuah bandul bergetar sebanyak 120 kali dalam waktu 1 menit (60 detik). Frekuensi getaran bandul tersebut adalah ...",
+      "options": {
+        "A": "0,5 Hz",
+        "B": "2 Hz",
+        "C": "60 Hz",
+        "D": "120 Hz"
+      },
+      "correctOption": "B",
+      "explanation": "Frekuensi f = n / t = 120 getaran / 60 detik = 2 Hz."
+    },
+    {
+      "id": "sma-ipas-008",
+      "topicId": "k8-ipas-04",
+      "difficulty": "mudah",
+      "questionText": "Penderita rabun jauh (miopi) tidak dapat melihat benda jauh dengan jelas sehingga harus ditolong menggunakan kacamata berlensa ...",
+      "options": {
+        "A": "Cembung (positif)",
+        "B": "Cekung (negatif)",
+        "C": "Silindris",
+        "D": "Datar"
+      },
+      "correctOption": "B",
+      "explanation": "Pada miopi, bayangan jatuh di depan retina sehingga diperlukan lensa cekung (divergen/negatif) agar bayangan jatuh tepat di retina."
+    },
+    {
+      "id": "sma-ipas-009",
+      "topicId": "k8-ipas-05",
+      "difficulty": "mudah",
+      "questionText": "Zat tunggal yang terbentuk dari gabungan dua atau lebih unsur melalui reaksi kimia dan memiliki sifat berbeda dari unsur penyusunnya disebut ...",
+      "options": {
+        "A": "Unsur",
+        "B": "Senyawa",
+        "C": "Campuran heterogen",
+        "D": "Larutan"
+      },
+      "correctOption": "B",
+      "explanation": "Senyawa adalah zat tunggal yang tersusun dari dua atau lebih unsur yang terikat secara kimia dengan perbandingan tetap, misalnya air (H2O)."
+    },
+    {
+      "id": "sma-ipas-010",
+      "topicId": "k8-ipas-06",
+      "difficulty": "mudah",
+      "questionText": "Lapisan terluar Bumi yang bersifat padat dan menjadi tempat tinggal makhluk hidup disebut ...",
+      "options": {
+        "A": "Inti dalam",
+        "B": "Inti luar",
+        "C": "Mantel bumi",
+        "D": "Kerak bumi"
+      },
+      "correctOption": "D",
+      "explanation": "Kerak bumi (litosfer bagian atas) adalah lapisan paling luar dan paling tipis dari struktur Bumi yang tersusun atas batuan padat."
+    },
+    {
+      "id": "sma-ipas-011",
+      "topicId": "k8-ipas-07",
+      "difficulty": "mudah",
+      "questionText": "Secara astronomis, wilayah Indonesia terletak pada 6 derajat LU - 11 derajat LS dan 95 derajat BT - 141 derajat BT. Dampak dari letak lintang tersebut adalah Indonesia beriklim ...",
+      "options": {
+        "A": "Subtropis dengan empat musim",
+        "B": "Tropis dengan penyinaran matahari sepanjang tahun",
+        "C": "Sedang dengan musim dingin bersalju",
+        "D": "Kutub yang sangat kering"
+      },
+      "correctOption": "B",
+      "explanation": "Wilayah yang berada di sekitar garis khatulistiwa (antara 23,5 derajat LU dan 23,5 derajat LS) memiliki iklim tropis dengan suhu hangat dan sinar matahari sepanjang tahun."
+    },
+    {
+      "id": "sma-ipas-012",
+      "topicId": "k8-ipas-07",
+      "difficulty": "mudah",
+      "questionText": "Angin muson barat yang bertiup dari Benua Asia menuju Benua Australia pada bulan Oktober hingga April menyebabkan sebagian besar wilayah Indonesia mengalami ...",
+      "options": {
+        "A": "Musim kemarau panjang",
+        "B": "Musim hujan",
+        "C": "Musim salju",
+        "D": "Musim gugur"
+      },
+      "correctOption": "B",
+      "explanation": "Angin muson barat melewati perairan luas (Laut Cina Selatan dan Samudra Hindia) sehingga membawa banyak uap air dan menurunkan hujan di Indonesia."
+    },
+    {
+      "id": "sma-ipas-013",
+      "topicId": "k8-ipas-08",
+      "difficulty": "mudah",
+      "questionText": "Lembaga sosial terkecil yang berfungsi memberikan kasih sayang, perlindungan, dan sosialisasi nilai pertama bagi seorang anak adalah lembaga ...",
+      "options": {
+        "A": "Politik",
+        "B": "Ekonomi",
+        "C": "Keluarga",
+        "D": "Pendidikan"
+      },
+      "correctOption": "C",
+      "explanation": "Lembaga keluarga adalah unit sosial terkecil tempat anak pertama kali memperoleh pendidikan nilai, norma, kasih sayang, dan perlindungan."
+    },
+    {
+      "id": "sma-ipas-014",
+      "topicId": "k8-ipas-08",
+      "difficulty": "mudah",
+      "questionText": "Seorang guru SMP di Kota Bandung dipindahkan tugas menjadi guru SMP di Kota Surabaya dengan jabatan dan golongan yang sama. Peristiwa ini termasuk contoh mobilitas sosial ...",
+      "options": {
+        "A": "Vertikal naik",
+        "B": "Vertikal turun",
+        "C": "Horizontal",
+        "D": "Antargenerasi"
+      },
+      "correctOption": "C",
+      "explanation": "Mobilitas sosial horizontal adalah perpindahan status atau wilayah seseorang pada lapisan sosial yang masih sederajat tanpa naik atau turun derajat."
+    },
+    {
+      "id": "sma-ipas-015",
+      "topicId": "k8-ipas-09",
+      "difficulty": "mudah",
+      "questionText": "Penyelesaian konflik antara dua pihak yang melibatkan pihak ketiga sebagai penengah yang netral tanpa berhak memutus perkara disebut ...",
+      "options": {
+        "A": "Mediasi",
+        "B": "Arbitrase",
+        "C": "Ajudikasi",
+        "D": "Koersi"
+      },
+      "correctOption": "A",
+      "explanation": "Mediasi menghadirkan pihak ketiga yang netral sebagai mediator/penasihat untuk membantu pihak bertikai mencapai kesepakatan, tanpa wewenang mengambil keputusan mengikat."
+    },
+    {
+      "id": "sma-ipas-016",
+      "topicId": "k8-ipas-09",
+      "difficulty": "mudah",
+      "questionText": "Percampuran dua kebudayaan atau lebih yang saling memengaruhi sehingga menghasilkan budaya baru tanpa menghilangkan ciri khas budaya asli disebut ...",
+      "options": {
+        "A": "Asimilasi",
+        "B": "Akulturasi",
+        "C": "Segregasi",
+        "D": "Konflik"
+      },
+      "correctOption": "B",
+      "explanation": "Akulturasi memadukan unsur budaya asing dengan budaya lokal tanpa menghilangkan kepribadian budaya asli masing-masing (contoh: menara Masjid Kudus)."
+    },
+    {
+      "id": "sma-ipas-017",
+      "topicId": "k8-ipas-10",
+      "difficulty": "mudah",
+      "questionText": "Tujuan bangsa-bangsa Eropa melakukan penjelajahan samudra yang dikenal dengan semboyan 3G adalah ...",
+      "options": {
+        "A": "Gold, Glory, dan Gospel",
+        "B": "Global, Growth, dan Government",
+        "C": "Gold, Green, dan Guard",
+        "D": "Glory, Grace, dan Guild"
+      },
+      "correctOption": "A",
+      "explanation": "Semboyan 3G terdiri atas Gold (mencari kekayaan/emas dan rempah), Glory (kejayaan/kekuasaan), dan Gospel (menyebarkan agama)."
+    },
+    {
+      "id": "sma-ipas-018",
+      "topicId": "k8-ipas-10",
+      "difficulty": "mudah",
+      "questionText": "Organisasi pergerakan nasional modern pertama di Indonesia yang didirikan oleh Dr. Sutomo dan pelajar STOVIA pada tanggal 20 Mei 1908 adalah ...",
+      "options": {
+        "A": "Sarekat Islam",
+        "B": "Budi Utomo",
+        "C": "Indische Partij",
+        "D": "Partai Nasional Indonesia"
+      },
+      "correctOption": "B",
+      "explanation": "Budi Utomo didirikan pada 20 Mei 1908 oleh Dr. Sutomo bersama mahasiswa STOVIA, dan tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional."
+    },
+    {
+      "id": "sma-ipas-019",
+      "topicId": "k8-ipas-11",
+      "difficulty": "mudah",
+      "questionText": "Kegiatan menjual barang atau jasa dari dalam negeri ke negara lain untuk memperoleh devisa disebut ...",
+      "options": {
+        "A": "Impor",
+        "B": "Ekspor",
+        "C": "Barter",
+        "D": "Konsumsi"
+      },
+      "correctOption": "B",
+      "explanation": "Ekspor adalah kegiatan menjual dan mengirim barang atau jasa dari dalam negeri ke luar negeri yang menghasilkan devisa negara."
+    },
+    {
+      "id": "sma-ipas-020",
+      "topicId": "k8-ipas-11",
+      "difficulty": "mudah",
+      "questionText": "Menurut hukum permintaan dalam ekonomi, apabila harga suatu barang mengalami kenaikan (faktor lain dianggap tetap), maka jumlah barang yang diminta konsumen akan ...",
+      "options": {
+        "A": "Meningkat tajam",
+        "B": "Menurun",
+        "C": "Selalu tetap",
+        "D": "Tidak terpengaruh"
+      },
+      "correctOption": "B",
+      "explanation": "Hukum permintaan menyatakan bahwa harga berbanding terbalik dengan jumlah barang yang diminta (ceteris paribus): jika harga naik, permintaan turun."
+    },
+    {
+      "id": "sma-ipas-021",
+      "topicId": "k8-ipas-01",
+      "difficulty": "menengah",
+      "questionText": "Bakteri dimasukkan ke dalam kelompok sel prokariotik, sedangkan sel epitel manusia dan sel daun bayam termasuk sel eukariotik. Perbedaan mendasar di antara keduanya adalah ...",
+      "options": {
+        "A": "Sel prokariotik memiliki mitokondria lebih banyak daripada eukariotik",
+        "B": "Sel prokariotik tidak memiliki membran inti, sedangkan sel eukariotik memiliki membran inti",
+        "C": "Sel prokariotik selalu berukuran lebih besar daripada sel tumbuhan",
+        "D": "Sel eukariotik tidak memiliki materi genetik DNA"
+      },
+      "correctOption": "B",
+      "explanation": "Ciri pembeda utama prokariotik dan eukariotik adalah ada tidaknya membran inti (karioteka) yang membungkus materi genetik."
+    },
+    {
+      "id": "sma-ipas-022",
+      "topicId": "k8-ipas-02",
+      "difficulty": "menengah",
+      "questionText": "Urutan aliran darah pada peredaran darah besar (sistemik) manusia yang paling tepat adalah ...",
+      "options": {
+        "A": "Bilik kanan -> arteri pulmonalis -> paru-paru -> vena pulmonalis -> serambi kiri",
+        "B": "Bilik kiri -> aorta -> seluruh tubuh -> vena kava -> serambi kanan",
+        "C": "Serambi kiri -> bilik kiri -> paru-paru -> serambi kanan",
+        "D": "Serambi kanan -> aorta -> seluruh tubuh -> vena pulmonalis -> bilik kiri"
+      },
+      "correctOption": "B",
+      "explanation": "Peredaran darah besar memompa darah kaya oksigen dari bilik kiri melalui aorta ke seluruh tubuh, lalu darah kaya CO2 kembali lewat vena kava ke serambi kanan."
+    },
+    {
+      "id": "sma-ipas-023",
+      "topicId": "k8-ipas-02",
+      "difficulty": "menengah",
+      "questionText": "Organ ekskresi yang berfungsi menyaring darah untuk membuang kelebihan air, garam mineral, dan urea dalam bentuk urine adalah ...",
+      "options": {
+        "A": "Hati melalui pembentukan empedu",
+        "B": "Ginjal melalui proses filtrasi, reabsorpsi, dan augmentasi di nefron",
+        "C": "Kulit melalui kelenjar minyak",
+        "D": "Lambung melalui sekresi asam klorida"
+      },
+      "correctOption": "B",
+      "explanation": "Ginjal memiliki jutaan unit penyaring bernama nefron yang melakukan filtrasi, reabsorpsi, dan augmentasi untuk menghasilkan urine."
+    },
+    {
+      "id": "sma-ipas-024",
+      "topicId": "k8-ipas-03",
+      "difficulty": "menengah",
+      "questionText": "Sebuah benda bermassa 4 kg jatuh dari ketinggian 10 meter dengan percepatan gravitasi g = 10 m/s^2. Energi potensial gravitasi benda saat berada di ketinggian tersebut adalah ...",
+      "options": {
+        "A": "40 Joule",
+        "B": "140 Joule",
+        "C": "200 Joule",
+        "D": "400 Joule"
+      },
+      "correctOption": "D",
+      "explanation": "Energi potensial Ep = m x g x h = 4 kg x 10 m/s^2 x 10 m = 400 Joule."
+    },
+    {
+      "id": "sma-ipas-025",
+      "topicId": "k8-ipas-03",
+      "difficulty": "menengah",
+      "questionText": "Sebuah batu seberat 600 N diangkat menggunakan tuas dengan lengan beban 0,5 meter dan lengan kuasa 1,5 meter. Gaya kuasa minimal yang diperlukan untuk mengangkat batu tersebut adalah ...",
+      "options": {
+        "A": "150 N",
+        "B": "200 N",
+        "C": "300 N",
+        "D": "450 N"
+      },
+      "correctOption": "B",
+      "explanation": "Pada tuas berlaku w x lb = F x lk, sehingga F = (w x lb) / lk = (600 x 0,5) / 1,5 = 300 / 1,5 = 200 N."
+    },
+    {
+      "id": "sma-ipas-026",
+      "topicId": "k8-ipas-04",
+      "difficulty": "menengah",
+      "questionText": "Gelombang merambat di permukaan air dengan frekuensi 5 Hz dan panjang gelombang 4 meter. Cepat rambat gelombang tersebut adalah ...",
+      "options": {
+        "A": "0,8 m/s",
+        "B": "1,25 m/s",
+        "C": "9 m/s",
+        "D": "20 m/s"
+      },
+      "correctOption": "D",
+      "explanation": "Cepat rambat gelombang v = lambda x f = 4 m x 5 Hz = 20 m/s."
+    },
+    {
+      "id": "sma-ipas-027",
+      "topicId": "k8-ipas-04",
+      "difficulty": "menengah",
+      "questionText": "Kapal peneliti memancarkan gelombang ultrasonik ke dasar laut dan menerima pantulannya kembali setelah 4 detik. Jika cepat rambat bunyi di air laut adalah 1.500 m/s, maka kedalaman laut di tempat tersebut adalah ...",
+      "options": {
+        "A": "1.500 meter",
+        "B": "3.000 meter",
+        "C": "4.500 meter",
+        "D": "6.000 meter"
+      },
+      "correctOption": "B",
+      "explanation": "Kedalaman laut s = (v x t) / 2 = (1.500 m/s x 4 s) / 2 = 3.000 meter."
+    },
+    {
+      "id": "sma-ipas-028",
+      "topicId": "k8-ipas-05",
+      "difficulty": "menengah",
+      "questionText": "Untuk memisahkan campuran air dan alkohol murni yang memiliki perbedaan titik didih cukup jelas (air 100 derajat C dan alkohol sekitar 78 derajat C), metode pemisahan yang paling tepat adalah ...",
+      "options": {
+        "A": "Filtrasi (penyaringan)",
+        "B": "Sublimasi",
+        "C": "Distilasi (penyulingan)",
+        "D": "Dekantasi"
+      },
+      "correctOption": "C",
+      "explanation": "Distilasi memisahkan dua zat cair yang bercampur secara homogen berdasarkan perbedaan titik didih komponen-komponennya."
+    },
+    {
+      "id": "sma-ipas-029",
+      "topicId": "k8-ipas-05",
+      "difficulty": "menengah",
+      "questionText": "Perhatikan kelompok zat berikut: (1) Besi, (2) Air murni, (3) Garam dapur, (4) Oksigen, (5) Larutan gula. Pasangan yang keduanya termasuk senyawa adalah ...",
+      "options": {
+        "A": "(1) dan (4)",
+        "B": "(2) dan (3)",
+        "C": "(3) dan (5)",
+        "D": "(4) dan (5)"
+      },
+      "correctOption": "B",
+      "explanation": "Air murni (H2O) dan garam dapur (NaCl) adalah senyawa, sedangkan besi dan oksigen adalah unsur, dan larutan gula adalah campuran homogen."
+    },
+    {
+      "id": "sma-ipas-030",
+      "topicId": "k8-ipas-06",
+      "difficulty": "menengah",
+      "questionText": "Pertemuan dua lempeng tektonik yang saling bertumbukan sehingga salah satu lempeng menunjam ke bawah lempeng lainnya (zona subduksi) disebut batas lempeng ...",
+      "options": {
+        "A": "Divergen",
+        "B": "Konvergen",
+        "C": "Transform",
+        "D": "Isolasi"
+      },
+      "correctOption": "B",
+      "explanation": "Batas konvergen terjadi saat dua lempeng bergerak saling mendekat dan bertumbukan, membentuk zona subduksi, palung laut, serta deretan gunung api."
+    },
+    {
+      "id": "sma-ipas-031",
+      "topicId": "k8-ipas-07",
+      "difficulty": "menengah",
+      "questionText": "Hutan bakau (mangrove) di kawasan pesisir memiliki fungsi ekologis penting bagi pelestarian sumber daya alam laut karena berperan untuk ...",
+      "options": {
+        "A": "Menghasilkan batu bara dalam waktu singkat",
+        "B": "Mencegah abrasi pantai dan menjadi tempat berkembang biaknya ikan serta udang",
+        "C": "Menurunkan kadar oksigen di perairan pantai",
+        "D": "Mengubah air laut menjadi air tawar secara langsung"
+      },
+      "correctOption": "B",
+      "explanation": "Akar mangrove menahan gelombang laut sehingga mencegah abrasi, sekaligus menjadi habitat pemijahan dan perlindungan bagi berbagai biota laut."
+    },
+    {
+      "id": "sma-ipas-032",
+      "topicId": "k8-ipas-07",
+      "difficulty": "menengah",
+      "questionText": "Dalam pengelolaan pertambangan di Indonesia, minyak bumi, gas alam, dan batu bara dikategorikan sebagai bahan galian golongan A (strategis) karena ...",
+      "options": {
+        "A": "Hanya digunakan untuk bahan bangunan rumah sederhana",
+        "B": "Sangat penting bagi pertahanan, keamanan, dan perekonomian negara",
+        "C": "Dapat diperbarui dalam hitungan minggu",
+        "D": "Hanya ditemukan di permukaan tanah tanpa penggalian"
+      },
+      "correctOption": "B",
+      "explanation": "Bahan galian golongan A adalah bahan galian strategis yang sangat vital bagi pertahanan, keamanan negara, serta stabilitas perekonomian nasional."
+    },
+    {
+      "id": "sma-ipas-033",
+      "topicId": "k8-ipas-08",
+      "difficulty": "menengah",
+      "questionText": "Anak seorang buruh bangunan berhasil menempuh pendidikan kedokteran melalui beasiswa hingga bekerja sebagai dokter spesialis. Faktor pendorong utama mobilitas sosial vertikal naik pada kasus tersebut adalah ...",
+      "options": {
+        "A": "Perubahan iklim dan kondisi geografis",
+        "B": "Pendidikan sebagai saluran mobilitas sosial",
+        "C": "Diskriminasi kelas sosial di masyarakat",
+        "D": "Konflik antarlembaga politik"
+      },
+      "correctOption": "B",
+      "explanation": "Pendidikan sering disebut sebagai social elevator karena membuka peluang peningkatan pengetahuan, keterampilan, pekerjaan, dan status sosial."
+    },
+    {
+      "id": "sma-ipas-034",
+      "topicId": "k8-ipas-08",
+      "difficulty": "menengah",
+      "questionText": "Selain menghasilkan barang dan jasa, lembaga ekonomi berperan penting dalam masyarakat untuk ...",
+      "options": {
+        "A": "Menetapkan hukum pidana bagi pelanggar lalu lintas",
+        "B": "Mengatur sistem produksi, distribusi, dan konsumsi agar kebutuhan hidup terpenuhi secara tertib",
+        "C": "Menyelenggarakan pemilu kepala daerah secara berkala",
+        "D": "Mengajarkan tata cara ibadah keagamaan"
+      },
+      "correctOption": "B",
+      "explanation": "Lembaga ekonomi berfungsi mengatur produksi, distribusi, perdagangan, serta konsumsi barang dan jasa untuk memenuhi kebutuhan material masyarakat."
+    },
+    {
+      "id": "sma-ipas-035",
+      "topicId": "k8-ipas-09",
+      "difficulty": "menengah",
+      "questionText": "Ketika musyawarah antarwarga yang bersengketa mengenai batas lahan gagal mencapai kata sepakat, kedua pihak sepakat menyerahkan keputusan final yang mengikat kepada hakim di pengadilan. Cara penyelesaian konflik ini disebut ...",
+      "options": {
+        "A": "Ajudikasi",
+        "B": "Mediasi",
+        "C": "Toleransi",
+        "D": "Stalemate"
+      },
+      "correctOption": "A",
+      "explanation": "Ajudikasi adalah penyelesaian konflik atau sengketa melalui jalur hukum atau pengadilan yang keputusannya bersifat mengikat kedua belah pihak."
+    },
+    {
+      "id": "sma-ipas-036",
+      "topicId": "k8-ipas-09",
+      "difficulty": "menengah",
+      "questionText": "Dalam masyarakat Indonesia yang majemuk, sikap etnosentrisme yang berlebihan dapat menghambat integrasi sosial karena ...",
+      "options": {
+        "A": "Mendorong kerja sama lintas budaya di tingkat nasional",
+        "B": "Menilai budaya sendiri paling unggul dan merendahkan budaya kelompok lain",
+        "C": "Mempercepat proses akulturasi seni tradisional",
+        "D": "Meningkatkan toleransi antarumat beragama"
+      },
+      "correctOption": "B",
+      "explanation": "Etnosentrisme adalah sikap menganggap budaya kelompoknya paling baik dan memandang rendah budaya lain sehingga berpotensi memicu prasangka dan konflik sosial."
+    },
+    {
+      "id": "sma-ipas-037",
+      "topicId": "k8-ipas-10",
+      "difficulty": "menengah",
+      "questionText": "Kebijakan Politik Etis (edukasi, irigasi, dan emigrasi) pada masa pemerintahan kolonial Belanda ternyata berdampak penting bagi perjuangan kemerdekaan Indonesia, yaitu ...",
+      "options": {
+        "A": "Belanda langsung menyerahkan kemerdekaan kepada rakyat Indonesia pada tahun 1901",
+        "B": "Lahirnya golongan terpelajar pribumi yang mempelopori kesadaran dan organisasi pergerakan nasional",
+        "C": "Dihapuskannya seluruh pajak rakyat dan kerja paksa sejak awal abad ke-19",
+        "D": "Berhentinya seluruh aktivitas perdagangan rempah-rempah di Nusantara"
+      },
+      "correctOption": "B",
+      "explanation": "Program edukasi dalam Politik Etis membuka akses sekolah bagi sebagian kaum pribumi sehingga melahirkan cendekiawan muda yang menggagas pergerakan nasional modern."
+    },
+    {
+      "id": "sma-ipas-038",
+      "topicId": "k8-ipas-10",
+      "difficulty": "menengah",
+      "questionText": "Perbedaan mendasar antara perjuangan bangsa Indonesia sebelum tahun 1908 dan sesudah tahun 1908 adalah ...",
+      "options": {
+        "A": "Sebelum 1908 menggunakan organisasi modern, sesudah 1908 bersifat kedaerahan",
+        "B": "Sebelum 1908 bersifat kedaerahan dan bergantung pada pemimpin kharismatik, sedangkan sesudah 1908 bersifat nasional melalui organisasi terstruktur",
+        "C": "Sebelum 1908 dipimpin kaum terpelajar kota, sesudah 1908 hanya melalui perlawanan bersenjata kerajaan",
+        "D": "Sebelum 1908 menuntut Indonesia merdeka penuh, sesudah 1908 menolak persatuan nasional"
+      },
+      "correctOption": "B",
+      "explanation": "Sejak berdirinya Budi Utomo (1908), perjuangan beralih dari perlawanan fisik yang bersifat kedaerahan menjadi perjuangan terorganisasi yang berwawasan kebangsaan."
+    },
+    {
+      "id": "sma-ipas-039",
+      "topicId": "k8-ipas-11",
+      "difficulty": "menengah",
+      "questionText": "Perdagangan antardaerah antara Pulau Jawa (penghasil produk industri dan pakaian) dan Pulau Kalimantan (penghasil kayu olahan dan hasil tambang) didorong oleh faktor utama berupa ...",
+      "options": {
+        "A": "Kesamaan mutlak seluruh hasil alam dan biaya produksi di kedua pulau",
+        "B": "Perbedaan faktor produksi dan keunggulan komparatif sumber daya masing-masing daerah",
+        "C": "Larangan menggunakan mata uang rupiah dalam transaksi antarpulau",
+        "D": "Penghapusan seluruh jalur transportasi laut dan udara"
+      },
+      "correctOption": "B",
+      "explanation": "Perbedaan ketersediaan sumber daya alam, teknologi, dan keunggulan komparatif menyebabkan daerah saling bertukar barang untuk memenuhi kebutuhan secara efisien."
+    },
+    {
+      "id": "sma-ipas-040",
+      "topicId": "k8-ipas-11",
+      "difficulty": "menengah",
+      "questionText": "Sebuah negara memiliki rasio ketergantungan (dependency ratio) yang rendah karena jumlah penduduk usia produktif (15-64 tahun) jauh lebih besar daripada penduduk usia nonproduktif. Kondisi ini disebut bonus demografi dan dapat mendorong pertumbuhan ekonomi jika ...",
+      "options": {
+        "A": "Sebagian besar usia produktif menganggur dan tidak bersekolah",
+        "B": "Penduduk usia produktif memiliki pendidikan, keterampilan, kesehatan, dan lapangan kerja yang memadai",
+        "C": "Pemerintah menutup seluruh kegiatan perdagangan dan investasi",
+        "D": "Tingkat kesehatan masyarakat menurun drastis"
+      },
+      "correctOption": "B",
+      "explanation": "Bonus demografi hanya menjadi pendorong pembangunan ekonomi apabila penduduk usia kerja berkualitas (sehat dan terampil) serta terserap dalam lapangan pekerjaan produktif."
+    }
+  ]
+}
