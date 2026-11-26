@@ -26,14 +26,20 @@ export function getEnv(overrideEnv?: Record<string, string | undefined>): AppEnv
   const nodeEnv = source.NODE_ENV?.trim() || "development";
   const isProd = nodeEnv === "production";
 
+  const rawSessionSecret = source.SESSION_SECRET?.trim() || "";
+  if (isProd && rawSessionSecret.length < 16) {
+    throw new Error("SESSION_SECRET must be set to at least 16 characters in production");
+  }
+
+  const rawAdminPassword = source.ADMIN_PASSWORD?.trim() || "";
+
   return {
     nodeEnv,
     databasePath: source.DATABASE_PATH?.trim() || "./data/mumtaz-cbt.db",
-    sessionSecret:
-      source.SESSION_SECRET?.trim() || "dev-local-session-secret-change-me-32chars",
+    sessionSecret: rawSessionSecret || "dev-local-session-secret-change-me-32chars",
     cookieSecure: parseBooleanEnv(source.COOKIE_SECURE, isProd),
     trustProxy: parseBooleanEnv(source.TRUST_PROXY, isProd),
     adminUsername: source.ADMIN_USERNAME?.trim() || "admin",
-    adminPassword: source.ADMIN_PASSWORD ?? (isProd ? "" : "admin123"),
+    adminPassword: rawAdminPassword || (isProd ? "" : "admin123"),
   };
 }

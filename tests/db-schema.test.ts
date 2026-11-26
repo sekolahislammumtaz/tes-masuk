@@ -38,9 +38,24 @@ describe("database initialization and constants", () => {
       SESSION_SECRET: "a".repeat(32),
       COOKIE_SECURE: "false",
       TRUST_PROXY: "false",
+      ADMIN_PASSWORD: "   ",
     });
     expect(localOverride.cookieSecure).toBe(false);
     expect(localOverride.trustProxy).toBe(false);
+    expect(localOverride.adminPassword).toBe("");
+  });
+
+  it("throws in production when SESSION_SECRET is missing, blank, or too short", () => {
+    expect(() => getEnv({ NODE_ENV: "production" })).toThrow(/SESSION_SECRET/);
+    expect(() =>
+      getEnv({ NODE_ENV: "production", SESSION_SECRET: "   " })
+    ).toThrow(/SESSION_SECRET/);
+    expect(() =>
+      getEnv({ NODE_ENV: "production", SESSION_SECRET: "short-secret" })
+    ).toThrow(/SESSION_SECRET/);
+
+    const devEnv = getEnv({ NODE_ENV: "development" });
+    expect(devEnv.sessionSecret.length).toBeGreaterThanOrEqual(16);
   });
 
   it("creates SQLite tables in WAL mode with foreign keys enabled", () => {
