@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@media print {
+  .exam-no-print {
+    display: none !important;
+  }
+}
