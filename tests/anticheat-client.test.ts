@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import {
   shouldBlockExamKeyEvent,
+  isDockedDevToolsOpen,
   isSignificantViewportShrink,
   createViolationDebouncer,
   formatCountdownMmSs,
@@ -61,6 +62,89 @@ describe("shouldBlockExamKeyEvent", () => {
     expect(shouldBlockExamKeyEvent(keyEvent("Tab"))).toEqual({ blocked: false });
     expect(shouldBlockExamKeyEvent(keyEvent("a"))).toEqual({ blocked: false });
     expect(shouldBlockExamKeyEvent(keyEvent("1"))).toEqual({ blocked: false });
+  });
+});
+
+describe("isDockedDevToolsOpen", () => {
+  it("returns false in normal fullscreen, 125%/150% browser zoom, non-fullscreen, and invalid dims", () => {
+    // Normal fullscreen 1366x768
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 1366,
+        outerH: 768,
+        innerW: 1366,
+        innerH: 768,
+        isFullscreen: true,
+      })
+    ).toBe(false);
+
+    // 125% zoom in fullscreen (both axes scale proportionally by 1/1.25)
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 1366,
+        outerH: 768,
+        innerW: Math.round(1366 / 1.25),
+        innerH: Math.round(768 / 1.25),
+        isFullscreen: true,
+      })
+    ).toBe(false);
+
+    // 150% zoom in fullscreen (both axes scale proportionally by 1/1.5)
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 1366,
+        outerH: 768,
+        innerW: Math.round(1366 / 1.5),
+        innerH: Math.round(768 / 1.5),
+        isFullscreen: true,
+      })
+    ).toBe(false);
+
+    // Non-fullscreen returns false even when outer/inner differ
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 1366,
+        outerH: 768,
+        innerW: 900,
+        innerH: 768,
+        isFullscreen: false,
+      })
+    ).toBe(false);
+
+    // Invalid/zero dimensions return false
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 0,
+        outerH: 768,
+        innerW: 900,
+        innerH: 768,
+        isFullscreen: true,
+      })
+    ).toBe(false);
+  });
+
+  it("returns true for side-docked and bottom-docked DevTools in fullscreen", () => {
+    // Side-docked DevTools (400px wide)
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 1366,
+        outerH: 768,
+        innerW: 966,
+        innerH: 768,
+        isFullscreen: true,
+      })
+    ).toBe(true);
+
+    // Bottom-docked DevTools (250px tall)
+    expect(
+      isDockedDevToolsOpen({
+        outerW: 1366,
+        outerH: 768,
+        innerW: 1366,
+        innerH: 518,
+        isFullscreen: true,
+      })
+    ).toBe(true);
   });
 });
 

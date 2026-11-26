@@ -21,10 +21,30 @@ if [ ! -f ".env" ]; then
   cp .env.example .env
   if command -v openssl >/dev/null 2>&1; then
     RANDOM_SECRET="$(openssl rand -hex 32)"
+    RANDOM_ADMIN_PASSWORD="$(openssl rand -base64 12 | tr '+/' 'Ax')"
     sed -i "s|ganti-dengan-string-acak-minimal-32-karakter-aman|${RANDOM_SECRET}|g" .env
+    sed -i "s|ganti-password-admin-yang-kuat|${RANDOM_ADMIN_PASSWORD}|g" .env
     echo "    SESSION_SECRET acak telah dibuat di .env."
+    echo "    ADMIN_PASSWORD acak telah dibuat di .env: ${RANDOM_ADMIN_PASSWORD}"
+    echo "    Simpan password admin tersebut sekarang (atau ubah di .env sebelum login)."
+  else
+    echo "    PERINGATAN: openssl tidak ditemukan; isi SESSION_SECRET dan ADMIN_PASSWORD secara manual di .env."
   fi
-  echo "    PENTING: Edit .env untuk mengatur ADMIN_PASSWORD sebelum digunakan di produksi."
+fi
+
+set -a
+# shellcheck disable=SC1091
+source .env
+set +a
+
+if [ -z "${SESSION_SECRET:-}" ] || [[ "${SESSION_SECRET}" == ganti-dengan-string-acak-minimal-32-karakter* ]]; then
+  echo "ERROR: SESSION_SECRET di .env belum diatur atau masih menggunakan nilai placeholder."
+  exit 1
+fi
+
+if [ -z "${ADMIN_PASSWORD:-}" ] || [ "${ADMIN_PASSWORD}" = "ganti-password-admin-yang-kuat" ]; then
+  echo "ERROR: ADMIN_PASSWORD di .env belum diatur atau masih menggunakan nilai placeholder."
+  exit 1
 fi
 
 mkdir -p "$APP_DIR/data"

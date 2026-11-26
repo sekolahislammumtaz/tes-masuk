@@ -9,6 +9,7 @@ import { appSettings, examSessions, examTokens, questions, sessionQuestions } fr
 import { ADMIN_COOKIE_NAME, STUDENT_COOKIE_NAME, signToken } from "@/lib/auth";
 import { OPTION_KEYS, SUBJECTS, type ExamLevel, type SubjectCode } from "@/lib/constants";
 import { getEnv } from "@/lib/env";
+import { resetAllRateLimitsForTests } from "@/lib/rate-limit";
 
 import { POST as joinPost } from "@/app/api/exam/join/route";
 import { GET as stateGet } from "@/app/api/exam/state/route";
@@ -28,6 +29,7 @@ const FORBIDDEN_PRIVACY_KEYS = [
 ];
 
 let originalDbPath: string | undefined;
+let originalTrustProxy: string | undefined;
 const createdDbs: Array<{ dir: string; dbPath: string }> = [];
 
 function setupTestDb(): string {
@@ -105,13 +107,21 @@ function buildJsonRequest(
 
 beforeEach(() => {
   originalDbPath = process.env.DATABASE_PATH;
+  originalTrustProxy = process.env.TRUST_PROXY;
+  resetAllRateLimitsForTests();
 });
 
 afterEach(() => {
+  resetAllRateLimitsForTests();
   if (originalDbPath === undefined) {
     delete process.env.DATABASE_PATH;
   } else {
     process.env.DATABASE_PATH = originalDbPath;
+  }
+  if (originalTrustProxy === undefined) {
+    delete process.env.TRUST_PROXY;
+  } else {
+    process.env.TRUST_PROXY = originalTrustProxy;
   }
   for (const item of createdDbs.splice(0)) {
     closeDb(item.dbPath);
@@ -121,6 +131,7 @@ afterEach(() => {
 
 describe("student exam APIs & privacy guarantees", () => {
   it("enforces IP whitelist (403), validates join payload, sets signed cookie, and requires resume code (409) without cookie", async () => {
+    process.env.TRUST_PROXY = "true";
     const dbPath = setupTestDb();
     seedFullBank(dbPath, "SMP", 12);
     createActiveToken(dbPath, "MUMTAZ-SMP", "SMP");
@@ -395,5 +406,88 @@ describe("student exam APIs & privacy guarantees", () => {
       ok: false,
       status: "SUBMITTED",
     });
+  });
+
+  it("rate-limits brute-force 4-digit resumeCode attempts on /api/exam/join", async () => {
+    process.env.TRUST_PROXY = "true";
+    const dbPath = setupTestDb();
+    seedFullBank(dbPath, "SMP", 12);
+    createActiveToken(dbPath, "SMP-RATE", "SMP");
+
+    const joinRes = await joinPost(
+      buildJsonRequest(
+        "http://localhost/api/exam/join",
+        "POST",
+        {
+          level: "SMP",
+          studentName: "Siti Nurhaliza",
+          originSchool: "SDN 3",
+          tokenCode: "SMP-RATE",
+        },
+        { "x-real-ip": "10.20.30.40" }
+      )
+    );
+    expect(joinRes.status).toBe(200);
+    const { resumeCode } = (await joinRes.json()) as { resumeCode: string };
+    const wrongCode = resumeCode === "0000" ? "9999" : "0000";
+
+    // 5 failed resume attempts -> 401 INVALID_RESUME_CODE
+    for (let i = 0; i < 5; i += 1) {
+      const attemptRes = await joinPost(
+        buildJsonRequest(
+          "http://localhost/api/exam/join",
+          "POST",
+          {
+            level: "SMP",
+            studentName: "Siti Nurhaliza",
+            originSchool: "SDN 3",
+            tokenCode: "SMP-RATE",
+            resumeCode: wrongCode,
+          },
+          { "x-real-ip": "10.20.30.41" }
+        )
+      );
+      expect(attemptRes.status).toBe(401);
+    }
+
+    // 6th attempt -> 429 RATE_LIMITED with Retry-After header
+    const throttledRes = await joinPost(
+      buildJsonRequest(
+        "http://localhost/api/exam/join",
+        "POST",
+        {
+          level: "SMP",
+          studentName: "Siti Nurhaliza",
+          originSchool: "SDN 3",
+          tokenCode: "SMP-RATE",
+          resumeCode,
+        },
+        { "x-real-ip": "10.20.30.41" }
+      )
+    );
+    expect(throttledRes.status).toBe(429);
+    expect(throttledRes.headers.get("retry-after")).toBeTruthy();
+    expect(await throttledRes.json()).toMatchObject({
+      ok: false,
+      code: "RATE_LIMITED",
+    });
+
+    // Different client IP can still resume with the valid code
+    const validOtherIpRes = await joinPost(
+      buildJsonRequest(
+        "http://localhost/api/exam/join",
+        "POST",
+        {
+          level: "SMP",
+          studentName: "Siti Nurhaliza",
+          originSchool: "SDN 3",
+          tokenCode: "SMP-RATE",
+          resumeCode,
+        },
+        { "x-real-ip": "10.20.30.42" }
+      )
+    );
+    expect(validOtherIpRes.status).toBe(200);
+    expect(await validOtherIpRes.json()).toMatchObject({ ok: true, resumed: true });
   });
 });

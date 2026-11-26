@@ -16,6 +16,17 @@ export interface ViewportSize {
   h: number;
 }
 
+export interface DockedDevToolsDims {
+  outerW: number;
+  outerH: number;
+  innerW: number;
+  innerH: number;
+  isFullscreen: boolean;
+}
+
+const DOCKED_DEVTOOLS_DIFF_PX = 160;
+const DOCKED_DEVTOOLS_RATIO_DELTA = 0.12;
+
 const CTRL_OR_META_BLOCKED_KEYS = new Set([
   "a",
   "c",
@@ -102,6 +113,24 @@ export function shouldBlockExamKeyEvent(e: ExamKeyEventInput): KeyBlockResult {
   }
 
   return { blocked: false };
+}
+
+/**
+ * Detects docked DevTools in fullscreen mode by checking that at least one axis shrunk by >160px
+ * AND the width/height scale ratios diverge (ignoring proportional browser zoom like 125%/150%).
+ */
+export function isDockedDevToolsOpen(dims: DockedDevToolsDims): boolean {
+  const { outerW, outerH, innerW, innerH, isFullscreen } = dims;
+  if (!isFullscreen || outerW <= 0 || outerH <= 0 || innerW <= 0 || innerH <= 0) {
+    return false;
+  }
+  const hasLargeDiff =
+    outerW - innerW > DOCKED_DEVTOOLS_DIFF_PX || outerH - innerH > DOCKED_DEVTOOLS_DIFF_PX;
+  if (!hasLargeDiff) {
+    return false;
+  }
+  const ratioDelta = Math.abs(innerW / outerW - innerH / outerH);
+  return ratioDelta > DOCKED_DEVTOOLS_RATIO_DELTA;
 }
 
 /**

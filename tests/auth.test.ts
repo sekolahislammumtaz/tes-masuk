@@ -131,13 +131,22 @@ describe("auth helpers", () => {
       "x-real-ip": "10.0.0.2",
     });
 
+    // Prefers x-real-ip when TRUST_PROXY=true
     expect(
       getClientIp(proxiedHeaders, {
         NODE_ENV: "production",
         SESSION_SECRET: "x".repeat(32),
         TRUST_PROXY: "true",
       })
-    ).toBe("203.0.113.5");
+    ).toBe("10.0.0.2");
+
+    // Uses rightmost non-empty IP from x-forwarded-for when x-real-ip is absent
+    expect(
+      getClientIp(
+        new Headers({ "x-forwarded-for": "192.168.10.5, 203.0.113.9" }),
+        { TRUST_PROXY: "true" }
+      )
+    ).toBe("203.0.113.9");
 
     expect(
       getClientIp(new Headers({ "x-real-ip": "192.168.10.25" }), {
@@ -145,11 +154,18 @@ describe("auth helpers", () => {
       })
     ).toBe("192.168.10.25");
 
+    // Ignores both x-real-ip and x-forwarded-for when TRUST_PROXY=false
     expect(
       getClientIp(proxiedHeaders, {
         TRUST_PROXY: "false",
       })
-    ).toBe("10.0.0.2");
+    ).toBe("127.0.0.1");
+
+    expect(
+      getClientIp(new Headers({ "x-real-ip": "192.168.10.25" }), {
+        TRUST_PROXY: "false",
+      })
+    ).toBe("127.0.0.1");
 
     expect(
       getClientIp(new Headers({ "x-forwarded-for": "203.0.113.5" }), {

@@ -710,6 +710,16 @@ export function recordStudentViolation(
         ? session.lockedUntil
         : null;
 
+    if (activeLockUntil !== null) {
+      return {
+        ok: true,
+        violationCount: session.violationCount,
+        lockedUntil: activeLockUntil,
+        violationsPerLock: settings.violationsPerLock,
+        debounced: true,
+      };
+    }
+
     const latestLog = db
       .select()
       .from(violationLogs)

@@ -4,7 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { eq } from "drizzle-orm";
 import { closeDb, ensureDatabaseInitialized, getDb } from "@/db";
-import { examSessions, examTokens, questions, sessionQuestions } from "@/db/schema";
+import { examSessions, examTokens, questions, sessionQuestions, violationLogs } from "@/db/schema";
 import {
   OPTION_KEYS,
   SUBJECTS,
@@ -396,6 +396,30 @@ describe("exam-engine", () => {
       violationsPerLock: 3,
       debounced: false,
     });
+
+    // While locked (even > 2s after lock-triggering violation), violations are ignored
+    vi.setSystemTime(v3Time + 10_000);
+    const duringLock = recordStudentViolation(
+      {
+        sessionId: joinRes.sessionId,
+        sessionSecret: joinRes.sessionSecret,
+        type: "DEVTOOLS",
+      },
+      dbPath
+    );
+    expect(duringLock).toEqual({
+      ok: true,
+      violationCount: 3,
+      lockedUntil: v3Time + 60_000,
+      violationsPerLock: 3,
+      debounced: true,
+    });
+    const logsWhileLocked = getDb(dbPath)
+      .select()
+      .from(violationLogs)
+      .where(eq(violationLogs.sessionId, joinRes.sessionId))
+      .all();
+    expect(logsWhileLocked).toHaveLength(3);
 
     // While locked, saveStudentAnswer rejects with LOCKED
     vi.setSystemTime(v3Time + 30_000);

@@ -5,13 +5,26 @@ import { getDb } from "@/db";
 import { appSettings } from "@/db/schema";
 import { getClientIp, isIpAllowed } from "@/lib/auth";
 import { LEVELS } from "@/lib/constants";
-import { joinOrResumeExam, type JoinExamErrorCode } from "@/lib/exam-engine";
+import {
+  joinOrResumeExam,
+  normalizeIdentity,
+  type JoinExamErrorCode,
+} from "@/lib/exam-engine";
+import {
+  checkRateLimit,
+  clearRateLimit,
+  recordFailedAttempt,
+} from "@/lib/rate-limit";
 import {
   attachStudentCookie,
   ensureExamReady,
   parseValidatedBody,
   readStudentSession,
 } from "@/lib/student-session";
+
+const RESUME_SESSION_MAX_ATTEMPTS = 5;
+const RESUME_IP_MAX_ATTEMPTS = 20;
+const RESUME_WINDOW_MS = 10 * 60_000;
 
 const joinRequestSchema = z.object({
   level: z.enum(LEVELS, { message: "Pilih jenjang SMP atau SMA." }),
@@ -78,18 +91,56 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
   }
 
   const existingCookie = readStudentSession(request);
+  const normalizedResumeCode = parsed.data.resumeCode?.trim() || "";
+  const sessionRateKey = `resume:${clientIp}:${parsed.data.tokenCode.trim().toLowerCase()}:${normalizeIdentity(parsed.data.studentName)}:${normalizeIdentity(parsed.data.originSchool)}`;
+  const ipRateKey = `resume-ip:${clientIp}`;
+
+  if (normalizedResumeCode.length > 0) {
+    const sessionLimit = checkRateLimit(
+      sessionRateKey,
+      RESUME_SESSION_MAX_ATTEMPTS,
+      RESUME_WINDOW_MS
+    );
+    const ipLimit = checkRateLimit(
+      ipRateKey,
+      RESUME_IP_MAX_ATTEMPTS,
+      RESUME_WINDOW_MS
+    );
+    if (!sessionLimit.allowed || !ipLimit.allowed) {
+      const retryAfterSeconds = Math.max(
+        sessionLimit.retryAfterSeconds,
+        ipLimit.retryAfterSeconds
+      );
+      return NextResponse.json(
+        {
+          ok: false,
+          code: "RATE_LIMITED",
+          message: `Terlalu banyak percobaan kode lanjut gagal. Coba lagi dalam ${retryAfterSeconds} detik.`,
+        },
+        {
+          status: 429,
+          headers: { "Retry-After": String(retryAfterSeconds) },
+        }
+      );
+    }
+  }
+
   const result = joinOrResumeExam({
     level: parsed.data.level,
     studentName: parsed.data.studentName,
     originSchool: parsed.data.originSchool,
     tokenCode: parsed.data.tokenCode,
     currentSessionSecret: existingCookie?.sessionSecret ?? null,
-    resumeCode: parsed.data.resumeCode || undefined,
+    resumeCode: normalizedResumeCode || undefined,
     ipAddress: clientIp,
     userAgent: request.headers.get("user-agent") ?? "",
   });
 
   if (!result.ok) {
+    if (result.code === "INVALID_RESUME_CODE") {
+      recordFailedAttempt(sessionRateKey, RESUME_WINDOW_MS);
+      recordFailedAttempt(ipRateKey, RESUME_WINDOW_MS);
+    }
     return NextResponse.json(
       {
         ok: false,
@@ -98,6 +149,10 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       },
       { status: JOIN_ERROR_STATUS[result.code] }
     );
+  }
+
+  if (result.resumed) {
+    clearRateLimit(sessionRateKey);
   }
 
   const response = NextResponse.json({

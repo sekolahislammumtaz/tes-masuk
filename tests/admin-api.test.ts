@@ -23,6 +23,7 @@ import { ADMIN_COOKIE_NAME } from "@/lib/auth";
 import { OPTION_KEYS, SUBJECTS, type ExamLevel, type SubjectCode } from "@/lib/constants";
 import { joinOrResumeExam } from "@/lib/exam-engine";
 import { toResultsCsv, type AdminResultRow } from "@/lib/csv";
+import { resetAllRateLimitsForTests } from "@/lib/rate-limit";
 
 import { POST as loginPost } from "@/app/api/admin/login/route";
 import { POST as logoutPost } from "@/app/api/admin/logout/route";
@@ -46,6 +47,7 @@ import { GET as settingsGet, PATCH as settingsPatch } from "@/app/api/admin/sett
 
 let originalDbPath: string | undefined;
 let originalAdminPass: string | undefined;
+let originalTrustProxy: string | undefined;
 const createdDbs: Array<{ dir: string; dbPath: string }> = [];
 
 function setupTestDb(): string {
@@ -84,8 +86,13 @@ function seedFullBank(dbPath: string, level: ExamLevel, countPerSubject = 10) {
   }
 }
 
-function jsonReq(url: string, method: string, body?: unknown): NextRequest {
-  const headers = new Headers();
+function jsonReq(
+  url: string,
+  method: string,
+  body?: unknown,
+  extraHeaders: Record<string, string> = {}
+): NextRequest {
+  const headers = new Headers(extraHeaders);
   if (body !== undefined) {
     headers.set("content-type", "application/json");
   }
@@ -146,11 +153,14 @@ async function buildMinimalDocxBuffer(paragraphs: string[]): Promise<Buffer> {
 beforeEach(() => {
   originalDbPath = process.env.DATABASE_PATH;
   originalAdminPass = process.env.ADMIN_PASSWORD;
+  originalTrustProxy = process.env.TRUST_PROXY;
   mockCookieJar.clear();
+  resetAllRateLimitsForTests();
 });
 
 afterEach(() => {
   mockCookieJar.clear();
+  resetAllRateLimitsForTests();
   if (originalDbPath === undefined) {
     delete process.env.DATABASE_PATH;
   } else {
@@ -160,6 +170,11 @@ afterEach(() => {
     delete process.env.ADMIN_PASSWORD;
   } else {
     process.env.ADMIN_PASSWORD = originalAdminPass;
+  }
+  if (originalTrustProxy === undefined) {
+    delete process.env.TRUST_PROXY;
+  } else {
+    process.env.TRUST_PROXY = originalTrustProxy;
   }
   for (const item of createdDbs.splice(0)) {
     closeDb(item.dbPath);
@@ -208,6 +223,59 @@ describe("admin API routes, CSV export, DOCX import, and token guards", () => {
     expect(outRes.status).toBe(200);
     expect(outRes.cookies.get(ADMIN_COOKIE_NAME)?.value).toBe("");
     expect(outRes.cookies.get(ADMIN_COOKIE_NAME)?.maxAge).toBe(0);
+  });
+
+  it("rate-limits /api/admin/login after 8 failed attempts per IP and clears on success", async () => {
+    setupTestDb();
+    process.env.TRUST_PROXY = "true";
+
+    for (let i = 0; i < 8; i += 1) {
+      const failRes = await loginPost(
+        jsonReq(
+          "http://localhost/api/admin/login",
+          "POST",
+          { username: "admin", password: "wrong-password" },
+          { "x-real-ip": "203.0.113.10" }
+        )
+      );
+      expect(failRes.status).toBe(401);
+    }
+
+    const throttledRes = await loginPost(
+      jsonReq(
+        "http://localhost/api/admin/login",
+        "POST",
+        { username: "admin", password: "test-admin-password-123" },
+        { "x-real-ip": "203.0.113.10" }
+      )
+    );
+    expect(throttledRes.status).toBe(429);
+    expect(throttledRes.headers.get("retry-after")).toBeTruthy();
+    expect(await throttledRes.json()).toMatchObject({
+      ok: false,
+      code: "RATE_LIMITED",
+    });
+
+    // Different client IP is unaffected and clears its own counter on success
+    const otherIpFail = await loginPost(
+      jsonReq(
+        "http://localhost/api/admin/login",
+        "POST",
+        { username: "admin", password: "wrong-password" },
+        { "x-real-ip": "203.0.113.11" }
+      )
+    );
+    expect(otherIpFail.status).toBe(401);
+
+    const otherIpSuccess = await loginPost(
+      jsonReq(
+        "http://localhost/api/admin/login",
+        "POST",
+        { username: "admin", password: "test-admin-password-123" },
+        { "x-real-ip": "203.0.113.11" }
+      )
+    );
+    expect(otherIpSuccess.status).toBe(200);
   });
 
   it("toResultsCsv prepends UTF-8 BOM, includes total + 5 subject columns, and neutralizes formula injection", () => {

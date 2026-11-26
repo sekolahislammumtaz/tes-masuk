@@ -73,7 +73,7 @@ Catatan Docker:
 
 Cocok jika server Linux sudah memakai Nginx dan Node.js langsung di host.
 
-1. Pastikan `.env` sudah dibuat dan diisi (`SESSION_SECRET` acak 32+ karakter dan `ADMIN_PASSWORD` yang kuat; lihat Bagian 1).
+1. Pastikan `.env` sudah dibuat dan diisi (`SESSION_SECRET` acak 32+ karakter dan `ADMIN_PASSWORD` yang kuat; lihat Bagian 1). Jika `.env` belum ada saat menjalankan skrip, `setup-linux.sh` akan menyalin `.env.example`, mengisi `SESSION_SECRET` serta `ADMIN_PASSWORD` acak 16 karakter (bila `openssl` tersedia) dan menampilkannya satu kali, serta menolak build/PM2 jika masih memakai nilai placeholder.
 2. Pastikan Node.js 22 LTS (minimal Node.js 20) sudah terpasang, lalu jalankan skrip setup:
 
    ```bash

@@ -151,28 +151,31 @@ function stripIpv6MappedPrefix(ip: string): string {
   return ip.trim().replace(/^::ffff:/i, "");
 }
 
-/** Resolves client IP, trusting `x-forwarded-for` only when `trustProxy` is enabled. */
+/** Resolves client IP, trusting proxy headers only when `trustProxy` is enabled. */
 export function getClientIp(
   headers: Headers,
   overrideEnv?: Record<string, string | undefined>
 ): string {
   const env = getEnv(overrideEnv);
-  if (env.trustProxy) {
-    const forwardedFor = headers.get("x-forwarded-for");
-    if (forwardedFor) {
-      const leftmost = forwardedFor
-        .split(",")
-        .map((part) => part.trim())
-        .find((part) => part.length > 0);
-      if (leftmost) {
-        return leftmost;
-      }
-    }
+  if (!env.trustProxy) {
+    return "127.0.0.1";
   }
 
   const realIp = headers.get("x-real-ip")?.trim();
   if (realIp) {
     return realIp;
+  }
+
+  const forwardedFor = headers.get("x-forwarded-for");
+  if (forwardedFor) {
+    const parts = forwardedFor
+      .split(",")
+      .map((part) => part.trim())
+      .filter((part) => part.length > 0);
+    const rightmost = parts.at(-1);
+    if (rightmost) {
+      return rightmost;
+    }
   }
 
   return "127.0.0.1";

@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import type { ViolationType } from "@/lib/constants";
 import {
   createViolationDebouncer,
+  isDockedDevToolsOpen,
   isSignificantViewportShrink,
   shouldBlockExamKeyEvent,
   type ViewportSize,
@@ -19,7 +20,6 @@ interface AntiCheatGuardProps {
 }
 
 const CLIENT_DEBOUNCE_MS = 2000;
-const DOCKED_DEVTOOLS_DIFF_PX = 160;
 
 /**
  * Attaches Chromebook/browser anti-cheat listeners while an exam session is active.
@@ -73,15 +73,14 @@ export default function AntiCheatGuard({
       onViolationRef.current(type, detail);
     };
 
-    const checkDockedDevTools = (): boolean => {
-      if (window.outerWidth <= 0 || window.outerHeight <= 0) {
-        return false;
-      }
-      return (
-        window.outerWidth - window.innerWidth > DOCKED_DEVTOOLS_DIFF_PX ||
-        window.outerHeight - window.innerHeight > DOCKED_DEVTOOLS_DIFF_PX
-      );
-    };
+    const checkDockedDevTools = (): boolean =>
+      isDockedDevToolsOpen({
+        outerW: window.outerWidth,
+        outerH: window.outerHeight,
+        innerW: window.innerWidth,
+        innerH: window.innerHeight,
+        isFullscreen: Boolean(document.fullscreenElement),
+      });
 
     const handleFullscreenChange = () => {
       const inFullscreen = Boolean(document.fullscreenElement);
