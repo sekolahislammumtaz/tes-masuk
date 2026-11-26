@@ -48,6 +48,7 @@ export default function QuestionsManager({ initialLevel }: QuestionsManagerProps
   const [filterSubject, setFilterSubject] = useState<SubjectCode | "">("");
   const [includeArchived, setIncludeArchived] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
   const [questions, setQuestions] = useState<QuestionItem[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [showDocxPanel, setShowDocxPanel] = useState(false);
@@ -71,45 +72,65 @@ export default function QuestionsManager({ initialLevel }: QuestionsManagerProps
     correctOption: "A",
   });
 
-  const loadQuestions = useCallback(async () => {
-    setIsLoading(true);
-    try {
-      const params = new URLSearchParams();
-      if (filterLevel) params.set("level", filterLevel);
-      if (filterSubject) params.set("subject", filterSubject);
-      if (includeArchived) params.set("includeArchived", "true");
-      if (searchQuery.trim()) params.set("search", searchQuery.trim());
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setDebouncedSearch(searchQuery);
+    }, 250);
+    return () => window.clearTimeout(timer);
+  }, [searchQuery]);
 
-      const response = await fetch(`/api/admin/questions?${params.toString()}`, {
-        cache: "no-store",
-      });
-      const data = (await response.json()) as {
-        ok: boolean;
-        message?: string;
-        questions?: QuestionItem[];
-      };
+  const loadQuestions = useCallback(
+    async (signal?: AbortSignal) => {
+      setIsLoading(true);
+      try {
+        const params = new URLSearchParams();
+        if (filterLevel) params.set("level", filterLevel);
+        if (filterSubject) params.set("subject", filterSubject);
+        if (includeArchived) params.set("includeArchived", "true");
+        if (debouncedSearch.trim()) params.set("search", debouncedSearch.trim());
 
-      if (!response.ok || !data.ok || !data.questions) {
+        const response = await fetch(`/api/admin/questions?${params.toString()}`, {
+          cache: "no-store",
+          signal,
+        });
+        const data = (await response.json()) as {
+          ok: boolean;
+          message?: string;
+          questions?: QuestionItem[];
+        };
+
+        if (signal?.aborted) return;
+
+        if (!response.ok || !data.ok || !data.questions) {
+          setStatusNotice({
+            type: "error",
+            text: data.message ?? "Gagal memuat daftar soal.",
+          });
+          return;
+        }
+
+        setQuestions(data.questions);
+      } catch (err) {
+        if ((err as Error)?.name === "AbortError" || signal?.aborted) {
+          return;
+        }
         setStatusNotice({
           type: "error",
-          text: data.message ?? "Gagal memuat daftar soal.",
+          text: "Koneksi gagal saat memuat bank soal.",
         });
-        return;
+      } finally {
+        if (!signal?.aborted) {
+          setIsLoading(false);
+        }
       }
-
-      setQuestions(data.questions);
-    } catch {
-      setStatusNotice({
-        type: "error",
-        text: "Koneksi gagal saat memuat bank soal.",
-      });
-    } finally {
-      setIsLoading(false);
-    }
-  }, [filterLevel, filterSubject, includeArchived, searchQuery]);
+    },
+    [filterLevel, filterSubject, includeArchived, debouncedSearch]
+  );
 
   useEffect(() => {
-    void loadQuestions();
+    const controller = new AbortController();
+    void loadQuestions(controller.signal);
+    return () => controller.abort();
   }, [loadQuestions]);
 
   function openCreateModal() {
@@ -269,9 +290,12 @@ export default function QuestionsManager({ initialLevel }: QuestionsManagerProps
           defaultLevel={filterLevel || "SMP"}
           defaultSubject={filterSubject || "MATEMATIKA"}
           onCommitted={(committedLevel, committedSubject) => {
-            setFilterLevel(committedLevel);
-            setFilterSubject(committedSubject);
-            void loadQuestions();
+            if (committedLevel === filterLevel && committedSubject === filterSubject) {
+              void loadQuestions();
+            } else {
+              setFilterLevel(committedLevel);
+              setFilterSubject(committedSubject);
+            }
           }}
         />
       )}

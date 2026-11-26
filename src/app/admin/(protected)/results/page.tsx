@@ -44,6 +44,7 @@ export default function AdminResultsPage() {
   const [tokenId, setTokenId] = useState("");
   const [status, setStatus] = useState<"" | "SUBMITTED" | "IN_PROGRESS">("");
   const [search, setSearch] = useState("");
+  const [debouncedSearch, setDebouncedSearch] = useState("");
   const [sort, setSort] = useState<"recent" | "score_desc" | "score_asc">("score_desc");
 
   const [tokens, setTokens] = useState<TokenOption[]>([]);
@@ -67,45 +68,70 @@ export default function AdminResultsPage() {
     void fetchTokens();
   }, []);
 
-  const buildQueryString = useCallback(() => {
-    const params = new URLSearchParams();
-    if (level) params.set("level", level);
-    if (tokenId) params.set("tokenId", tokenId);
-    if (status) params.set("status", status);
-    if (search.trim()) params.set("search", search.trim());
-    if (sort) params.set("sort", sort);
-    return params.toString();
-  }, [level, tokenId, status, search, sort]);
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setDebouncedSearch(search);
+    }, 250);
+    return () => window.clearTimeout(timer);
+  }, [search]);
 
-  const loadResults = useCallback(async () => {
-    setIsLoading(true);
-    setErrorMessage(null);
-    try {
-      const qs = buildQueryString();
-      const response = await fetch(`/api/admin/results?${qs}`, { cache: "no-store" });
-      const data = (await response.json()) as {
-        ok: boolean;
-        message?: string;
-        results?: AdminResultItem[];
-      };
+  const buildQueryString = useCallback(
+    (searchValue: string) => {
+      const params = new URLSearchParams();
+      if (level) params.set("level", level);
+      if (tokenId) params.set("tokenId", tokenId);
+      if (status) params.set("status", status);
+      if (searchValue.trim()) params.set("search", searchValue.trim());
+      if (sort) params.set("sort", sort);
+      return params.toString();
+    },
+    [level, tokenId, status, sort]
+  );
 
-      if (!response.ok || !data.ok || !data.results) {
-        setErrorMessage(data.message ?? "Gagal memuat hasil tes.");
-        return;
+  const loadResults = useCallback(
+    async (signal?: AbortSignal) => {
+      setIsLoading(true);
+      setErrorMessage(null);
+      try {
+        const qs = buildQueryString(debouncedSearch);
+        const response = await fetch(`/api/admin/results?${qs}`, {
+          cache: "no-store",
+          signal,
+        });
+        const data = (await response.json()) as {
+          ok: boolean;
+          message?: string;
+          results?: AdminResultItem[];
+        };
+
+        if (signal?.aborted) return;
+
+        if (!response.ok || !data.ok || !data.results) {
+          setErrorMessage(data.message ?? "Gagal memuat hasil tes.");
+          return;
+        }
+        setResults(data.results);
+      } catch (err) {
+        if ((err as Error)?.name === "AbortError" || signal?.aborted) {
+          return;
+        }
+        setErrorMessage("Koneksi gagal saat memuat hasil tes.");
+      } finally {
+        if (!signal?.aborted) {
+          setIsLoading(false);
+        }
       }
-      setResults(data.results);
-    } catch {
-      setErrorMessage("Koneksi gagal saat memuat hasil tes.");
-    } finally {
-      setIsLoading(false);
-    }
-  }, [buildQueryString]);
+    },
+    [buildQueryString, debouncedSearch]
+  );
 
   useEffect(() => {
-    void loadResults();
+    const controller = new AbortController();
+    void loadResults(controller.signal);
+    return () => controller.abort();
   }, [loadResults]);
 
-  const exportUrl = `/api/admin/results/export?${buildQueryString()}`;
+  const exportUrl = `/api/admin/results/export?${buildQueryString(search)}`;
 
   return (
     <div className="space-y-6">
