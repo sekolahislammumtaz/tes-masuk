@@ -1,6 +1,6 @@
 # Kisi-Kisi Paket Soal Generated (.docx)
 
-- **Waktu Generate**: 2026-11-26T04:29:19.530Z
+- **Waktu Generate**: 2026-11-26T04:51:50.246Z
 - **Target Jumlah Soal per File**: 25
 - **Mode Kesulitan**: `mixed`
 - **Seed**: `2026`
@@ -147,7 +147,7 @@
 | `k8-pai-04` | Bab 4: Ibadah dengan Disiplin: Salat Gerhana, Istisqa, dan Jenazah | 3 | 2 | 5 | 2, 8, 10, 18, 19 |
 | `k8-pai-05` | Bab 5: Sejarah Ilmu Pengetahuan Masa Bani Umayyah dan Abbasiyah | 1 | 1 | 2 | 15, 16 |
 | `k8-pai-06` | Bab 6: Moderasi Beragama dan Toleransi dalam Islam | 1 | 1 | 2 | 7, 9 |
-| `k8-pai-07` | Bab 7: Meyakini Nabi, Rasul, dan Malaikat Allah Swt. | 2 | 2 | 4 | 3, 12, 13, 20 |
+| `k8-pai-07` | Bab 7: Meyakini Nabi, Rasul, dan Malaikat Allah Subhanahu wa Ta'ala. | 2 | 2 | 4 | 3, 12, 13, 20 |
 | `k8-pai-08` | Bab 8: Menghindari Miras, Judi, dan Pertengkaran | 1 | 1 | 2 | 4, 14 |
 | `k8-pai-09` | Bab 9: Hormat dan Patuh kepada Orang Tua serta Guru | 2 | 1 | 3 | 17, 23, 24 |
 | `k8-pai-10` | Bab 10: Makanan dan Minuman yang Halal serta Menjauhi yang Haram | 0 | 1 | 1 | 22 |

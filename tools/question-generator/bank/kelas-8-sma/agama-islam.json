@@ -35,7 +35,7 @@
       "id": "sma-pai-003",
       "topicId": "k8-pai-02",
       "difficulty": "mudah",
-      "questionText": "Kitab suci yang diturunkan Allah Swt. kepada Nabi Dawud a.s. untuk menjadi pedoman umat Bani Israil adalah ...",
+      "questionText": "Kitab suci yang diturunkan Allah Subhanahu wa Ta'ala kepada Nabi Dawud a.s. untuk menjadi pedoman umat Bani Israil adalah ...",
       "options": {
         "A": "Taurat",
         "B": "Zabur",
@@ -43,13 +43,13 @@
         "D": "Al-Qur'an"
       },
       "correctOption": "B",
-      "explanation": "Kitab Zabur diturunkan kepada Nabi Dawud a.s., Taurat kepada Nabi Musa a.s., Injil kepada Nabi Isa a.s., dan Al-Qur'an kepada Nabi Muhammad saw."
+      "explanation": "Kitab Zabur diturunkan kepada Nabi Dawud a.s., Taurat kepada Nabi Musa a.s., Injil kepada Nabi Isa a.s., dan Al-Qur'an kepada Nabi Muhammad shallallahu 'alaihi wasalam."
     },
     {
       "id": "sma-pai-004",
       "topicId": "k8-pai-02",
       "difficulty": "mudah",
-      "questionText": "Wahyu Allah Swt. yang diturunkan kepada para nabi dalam bentuk lembaran-lembaran terpisah yang belum dibukukan menjadi kitab disebut ...",
+      "questionText": "Wahyu Allah Subhanahu wa Ta'ala yang diturunkan kepada para nabi dalam bentuk lembaran-lembaran terpisah yang belum dibukukan menjadi kitab disebut ...",
       "options": {
         "A": "Mushaf",
         "B": "Suhuf",
@@ -57,7 +57,7 @@
         "D": "Fatwa"
       },
       "correctOption": "B",
-      "explanation": "Suhuf adalah lembaran-lembaran wahyu Allah Swt. yang diturunkan kepada nabi tertentu seperti Nabi Ibrahim a.s. dan Nabi Musa a.s."
+      "explanation": "Suhuf adalah lembaran-lembaran wahyu Allah Subhanahu wa Ta'ala yang diturunkan kepada nabi tertentu seperti Nabi Ibrahim a.s. dan Nabi Musa a.s."
     },
     {
       "id": "sma-pai-005",
@@ -113,7 +113,7 @@
         "D": "Witir"
       },
       "correctOption": "A",
-      "explanation": "Salat Istisqa adalah salat sunah dua rakaat yang dilaksanakan untuk memohon turunnya hujan kepada Allah Swt."
+      "explanation": "Salat Istisqa adalah salat sunah dua rakaat yang dilaksanakan untuk memohon turunnya hujan kepada Allah Subhanahu wa Ta'ala."
     },
     {
       "id": "sma-pai-009",
@@ -175,7 +175,7 @@
       "id": "sma-pai-013",
       "topicId": "k8-pai-07",
       "difficulty": "mudah",
-      "questionText": "Malaikat yang bertugas mencabut nyawa seluruh makhluk hidup atas perintah Allah Swt. adalah ...",
+      "questionText": "Malaikat yang bertugas mencabut nyawa seluruh makhluk hidup atas perintah Allah Subhanahu wa Ta'ala adalah ...",
       "options": {
         "A": "Israfil",
         "B": "Izrail",
@@ -281,7 +281,7 @@
         "D": "Burung merpati dan angsa"
       },
       "correctOption": "B",
-      "explanation": "Dalam hadis Nabi Muhammad saw. dijelaskan bahwa dihalalkan dua jenis bangkai, yaitu bangkai ikan dan bangkai belalang."
+      "explanation": "Dalam hadis Nabi Muhammad shallallahu 'alaihi wasalam dijelaskan bahwa dihalalkan dua jenis bangkai, yaitu bangkai ikan dan bangkai belalang."
     },
     {
       "id": "sma-pai-021",
@@ -374,7 +374,7 @@
       "questionText": "Dalam pelaksanaan salat jenazah, bacaan yang dibaca oleh jamaah tepat setelah takbir ketiga adalah ...",
       "options": {
         "A": "Surah Al-Fatihah",
-        "B": "Shalawat kepada Nabi Muhammad saw.",
+        "B": "Shalawat kepada Nabi Muhammad shallallahu 'alaihi wasalam.",
         "C": "Doa memohonkan ampunan dan rahmat bagi jenazah",
         "D": "Doa iftitah sebelum membaca surah pendek"
       },
@@ -460,10 +460,10 @@
         "A": "Nabi Nuh a.s., Nabi Yusuf a.s., dan Nabi Musa a.s.",
         "B": "Nabi Ibrahim a.s., Nabi Musa a.s., dan Nabi Isa a.s.",
         "C": "Nabi Adam a.s., Nabi Nuh a.s., dan Nabi Sulaiman a.s.",
-        "D": "Nabi Dawud a.s., Nabi Isa a.s., dan Nabi Muhammad saw."
+        "D": "Nabi Dawud a.s., Nabi Isa a.s., dan Nabi Muhammad shallallahu 'alaihi wasalam."
       },
       "correctOption": "B",
-      "explanation": "Lima Rasul Ulul Azmi adalah Nabi Nuh a.s., Nabi Ibrahim a.s., Nabi Musa a.s., Nabi Isa a.s., dan Nabi Muhammad saw."
+      "explanation": "Lima Rasul Ulul Azmi adalah Nabi Nuh a.s., Nabi Ibrahim a.s., Nabi Musa a.s., Nabi Isa a.s., dan Nabi Muhammad shallallahu 'alaihi wasalam."
     },
     {
       "id": "sma-pai-034",
@@ -561,7 +561,7 @@
         "D": "Sumsum tulang dan lemak daging"
       },
       "correctOption": "B",
-      "explanation": "Dalam hadis riwayat Ahmad dan Ibnu Majah, Rasulullah saw. menjelaskan bahwa dihalalkan dua bangkai (ikan dan belalang) serta dua darah (hati dan limpa)."
+      "explanation": "Dalam hadis riwayat Ahmad dan Ibnu Majah, Rasulullah shallallahu 'alaihi wasalam menjelaskan bahwa dihalalkan dua bangkai (ikan dan belalang) serta dua darah (hati dan limpa)."
     }
   ]
 }
