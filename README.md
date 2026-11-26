@@ -14,13 +14,13 @@ Aplikasi Computer-Based Test (CBT) berbasis web untuk seleksi penerimaan peserta
 
 ## 1. Persiapan Environment (`.env`)
 
-Salin file contoh environment sebelum menjalankan aplikasi:
+Salin file contoh environment dan isi variabel wajib **sebelum** menjalankan aplikasi (Docker maupun PM2), karena akun admin awal langsung dibuat dari `ADMIN_USERNAME` dan `ADMIN_PASSWORD` saat database pertama kali diinisialisasi:
 
 ```bash
 cp .env.example .env
 ```
 
-Sesuaikan nilai pada `.env`:
+Edit `.env` dan sesuaikan nilainya (terutama `SESSION_SECRET` dan `ADMIN_PASSWORD`):
 
 ```dotenv
 DATABASE_PATH=./data/mumtaz-cbt.db
@@ -31,7 +31,8 @@ ADMIN_USERNAME=admin
 ADMIN_PASSWORD=ganti-password-admin-yang-kuat
 ```
 
-- `SESSION_SECRET`: Wajib minimal 16 karakter di mode produksi (`NODE_ENV=production`); disarankan 32+ karakter acak (mis. `openssl rand -hex 32`).
+- `SESSION_SECRET`: Wajib minimal 16 karakter di mode produksi (`NODE_ENV=production`); disarankan 32+ karakter acak (buat dengan `openssl rand -hex 32`).
+- `ADMIN_PASSWORD`: Wajib diisi kata sandi yang kuat sebelum aplikasi pertama kali dijalankan.
 - `COOKIE_SECURE=true`: Default produksi agar cookie `mumtaz_admin_session` dan `mumtaz_exam_session` hanya dikirim melalui HTTPS.
 - `TRUST_PROXY=true`: Mengizinkan aplikasi membaca header `X-Forwarded-For` dari Caddy/Nginx untuk fitur pembatasan IP jaringan sekolah.
 - **Akun Admin Awal**: Jika tabel `admins` masih kosong, sistem otomatis membuat akun admin dari `ADMIN_USERNAME` dan `ADMIN_PASSWORD` saat pertama kali diakses.
@@ -72,32 +73,43 @@ Catatan Docker:
 
 Cocok jika server Linux sudah memakai Nginx dan Node.js langsung di host.
 
-1. Pastikan Node.js 22 LTS (minimal Node.js 20) sudah terpasang, lalu jalankan skrip setup:
+1. Pastikan `.env` sudah dibuat dan diisi (`SESSION_SECRET` acak 32+ karakter dan `ADMIN_PASSWORD` yang kuat; lihat Bagian 1).
+2. Pastikan Node.js 22 LTS (minimal Node.js 20) sudah terpasang, lalu jalankan skrip setup:
 
    ```bash
    chmod +x deploy/setup-linux.sh
    ./deploy/setup-linux.sh
    ```
 
-   Skrip akan menyiapkan `.env` (jika belum ada), menginstal dependensi, menjalankan `npm run build` (standalone), dan menyalakan proses `mumtaz-cbt` lewat PM2 di `127.0.0.1:3000`.
+   Skrip akan menginstal dependensi, menjalankan `npm run build` (standalone), dan menyalakan proses `mumtaz-cbt` lewat PM2 di `127.0.0.1:3000`.
 
-2. Salin konfigurasi Nginx dari [`deploy/nginx.conf`](deploy/nginx.conf):
+3. **Terbitkan sertifikat SSL terlebih dahulu sebelum memuat konfigurasi TLS [`deploy/nginx.conf`](deploy/nginx.conf)** (karena `deploy/nginx.conf` merujuk file sertifikat Let's Encrypt yang belum ada pada server baru). Buat konfigurasi HTTP port 80 minimal sementara, lalu jalankan Certbot:
+
+   ```bash
+   sudo tee /etc/nginx/sites-available/mumtaz-cbt >/dev/null <<'EOF'
+   server {
+       listen 80;
+       listen [::]:80;
+       server_name cbt.mumtaz.sch.id;
+
+       location / {
+           proxy_pass http://127.0.0.1:3000;
+       }
+   }
+   EOF
+   sudo ln -sf /etc/nginx/sites-available/mumtaz-cbt /etc/nginx/sites-enabled/mumtaz-cbt
+   sudo nginx -t && sudo systemctl reload nginx
+   sudo certbot --nginx -d cbt.mumtaz.sch.id
+   ```
+
+   *(Ganti `cbt.mumtaz.sch.id` dengan domain Anda. Perintah `certbot --nginx` akan menerbitkan sertifikat sekaligus membuat `options-ssl-nginx.conf` dan `ssl-dhparams.pem`.)*
+
+4. Setelah sertifikat terbit, terapkan konfigurasi final [`deploy/nginx.conf`](deploy/nginx.conf) (yang sudah menyertakan redirect HTTPS, header `X-Forwarded-For`, dan `client_max_body_size 15M;` untuk unggah file soal `.docx`):
 
    ```bash
    sudo cp deploy/nginx.conf /etc/nginx/sites-available/mumtaz-cbt
-   sudo ln -s /etc/nginx/sites-available/mumtaz-cbt /etc/nginx/sites-enabled/mumtaz-cbt
-   ```
-
-3. Edit `/etc/nginx/sites-available/mumtaz-cbt` dan ganti `cbt.mumtaz.sch.id` dengan domain Anda. Konfigurasi ini sudah menyertakan:
-   - Redirect HTTP (`80`) ke HTTPS (`443`)
-   - Header `X-Forwarded-For`, `X-Real-IP`, dan `X-Forwarded-Proto`
-   - `client_max_body_size 15M;` untuk mendukung unggah file soal `.docx`
-
-4. Terbitkan sertifikat SSL Let's Encrypt menggunakan Certbot:
-
-   ```bash
+   sudo sed -i 's/cbt\.mumtaz\.sch\.id/DOMAIN_ANDA/g' /etc/nginx/sites-available/mumtaz-cbt
    sudo nginx -t && sudo systemctl reload nginx
-   sudo certbot --nginx -d cbt.mumtaz.sch.id
    ```
 
 ---
