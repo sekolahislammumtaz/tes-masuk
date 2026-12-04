@@ -19,6 +19,11 @@ export async function GET(request: NextRequest): Promise<NextResponse> {
   const levelParam = sp.get("level")?.trim() || "";
   const tokenIdParam = sp.get("tokenId")?.trim() || "";
   const statusParam = sp.get("status")?.trim() || "";
+  const limitParam = sp.get("limit")?.trim() || "";
+  const parsedLimit = limitParam ? Number.parseInt(limitParam, 10) : 200;
+  const limit = Number.isFinite(parsedLimit)
+    ? Math.min(500, Math.max(1, parsedLimit))
+    : 200;
 
   if (levelParam && !LEVELS.includes(levelParam as ExamLevel)) {
     return NextResponse.json(
@@ -77,6 +82,7 @@ export async function GET(request: NextRequest): Promise<NextResponse> {
     .innerJoin(examTokens, eq(examSessions.tokenId, examTokens.id))
     .where(conditions.length > 0 ? and(...conditions) : undefined)
     .orderBy(desc(examSessions.startedAt), desc(examSessions.id))
+    .limit(limit)
     .all();
 
   const sessionIds = rows.map((r) => r.id);

@@ -65,7 +65,7 @@ export default function JoinExamForm() {
           setNeedsResumeCode(true);
           setErrorMessage(
             data.message ??
-              "Sesi ujian Anda masih aktif di perangkat lain. Masukkan Kode Lanjut 4-digit untuk melanjutkan."
+              "Sesi ujian Anda masih aktif di perangkat lain. Masukkan Kode Lanjut 4 digit untuk melanjutkan."
           );
           return;
         }
@@ -89,13 +89,32 @@ export default function JoinExamForm() {
     setErrorMessage(null);
   }
 
+  const inputBaseStyle = {
+    width: '100%',
+    borderRadius: 'var(--radius-xl)',
+    border: '1px solid var(--color-neutral-400)',
+    backgroundColor: 'var(--color-neutral-50)',
+    padding: '0.625rem 1rem',
+    fontSize: 'var(--text-sm)',
+    color: 'var(--color-neutral-950)',
+    transition: 'border-color 0.2s, box-shadow 0.2s',
+  };
+
+  const labelStyle = {
+    display: 'block',
+    fontSize: 'var(--text-sm)',
+    fontWeight: 600,
+    color: 'var(--color-neutral-900)',
+    marginBottom: '0.375rem'
+  };
+
   return (
-    <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+    <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-5)' }} noValidate>
       <div>
-        <span className="block text-sm font-semibold text-slate-800 mb-2">
-          Pilih Jenjang Tes Masuk
+        <span style={labelStyle}>
+          Pilih jenjang tes masuk
         </span>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3" role="radiogroup" aria-label="Jenjang Tes Masuk">
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 'var(--space-3)' }} role="radiogroup" aria-label="Jenjang Tes Masuk">
           {LEVEL_OPTIONS.map((opt) => {
             const active = level === opt.value;
             return (
@@ -106,39 +125,58 @@ export default function JoinExamForm() {
                 aria-checked={active}
                 disabled={needsResumeCode || isSubmitting}
                 onClick={() => setLevel(opt.value)}
-                className={`text-left rounded-xl border p-4 transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed ${
-                  active
-                    ? "border-emerald-600 bg-emerald-50/80 ring-2 ring-emerald-600/20 shadow-sm"
-                    : "border-slate-200 bg-white hover:border-emerald-300 hover:bg-slate-50"
-                }`}
+                style={{
+                  textAlign: 'left',
+                  borderRadius: 'var(--radius-xl)',
+                  border: active ? '1px solid var(--color-primary-700)' : '1px solid var(--color-neutral-300)',
+                  backgroundColor: active ? 'rgba(61, 96, 149, 0.05)' : 'var(--color-neutral-50)',
+                  padding: 'var(--space-4)',
+                  transition: 'all 0.2s',
+                  cursor: 'pointer',
+                  opacity: (needsResumeCode || isSubmitting) ? 0.6 : 1,
+                  boxShadow: active ? '0 0 0 3px rgba(61, 96, 149, 0.1)' : 'none'
+                }}
+                onMouseEnter={(e) => !active && !needsResumeCode && !isSubmitting && (e.currentTarget.style.borderColor = 'var(--color-primary-600)')}
+                onMouseLeave={(e) => !active && (e.currentTarget.style.borderColor = 'var(--color-neutral-300)')}
               >
-                <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center rounded-md bg-emerald-700 px-2.5 py-0.5 text-xs font-bold tracking-wide text-white">
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem' }}>
+                  <span style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    borderRadius: 'var(--radius-md)',
+                    backgroundColor: 'var(--color-primary-800)',
+                    padding: '0.125rem 0.625rem',
+                    fontSize: 'var(--text-xs)',
+                    fontWeight: 700,
+                    color: 'var(--color-neutral-50)'
+                  }}>
                     {opt.value}
                   </span>
-                  <span
-                    className={`h-4 w-4 rounded-full border flex items-center justify-center ${
-                      active ? "border-emerald-700 bg-emerald-700" : "border-slate-300 bg-white"
-                    }`}
-                  >
-                    {active && <span className="h-1.5 w-1.5 rounded-full bg-white" />}
+                  <span style={{
+                    height: '16px',
+                    width: '16px',
+                    borderRadius: '50%',
+                    border: active ? '1px solid var(--color-primary-800)' : '1px solid var(--color-neutral-400)',
+                    backgroundColor: active ? 'var(--color-primary-800)' : 'var(--color-neutral-50)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center'
+                  }}>
+                    {active && <span style={{ height: '6px', width: '6px', borderRadius: '50%', backgroundColor: 'var(--color-neutral-50)' }} />}
                   </span>
                 </div>
-                <p className="mt-2 font-semibold text-slate-900">{opt.title}</p>
-                <p className="mt-0.5 text-xs text-slate-600">{opt.subtitle}</p>
+                <p style={{ marginTop: 'var(--space-2)', fontWeight: 600, color: 'var(--color-neutral-950)' }}>{opt.title}</p>
+                <p style={{ marginTop: '0.125rem', fontSize: 'var(--text-xs)', color: 'var(--color-neutral-700)' }}>{opt.subtitle}</p>
               </button>
             );
           })}
         </div>
       </div>
 
-      <div className="space-y-4">
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
         <div>
-          <label
-            htmlFor="studentName"
-            className="block text-sm font-semibold text-slate-800 mb-1.5"
-          >
-            Nama Lengkap Peserta
+          <label htmlFor="studentName" style={labelStyle}>
+            Nama lengkap peserta
           </label>
           <input
             id="studentName"
@@ -150,16 +188,25 @@ export default function JoinExamForm() {
             value={studentName}
             onChange={(e) => setStudentName(e.target.value)}
             placeholder="Contoh: Ahmad Fauzi"
-            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 disabled:bg-slate-100 disabled:text-slate-600"
+            style={{
+              ...inputBaseStyle,
+              opacity: (needsResumeCode || isSubmitting) ? 0.6 : 1
+            }}
+            onFocus={(e) => {
+              e.currentTarget.style.borderColor = 'var(--color-primary-700)';
+              e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.1)';
+              e.currentTarget.style.outline = 'none';
+            }}
+            onBlur={(e) => {
+              e.currentTarget.style.borderColor = 'var(--color-neutral-400)';
+              e.currentTarget.style.boxShadow = 'none';
+            }}
           />
         </div>
 
         <div>
-          <label
-            htmlFor="originSchool"
-            className="block text-sm font-semibold text-slate-800 mb-1.5"
-          >
-            Asal Sekolah
+          <label htmlFor="originSchool" style={labelStyle}>
+            Asal sekolah
           </label>
           <input
             id="originSchool"
@@ -170,16 +217,25 @@ export default function JoinExamForm() {
             value={originSchool}
             onChange={(e) => setOriginSchool(e.target.value)}
             placeholder={level === "SMP" ? "Contoh: SDIT Al-Hikmah" : "Contoh: SMPN 1 Jombang"}
-            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 disabled:bg-slate-100 disabled:text-slate-600"
+            style={{
+              ...inputBaseStyle,
+              opacity: (needsResumeCode || isSubmitting) ? 0.6 : 1
+            }}
+            onFocus={(e) => {
+              e.currentTarget.style.borderColor = 'var(--color-primary-700)';
+              e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.1)';
+              e.currentTarget.style.outline = 'none';
+            }}
+            onBlur={(e) => {
+              e.currentTarget.style.borderColor = 'var(--color-neutral-400)';
+              e.currentTarget.style.boxShadow = 'none';
+            }}
           />
         </div>
 
         <div>
-          <label
-            htmlFor="tokenCode"
-            className="block text-sm font-semibold text-slate-800 mb-1.5"
-          >
-            Token Ujian
+          <label htmlFor="tokenCode" style={labelStyle}>
+            Token ujian
           </label>
           <input
             id="tokenCode"
@@ -191,18 +247,49 @@ export default function JoinExamForm() {
             value={tokenCode}
             onChange={(e) => setTokenCode(e.target.value.toUpperCase())}
             placeholder="Masukkan token dari panitia"
-            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-mono tracking-wider uppercase text-slate-900 placeholder:normal-case placeholder:font-sans placeholder:tracking-normal placeholder:text-slate-400 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20 disabled:bg-slate-100 disabled:text-slate-600"
+            style={{
+              ...inputBaseStyle,
+              fontFamily: 'monospace',
+              letterSpacing: '0.1em',
+              textTransform: 'uppercase',
+              opacity: (needsResumeCode || isSubmitting) ? 0.6 : 1
+            }}
+            onFocus={(e) => {
+              e.currentTarget.style.borderColor = 'var(--color-primary-700)';
+              e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.1)';
+              e.currentTarget.style.outline = 'none';
+            }}
+            onBlur={(e) => {
+              e.currentTarget.style.borderColor = 'var(--color-neutral-400)';
+              e.currentTarget.style.boxShadow = 'none';
+            }}
           />
         </div>
 
         {needsResumeCode && (
-          <div className="rounded-xl border border-amber-300 bg-amber-50 p-4 space-y-3">
-            <div className="flex items-start justify-between gap-3">
+          <div style={{
+            borderRadius: 'var(--radius-xl)',
+            border: '1px solid var(--color-warning-300)',
+            backgroundColor: 'var(--color-warning-50)',
+            padding: 'var(--space-4)',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 'var(--space-3)'
+          }}>
+            <div style={{ display: 'flex', alignItems: 'start', justifyContent: 'space-between', gap: 'var(--space-3)' }}>
               <div>
-                <p className="text-sm font-semibold text-amber-950">
-                  Verifikasi Kode Lanjut (4 Digit)
+                <p style={{
+                  fontSize: 'var(--text-sm)',
+                  fontWeight: 600,
+                  color: 'var(--color-warning-900)'
+                }}>
+                  Verifikasi Kode Lanjut (4 digit)
                 </p>
-                <p className="text-xs text-amber-800 mt-0.5">
+                <p style={{
+                  fontSize: 'var(--text-xs)',
+                  color: 'var(--color-warning-800)',
+                  marginTop: '0.125rem'
+                }}>
                   Masukkan kode 4 digit yang tampil di layar ujian sebelumnya, atau minta pengawas membuka kunci perangkat Anda.
                 </p>
               </div>
@@ -210,14 +297,26 @@ export default function JoinExamForm() {
                 type="button"
                 onClick={handleResetResumeStep}
                 disabled={isSubmitting}
-                className="text-xs font-medium text-amber-900 underline hover:text-amber-700 shrink-0 cursor-pointer"
+                style={{
+                  fontSize: 'var(--text-xs)',
+                  fontWeight: 500,
+                  color: 'var(--color-warning-900)',
+                  textDecoration: 'underline',
+                  flexShrink: 0,
+                  cursor: 'pointer',
+                  background: 'none',
+                  border: 'none',
+                  padding: 0
+                }}
+                onMouseEnter={(e) => e.currentTarget.style.color = 'var(--color-warning-800)'}
+                onMouseLeave={(e) => e.currentTarget.style.color = 'var(--color-warning-900)'}
               >
                 Ubah Data
               </button>
             </div>
             <div>
-              <label htmlFor="resumeCode" className="sr-only">
-                Kode Lanjut 4-digit
+              <label htmlFor="resumeCode" style={{ position: 'absolute', width: '1px', height: '1px', padding: 0, margin: '-1px', overflow: 'hidden', clip: 'rect(0,0,0,0)', whiteSpace: 'nowrap', border: 0 }}>
+                Kode Lanjut 4 digit
               </label>
               <input
                 id="resumeCode"
@@ -232,7 +331,29 @@ export default function JoinExamForm() {
                 value={resumeCode}
                 onChange={(e) => setResumeCode(e.target.value.replace(/\D/g, "").slice(0, 4))}
                 placeholder="0000"
-                className="w-full rounded-xl border border-amber-400 bg-white px-4 py-2.5 text-center text-lg font-mono font-bold tracking-[0.5em] text-slate-900 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20"
+                style={{
+                  width: '100%',
+                  borderRadius: 'var(--radius-xl)',
+                  border: '1px solid var(--color-warning-400)',
+                  backgroundColor: 'var(--color-neutral-50)',
+                  padding: '0.625rem 1rem',
+                  textAlign: 'center',
+                  fontSize: 'var(--text-lg)',
+                  fontFamily: 'monospace',
+                  fontWeight: 700,
+                  letterSpacing: '0.5em',
+                  color: 'var(--color-neutral-950)',
+                  transition: 'border-color 0.2s, box-shadow 0.2s'
+                }}
+                onFocus={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-primary-700)';
+                  e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.1)';
+                  e.currentTarget.style.outline = 'none';
+                }}
+                onBlur={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-warning-400)';
+                  e.currentTarget.style.boxShadow = 'none';
+                }}
               />
             </div>
           </div>
@@ -242,7 +363,14 @@ export default function JoinExamForm() {
       {errorMessage && (
         <div
           role="alert"
-          className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800"
+          style={{
+            borderRadius: 'var(--radius-xl)',
+            border: '1px solid var(--color-error-200)',
+            backgroundColor: 'var(--color-error-50)',
+            padding: '0.75rem 1rem',
+            fontSize: 'var(--text-sm)',
+            color: 'var(--color-error-800)'
+          }}
         >
           {errorMessage}
         </div>
@@ -251,7 +379,31 @@ export default function JoinExamForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full rounded-xl bg-emerald-700 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed transition-colors cursor-pointer"
+        style={{
+          width: '100%',
+          borderRadius: 'var(--radius-xl)',
+          backgroundColor: 'var(--color-primary-800)',
+          padding: '0.75rem 1.25rem',
+          fontSize: 'var(--text-sm)',
+          fontWeight: 600,
+          color: 'var(--color-neutral-50)',
+          boxShadow: 'var(--shadow-sm)',
+          border: 'none',
+          cursor: 'pointer',
+          opacity: isSubmitting ? 0.6 : 1,
+          transition: 'background-color 0.2s, transform 0.1s, opacity 0.2s',
+          outline: 'none'
+        }}
+        onMouseEnter={(e) => !isSubmitting && (e.currentTarget.style.backgroundColor = 'var(--color-primary-700)')}
+        onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'var(--color-primary-800)')}
+        onMouseDown={(e) => !isSubmitting && (e.currentTarget.style.transform = 'translateY(1px)')}
+        onMouseUp={(e) => (e.currentTarget.style.transform = 'translateY(0)')}
+        onFocus={(e) => {
+          e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.3)';
+        }}
+        onBlur={(e) => {
+          e.currentTarget.style.boxShadow = 'var(--shadow-sm)';
+        }}
       >
         {isSubmitting
           ? "Memproses..."

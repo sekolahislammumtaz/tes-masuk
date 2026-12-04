@@ -76,153 +76,326 @@ export default function AdminOverviewPage() {
     { level: LEVELS[1], total: smaTotal, readiness: smaReadiness },
   ];
 
+  const buttonPrimaryStyle = {
+    display: 'inline-block',
+    borderRadius: 'var(--radius-xl)',
+    backgroundColor: 'var(--color-primary-800)',
+    padding: '0.5rem 1rem',
+    fontSize: 'var(--text-sm)',
+    fontWeight: 600,
+    color: 'var(--color-neutral-50)',
+    textDecoration: 'none',
+    transition: 'background-color 0.2s',
+    border: 'none',
+    cursor: 'pointer'
+  };
+
+  const buttonSecondaryStyle = {
+    display: 'inline-block',
+    borderRadius: 'var(--radius-xl)',
+    border: '1px solid var(--color-neutral-400)',
+    backgroundColor: 'var(--color-neutral-50)',
+    padding: '0.5rem 1rem',
+    fontSize: 'var(--text-sm)',
+    fontWeight: 600,
+    color: 'var(--color-neutral-800)',
+    textDecoration: 'none',
+    transition: 'background-color 0.2s'
+  };
+
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-6)' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }} className="sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">Ringkasan Panel Admin</h1>
-          <p className="text-sm text-slate-600 mt-1">
-            Pantau kesiapan bank soal SMP &amp; SMA, token aktif, dan progres peserta ujian.
+          <h1 style={{
+            fontSize: 'var(--text-2xl)',
+            fontWeight: 700,
+            color: 'var(--color-neutral-950)'
+          }}>
+            Ringkasan Panel Admin
+          </h1>
+          <p style={{
+            fontSize: 'var(--text-sm)',
+            color: 'var(--color-neutral-700)',
+            marginTop: 'var(--space-1)'
+          }}>
+            Pantau kesiapan bank soal SMP dan SMA, token aktif, dan progres peserta ujian.
           </p>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' }}>
           <Link
             href="/admin/questions"
-            className="rounded-xl bg-emerald-700 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-emerald-800 transition-colors"
+            style={{
+              display: 'inline-block',
+              borderRadius: 'var(--radius-xl)',
+              backgroundColor: 'var(--color-primary-800)',
+              padding: '0.5rem 1rem',
+              fontSize: 'var(--text-sm)',
+              fontWeight: 600,
+              color: 'var(--color-neutral-50)',
+              textDecoration: 'none',
+              transition: 'background-color 0.2s',
+              border: 'none',
+              cursor: 'pointer'
+            }}
           >
-            Kelola &amp; Impor Soal
+            Kelola dan Impor Soal
           </Link>
           <Link
             href="/admin/tokens"
-            className="rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-slate-50 transition-colors"
+            style={{
+              display: 'inline-block',
+              borderRadius: 'var(--radius-xl)',
+              border: '1px solid var(--color-neutral-400)',
+              backgroundColor: 'var(--color-neutral-50)',
+              padding: '0.5rem 1rem',
+              fontSize: 'var(--text-sm)',
+              fontWeight: 600,
+              color: 'var(--color-neutral-800)',
+              textDecoration: 'none',
+              transition: 'background-color 0.2s'
+            }}
           >
             Buat Token Ujian
           </Link>
         </div>
       </div>
 
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+      <section style={{ 
+        display: 'grid', 
+        gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', 
+        gap: 'var(--space-4)' 
+      }}>
+        <div style={{
+          borderRadius: 'var(--radius-xl)',
+          border: '1px solid var(--color-neutral-300)',
+          backgroundColor: 'var(--color-neutral-50)',
+          padding: 'var(--space-5)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          <p style={{
+            fontSize: 'var(--text-xs)',
+            fontWeight: 600,
+            color: 'var(--color-neutral-600)'
+          }}>
             Bank Soal SMP (Aktif)
           </p>
-          <div className="mt-2 flex items-baseline justify-between">
-            <span className="text-3xl font-bold text-slate-900">{smpTotal}</span>
-            <span
-              className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
-                smpReadiness.ready
-                  ? "bg-emerald-100 text-emerald-800"
-                  : "bg-amber-100 text-amber-800"
-              }`}
-            >
+          <div style={{ marginTop: 'var(--space-2)', display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
+            <span style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: 'var(--color-neutral-950)' }}>
+              {smpTotal}
+            </span>
+            <span style={{
+              borderRadius: '999px',
+              padding: '0.25rem 0.625rem',
+              fontSize: 'var(--text-xs)',
+              fontWeight: 600,
+              backgroundColor: smpReadiness.ready ? 'var(--color-success-100)' : 'var(--color-warning-100)',
+              color: smpReadiness.ready ? 'var(--color-success-700)' : 'var(--color-warning-800)'
+            }}>
               {smpReadiness.ready ? "Siap (5×10)" : "Belum Lengkap"}
             </span>
           </div>
-          <p className="mt-2 text-xs text-slate-500">
+          <p style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-xs)', color: 'var(--color-neutral-600)' }}>
             Minimal {DEFAULT_QUESTIONS_PER_SUBJECT} soal aktif per mapel.
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+        <div style={{
+          borderRadius: 'var(--radius-xl)',
+          border: '1px solid var(--color-neutral-300)',
+          backgroundColor: 'var(--color-neutral-50)',
+          padding: 'var(--space-5)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          <p style={{
+            fontSize: 'var(--text-xs)',
+            fontWeight: 600,
+            color: 'var(--color-neutral-600)'
+          }}>
             Bank Soal SMA (Aktif)
           </p>
-          <div className="mt-2 flex items-baseline justify-between">
-            <span className="text-3xl font-bold text-slate-900">{smaTotal}</span>
-            <span
-              className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
-                smaReadiness.ready
-                  ? "bg-emerald-100 text-emerald-800"
-                  : "bg-amber-100 text-amber-800"
-              }`}
-            >
+          <div style={{ marginTop: 'var(--space-2)', display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
+            <span style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: 'var(--color-neutral-950)' }}>
+              {smaTotal}
+            </span>
+            <span style={{
+              borderRadius: '999px',
+              padding: '0.25rem 0.625rem',
+              fontSize: 'var(--text-xs)',
+              fontWeight: 600,
+              backgroundColor: smaReadiness.ready ? 'var(--color-success-100)' : 'var(--color-warning-100)',
+              color: smaReadiness.ready ? 'var(--color-success-700)' : 'var(--color-warning-800)'
+            }}>
               {smaReadiness.ready ? "Siap (5×10)" : "Belum Lengkap"}
             </span>
           </div>
-          <p className="mt-2 text-xs text-slate-500">
+          <p style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-xs)', color: 'var(--color-neutral-600)' }}>
             Minimal {DEFAULT_QUESTIONS_PER_SUBJECT} soal aktif per mapel.
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+        <div style={{
+          borderRadius: 'var(--radius-xl)',
+          border: '1px solid var(--color-neutral-300)',
+          backgroundColor: 'var(--color-neutral-50)',
+          padding: 'var(--space-5)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          <p style={{
+            fontSize: 'var(--text-xs)',
+            fontWeight: 600,
+            color: 'var(--color-neutral-600)'
+          }}>
             Token Ujian Aktif
           </p>
-          <div className="mt-2 flex items-baseline justify-between">
-            <span className="text-3xl font-bold text-slate-900">{activeTokens.length}</span>
-            <span className="text-xs text-slate-500">dari {tokens.length} token</span>
+          <div style={{ marginTop: 'var(--space-2)', display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
+            <span style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: 'var(--color-neutral-950)' }}>
+              {activeTokens.length}
+            </span>
+            <span style={{ fontSize: 'var(--text-xs)', color: 'var(--color-neutral-600)' }}>
+              dari {tokens.length} token
+            </span>
           </div>
-          <p className="mt-2 text-xs text-slate-500">
-            <Link href="/admin/tokens" className="text-emerald-700 font-medium hover:underline">
-              Kelola token sesi &rarr;
+          <p style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-xs)', color: 'var(--color-neutral-600)' }}>
+            <Link 
+              href="/admin/tokens" 
+              style={{ 
+                color: 'var(--color-primary-800)', 
+                fontWeight: 500, 
+                textDecoration: 'none' 
+              }}
+            >
+              Kelola token sesi
             </Link>
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
+        <div style={{
+          borderRadius: 'var(--radius-xl)',
+          border: '1px solid var(--color-neutral-300)',
+          backgroundColor: 'var(--color-neutral-50)',
+          padding: 'var(--space-5)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          <p style={{
+            fontSize: 'var(--text-xs)',
+            fontWeight: 600,
+            color: 'var(--color-neutral-600)'
+          }}>
             Peserta Selesai
           </p>
-          <div className="mt-2 flex items-baseline justify-between">
-            <span className="text-3xl font-bold text-slate-900">{submittedCount}</span>
-            <span className="text-xs text-slate-600">
+          <div style={{ marginTop: 'var(--space-2)', display: 'flex', alignItems: 'baseline', justifyContent: 'space-between' }}>
+            <span style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: 'var(--color-neutral-950)' }}>
+              {submittedCount}
+            </span>
+            <span style={{ fontSize: 'var(--text-xs)', color: 'var(--color-neutral-700)' }}>
               {inProgressCount} berjalan{lockedCount > 0 ? ` (${lockedCount} terkunci)` : ""}
             </span>
           </div>
-          <p className="mt-2 text-xs text-slate-500">
-            <Link href="/admin/results" className="text-emerald-700 font-medium hover:underline">
-              Lihat hasil &amp; ekspor CSV &rarr;
+          <p style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-xs)', color: 'var(--color-neutral-600)' }}>
+            <Link 
+              href="/admin/results" 
+              style={{ 
+                color: 'var(--color-primary-800)', 
+                fontWeight: 500, 
+                textDecoration: 'none' 
+              }}
+            >
+              Lihat hasil dan ekspor CSV
             </Link>
           </p>
         </div>
       </section>
 
-      <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <section style={{ 
+        display: 'grid', 
+        gridTemplateColumns: '1fr',
+        gap: 'var(--space-6)' 
+      }} className="lg:grid-cols-2">
         {levelSummaries.map(({ level, readiness }) => (
           <div
             key={level}
-            className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4"
+            style={{
+              borderRadius: 'var(--radius-xl)',
+              border: '1px solid var(--color-neutral-300)',
+              backgroundColor: 'var(--color-neutral-50)',
+              padding: 'var(--space-5)',
+              boxShadow: 'var(--shadow-sm)',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 'var(--space-4)'
+            }}
           >
-            <div className="flex items-center justify-between">
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
               <div>
-                <h2 className="text-base font-bold text-slate-900">
+                <h2 style={{
+                  fontSize: 'var(--text-base)',
+                  fontWeight: 700,
+                  color: 'var(--color-neutral-950)'
+                }}>
                   Kesiapan Bank Soal {level}
                 </h2>
-                <p className="text-xs text-slate-500">
+                <p style={{
+                  fontSize: 'var(--text-xs)',
+                  color: 'var(--color-neutral-600)'
+                }}>
                   Target default {DEFAULT_QUESTIONS_PER_SUBJECT} soal per mata pelajaran
                 </p>
               </div>
               <Link
                 href={`/admin/questions?level=${level}`}
-                className="text-xs font-semibold text-emerald-700 hover:underline"
+                style={{
+                  fontSize: 'var(--text-xs)',
+                  fontWeight: 600,
+                  color: 'var(--color-primary-800)',
+                  textDecoration: 'none'
+                }}
               >
-                Buka Bank Soal &rarr;
+                Buka Bank Soal
               </Link>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div style={{ 
+              display: 'grid', 
+              gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
+              gap: '0.625rem' 
+            }}>
               {SUBJECTS.map((subject) => {
                 const count = readiness.counts[subject];
                 const ok = count >= DEFAULT_QUESTIONS_PER_SUBJECT;
                 return (
                   <div
                     key={subject}
-                    className={`flex items-center justify-between rounded-xl border px-3.5 py-2.5 text-sm ${
-                      ok
-                        ? "border-emerald-200 bg-emerald-50/70 text-emerald-950"
-                        : "border-amber-200 bg-amber-50/70 text-amber-950"
-                    }`}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      borderRadius: 'var(--radius-xl)',
+                      border: `1px solid ${ok ? 'rgba(21, 128, 61, 0.2)' : 'var(--color-warning-300)'}`,
+                      backgroundColor: ok ? 'rgba(220, 252, 231, 0.7)' : 'var(--color-warning-50)',
+                      padding: '0.625rem 0.875rem',
+                      fontSize: 'var(--text-sm)',
+                      color: ok ? 'var(--color-success-700)' : 'var(--color-warning-900)'
+                    }}
                   >
-                    <span className="font-medium truncate mr-2">
+                    <span style={{ 
+                      fontWeight: 500, 
+                      overflow: 'hidden', 
+                      textOverflow: 'ellipsis', 
+                      whiteSpace: 'nowrap',
+                      marginRight: 'var(--space-2)'
+                    }}>
                       {SUBJECT_LABELS[subject]}
                     </span>
-                    <span
-                      className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-bold ${
-                        ok
-                          ? "bg-emerald-200/80 text-emerald-900"
-                          : "bg-amber-200/80 text-amber-900"
-                      }`}
-                    >
+                    <span style={{
+                      flexShrink: 0,
+                      borderRadius: '999px',
+                      padding: '0.125rem 0.5rem',
+                      fontSize: 'var(--text-xs)',
+                      fontWeight: 700,
+                      backgroundColor: ok ? 'rgba(21, 128, 61, 0.2)' : 'rgba(251, 191, 36, 0.3)',
+                      color: ok ? 'var(--color-success-700)' : 'var(--color-warning-900)'
+                    }}>
                       {count}/{DEFAULT_QUESTIONS_PER_SUBJECT}
                     </span>
                   </div>
@@ -233,69 +406,127 @@ export default function AdminOverviewPage() {
         ))}
       </section>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4">
-        <div className="flex items-center justify-between">
+      <section style={{
+        borderRadius: 'var(--radius-xl)',
+        border: '1px solid var(--color-neutral-300)',
+        backgroundColor: 'var(--color-neutral-50)',
+        padding: 'var(--space-5)',
+        boxShadow: 'var(--shadow-sm)',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 'var(--space-4)'
+      }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div>
-            <h2 className="text-base font-bold text-slate-900">Aktivitas Peserta Terbaru</h2>
-            <p className="text-xs text-slate-500">
+            <h2 style={{
+              fontSize: 'var(--text-base)',
+              fontWeight: 700,
+              color: 'var(--color-neutral-950)'
+            }}>
+              Aktivitas Peserta Terbaru
+            </h2>
+            <p style={{
+              fontSize: 'var(--text-xs)',
+              color: 'var(--color-neutral-600)'
+            }}>
               6 sesi ujian terakhir yang masuk atau selesai dikerjakan.
             </p>
           </div>
           <Link
             href="/admin/monitor"
-            className="text-xs font-semibold text-emerald-700 hover:underline"
+            style={{
+              fontSize: 'var(--text-xs)',
+              fontWeight: 600,
+              color: 'var(--color-primary-800)',
+              textDecoration: 'none'
+            }}
           >
-            Buka Live Monitor &rarr;
+            Buka Live Monitor
           </Link>
         </div>
 
         {recentSessions.length === 0 ? (
-          <p className="text-sm text-slate-500 py-4 text-center">
+          <p style={{
+            fontSize: 'var(--text-sm)',
+            color: 'var(--color-neutral-600)',
+            padding: 'var(--space-4) 0',
+            textAlign: 'center'
+          }}>
             Belum ada peserta yang memulai ujian.
           </p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', textAlign: 'left', fontSize: 'var(--text-sm)' }}>
               <thead>
-                <tr className="border-b border-slate-200 text-xs uppercase text-slate-500">
-                  <th className="py-2.5 pr-4 font-semibold">Peserta</th>
-                  <th className="py-2.5 px-3 font-semibold">Jenjang</th>
-                  <th className="py-2.5 px-3 font-semibold">Token</th>
-                  <th className="py-2.5 px-3 font-semibold">Status</th>
-                  <th className="py-2.5 px-3 font-semibold">Pelanggaran</th>
-                  <th className="py-2.5 pl-3 text-right font-semibold">Skor</th>
+                <tr style={{ 
+                  borderBottom: '1px solid var(--color-neutral-300)', 
+                  fontSize: 'var(--text-xs)', 
+                  color: 'var(--color-neutral-600)' 
+                }}>
+                  <th style={{ padding: '0.625rem 1rem 0.625rem 0', fontWeight: 600 }}>Peserta</th>
+                  <th style={{ padding: '0.625rem 0.75rem', fontWeight: 600 }}>Jenjang</th>
+                  <th style={{ padding: '0.625rem 0.75rem', fontWeight: 600 }}>Token</th>
+                  <th style={{ padding: '0.625rem 0.75rem', fontWeight: 600 }}>Status</th>
+                  <th style={{ padding: '0.625rem 0.75rem', fontWeight: 600 }}>Pelanggaran</th>
+                  <th style={{ padding: '0.625rem 0 0.625rem 0.75rem', fontWeight: 600, textAlign: 'right' }}>Skor</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100">
+              <tbody>
                 {recentSessions.map((row) => (
-                  <tr key={row.id} className="hover:bg-slate-50/70">
-                    <td className="py-2.5 pr-4">
-                      <p className="font-semibold text-slate-900">{row.studentName}</p>
-                      <p className="text-xs text-slate-500">{row.originSchool}</p>
+                  <tr 
+                    key={row.id} 
+                    style={{ borderBottom: '1px solid var(--color-neutral-200)' }}
+                  >
+                    <td style={{ padding: '0.625rem 1rem 0.625rem 0' }}>
+                      <p style={{ fontWeight: 600, color: 'var(--color-neutral-950)' }}>{row.studentName}</p>
+                      <p style={{ fontSize: 'var(--text-xs)', color: 'var(--color-neutral-600)' }}>{row.originSchool}</p>
                     </td>
-                    <td className="py-2.5 px-3">
-                      <span className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-700">
+                    <td style={{ padding: '0.625rem 0.75rem' }}>
+                      <span style={{
+                        borderRadius: 'var(--radius-md)',
+                        backgroundColor: 'var(--color-neutral-200)',
+                        padding: '0.125rem 0.5rem',
+                        fontSize: 'var(--text-xs)',
+                        fontWeight: 600,
+                        color: 'var(--color-neutral-800)'
+                      }}>
                         {row.level}
                       </span>
                     </td>
-                    <td className="py-2.5 px-3 font-mono text-xs text-slate-700">
+                    <td style={{ 
+                      padding: '0.625rem 0.75rem', 
+                      fontFamily: 'monospace', 
+                      fontSize: 'var(--text-xs)', 
+                      color: 'var(--color-neutral-800)' 
+                    }}>
                       {row.tokenCode}
                     </td>
-                    <td className="py-2.5 px-3">
-                      <span
-                        className={`inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold ${
-                          row.status === "SUBMITTED"
-                            ? "bg-emerald-100 text-emerald-800"
-                            : "bg-amber-100 text-amber-800"
-                        }`}
-                      >
+                    <td style={{ padding: '0.625rem 0.75rem' }}>
+                      <span style={{
+                        display: 'inline-flex',
+                        borderRadius: '999px',
+                        padding: '0.125rem 0.625rem',
+                        fontSize: 'var(--text-xs)',
+                        fontWeight: 600,
+                        backgroundColor: row.status === "SUBMITTED" ? 'var(--color-success-100)' : 'var(--color-warning-100)',
+                        color: row.status === "SUBMITTED" ? 'var(--color-success-700)' : 'var(--color-warning-800)'
+                      }}>
                         {row.status === "SUBMITTED" ? "Selesai" : "Berjalan"}
                       </span>
                     </td>
-                    <td className="py-2.5 px-3 text-xs text-slate-700">
+                    <td style={{ 
+                      padding: '0.625rem 0.75rem', 
+                      fontSize: 'var(--text-xs)', 
+                      color: 'var(--color-neutral-800)' 
+                    }}>
                       {row.violationCount}
                     </td>
-                    <td className="py-2.5 pl-3 text-right font-semibold text-slate-900">
+                    <td style={{ 
+                      padding: '0.625rem 0 0.625rem 0.75rem', 
+                      textAlign: 'right', 
+                      fontWeight: 600, 
+                      color: 'var(--color-neutral-950)' 
+                    }}>
                       {row.totalScore !== null ? row.totalScore.toFixed(2) : "—"}
                     </td>
                   </tr>

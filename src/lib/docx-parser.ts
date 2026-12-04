@@ -1,5 +1,4 @@
 import crypto from "node:crypto";
-import mammoth from "mammoth";
 import { OPTION_KEYS, type OptionKey } from "@/lib/constants";
 
 export interface ParsedQuestionDraft {
@@ -444,6 +443,7 @@ export function parseQuestionLines(lines: string[]): ParsedQuestionDraft[] {
 export async function parseDocxBuffer(
   buffer: Buffer
 ): Promise<{ questions: ParsedQuestionDraft[]; totalBlocks: number }> {
+  const { default: mammoth } = await import("mammoth");
   const result = await mammoth.convertToHtml({ buffer });
   const lines = htmlToLogicalLines(result.value);
   const questions = parseQuestionLines(lines);

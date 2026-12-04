@@ -82,9 +82,9 @@ export PORT="${PORT:-3000}"
 export HOSTNAME="${HOSTNAME:-127.0.0.1}"
 
 if pm2 describe mumtaz-cbt >/dev/null 2>&1; then
-  pm2 restart mumtaz-cbt --update-env
+  pm2 restart mumtaz-cbt --node-args="--optimize-for-size --max-old-space-size=128" --max-memory-restart 180M --update-env
 else
-  pm2 start .next/standalone/server.js --name mumtaz-cbt --cwd "$APP_DIR"
+  pm2 start .next/standalone/server.js --name mumtaz-cbt --cwd "$APP_DIR" --node-args="--optimize-for-size --max-old-space-size=128" --max-memory-restart 180M
 fi
 
 pm2 save

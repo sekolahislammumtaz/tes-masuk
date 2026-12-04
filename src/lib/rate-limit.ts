@@ -67,10 +67,16 @@ export function recordFailedAttempt(
   now = Date.now()
 ): number {
   const store = getStore();
-  if (store.size > 5000) {
+  if (store.size > 500) {
     const cutoff = now - windowMs;
     for (const [entryKey, timestamps] of store.entries()) {
       if (timestamps.length === 0 || timestamps[timestamps.length - 1] <= cutoff) {
+        store.delete(entryKey);
+      }
+    }
+    if (store.size >= 1000) {
+      for (const entryKey of store.keys()) {
+        if (store.size < 1000) break;
         store.delete(entryKey);
       }
     }

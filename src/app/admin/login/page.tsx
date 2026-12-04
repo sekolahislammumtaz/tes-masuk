@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 
@@ -44,33 +45,96 @@ export default function AdminLoginPage() {
     }
   }
 
+  const inputBaseStyle = {
+    width: '100%',
+    borderRadius: 'var(--radius-xl)',
+    border: '1px solid var(--color-neutral-400)',
+    backgroundColor: 'var(--color-neutral-50)',
+    padding: '0.625rem 1rem',
+    fontSize: 'var(--text-sm)',
+    color: 'var(--color-neutral-950)',
+    transition: 'border-color 0.2s, box-shadow 0.2s',
+  };
+
+  const labelStyle = {
+    display: 'block',
+    fontSize: 'var(--text-sm)',
+    fontWeight: 600,
+    color: 'var(--color-neutral-900)',
+    marginBottom: '0.375rem'
+  };
+
   return (
-    <div className="min-h-screen flex flex-col justify-center items-center bg-gradient-to-b from-emerald-950 via-emerald-900 to-slate-100 px-4 py-12">
-      <div className="w-full max-w-md space-y-6">
-        <div className="text-center text-white space-y-2">
-          <div className="mx-auto h-12 w-12 rounded-2xl bg-amber-400/15 border border-amber-400/40 flex items-center justify-center text-amber-300 font-bold text-xl">
-            M
+    <div className="min-h-screen flex flex-col justify-center items-center px-4 py-12" style={{
+      background: 'linear-gradient(to bottom, var(--color-primary-950), var(--color-primary-800), var(--color-neutral-200))'
+    }}>
+      <div style={{ width: '100%', maxWidth: '28rem', display: 'flex', flexDirection: 'column', gap: 'var(--space-6)' }}>
+        <div style={{ textAlign: 'center', color: 'var(--color-neutral-50)', display: 'flex', flexDirection: 'column', gap: 'var(--space-2)', alignItems: 'center' }}>
+          <div style={{
+            height: '56px',
+            width: '56px',
+            borderRadius: 'var(--radius-xl)',
+            border: '1px solid rgba(212, 175, 55, 0.4)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            overflow: 'hidden',
+            backgroundColor: 'var(--color-neutral-50)'
+          }}>
+            <Image 
+              src="/mumtaz.png" 
+              alt="Logo SMP SMA Islam Mumtaz" 
+              width={48} 
+              height={48}
+              style={{ objectFit: 'contain' }}
+            />
           </div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-amber-300">
-            Portal Administrasi &amp; Pengawas
+          <p style={{
+            fontSize: 'var(--text-xs)',
+            fontWeight: 600,
+            color: 'var(--color-accent-400)'
+          }}>
+            Portal Administrasi dan Pengawas
           </p>
-          <h1 className="text-2xl font-bold">CBT SMP &amp; SMA Islam Mumtaz</h1>
+          <h1 style={{
+            fontSize: 'var(--text-2xl)',
+            fontWeight: 700
+          }}>
+            CBT SMP dan SMA Islam Mumtaz
+          </h1>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xl shadow-emerald-950/20">
-          <div className="mb-5 pb-4 border-b border-slate-100">
-            <h2 className="text-lg font-bold text-slate-900">Masuk Dashboard Admin</h2>
-            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+        <div style={{
+          borderRadius: 'var(--radius-xl)',
+          border: '1px solid var(--color-neutral-300)',
+          backgroundColor: 'var(--color-neutral-50)',
+          padding: 'var(--space-6) var(--space-8)',
+          boxShadow: 'var(--shadow-xl)'
+        }}>
+          <div style={{
+            marginBottom: 'var(--space-5)',
+            paddingBottom: 'var(--space-4)',
+            borderBottom: '1px solid var(--color-neutral-200)'
+          }}>
+            <h2 style={{
+              fontSize: 'var(--text-lg)',
+              fontWeight: 700,
+              color: 'var(--color-neutral-950)'
+            }}>
+              Masuk dashboard admin
+            </h2>
+            <p style={{
+              fontSize: 'var(--text-sm)',
+              color: 'var(--color-neutral-700)',
+              marginTop: 'var(--space-1)'
+            }}>
               Gunakan akun admin panitia untuk mengelola bank soal, token, monitor, dan nilai.
             </p>
           </div>
 
-          <form onSubmit={handleSubmit} className="space-y-4">
+          <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
             <div>
-              <label
-                htmlFor="admin-username"
-                className="block text-sm font-semibold text-slate-800 mb-1.5"
-              >
+              <label htmlFor="admin-username" style={labelStyle}>
                 Username
               </label>
               <input
@@ -81,15 +145,21 @@ export default function AdminLoginPage() {
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 placeholder="admin"
-                className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20"
+                style={inputBaseStyle}
+                onFocus={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-primary-700)';
+                  e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.1)';
+                  e.currentTarget.style.outline = 'none';
+                }}
+                onBlur={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-neutral-400)';
+                  e.currentTarget.style.boxShadow = 'none';
+                }}
               />
             </div>
 
             <div>
-              <label
-                htmlFor="admin-password"
-                className="block text-sm font-semibold text-slate-800 mb-1.5"
-              >
+              <label htmlFor="admin-password" style={labelStyle}>
                 Password
               </label>
               <input
@@ -100,14 +170,31 @@ export default function AdminLoginPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Masukkan password admin"
-                className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/20"
+                style={inputBaseStyle}
+                onFocus={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-primary-700)';
+                  e.currentTarget.style.boxShadow = '0 0 0 3px rgba(61, 96, 149, 0.1)';
+                  e.currentTarget.style.outline = 'none';
+                }}
+                onBlur={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--color-neutral-400)';
+                  e.currentTarget.style.boxShadow = 'none';
+                }}
               />
             </div>
 
             {errorMessage && (
               <div
                 role="alert"
-                className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs sm:text-sm text-rose-800 font-medium"
+                style={{
+                  borderRadius: 'var(--radius-xl)',
+                  border: '1px solid var(--color-error-200)',
+                  backgroundColor: 'var(--color-error-50)',
+                  padding: '0.625rem 1rem',
+                  fontSize: 'var(--text-sm)',
+                  color: 'var(--color-error-800)',
+                  fontWeight: 500
+                }}
               >
                 {errorMessage}
               </div>
@@ -116,18 +203,43 @@ export default function AdminLoginPage() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full rounded-xl bg-emerald-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800 disabled:opacity-60 transition-colors cursor-pointer"
+              style={{
+                width: '100%',
+                borderRadius: 'var(--radius-xl)',
+                backgroundColor: 'var(--color-primary-800)',
+                padding: '0.625rem 1rem',
+                fontSize: 'var(--text-sm)',
+                fontWeight: 600,
+                color: 'var(--color-neutral-50)',
+                border: 'none',
+                cursor: 'pointer',
+                opacity: isSubmitting ? 0.6 : 1,
+                transition: 'background-color 0.2s, opacity 0.2s, transform 0.1s',
+                outline: 'none'
+              }}
             >
               {isSubmitting ? "Memeriksa..." : "Masuk ke Panel Admin"}
             </button>
           </form>
 
-          <div className="mt-5 pt-4 border-t border-slate-100 text-center">
+          <div style={{
+            marginTop: 'var(--space-5)',
+            paddingTop: 'var(--space-4)',
+            borderTop: '1px solid var(--color-neutral-200)',
+            textAlign: 'center'
+          }}>
             <Link
               href="/"
-              className="text-xs font-medium text-slate-500 hover:text-emerald-700 underline underline-offset-4"
+              style={{
+                fontSize: 'var(--text-xs)',
+                fontWeight: 500,
+                color: 'var(--color-neutral-600)',
+                textDecoration: 'underline',
+                textUnderlineOffset: '4px',
+                transition: 'color 0.2s'
+              }}
             >
-              &larr; Kembali ke Halaman Masuk Peserta
+              ← Kembali ke Halaman Masuk Peserta
             </Link>
           </div>
         </div>

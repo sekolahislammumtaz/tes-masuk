@@ -1,7 +1,21 @@
 @import "tailwindcss";
+@import "./tokens.css";
+@import "./exam-runner-override.css";
+
+html, body {
+  overflow-x: clip;
+}
 
 @media print {
   .exam-no-print {
     display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

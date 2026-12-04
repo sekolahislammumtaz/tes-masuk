@@ -41,6 +41,10 @@ function getOrCreateEntry(dbPath?: string): DbEntry {
   sqlite.pragma("journal_mode = WAL");
   sqlite.pragma("busy_timeout = 5000");
   sqlite.pragma("foreign_keys = ON");
+  sqlite.pragma("synchronous = NORMAL");
+  sqlite.pragma("cache_size = -2000");
+  sqlite.pragma("temp_store = FILE");
+  sqlite.pragma("wal_autocheckpoint = 1000");
 
   const db = drizzle(sqlite, { schema });
   const entry: DbEntry = { sqlite, db, initialized: false };

@@ -467,7 +467,7 @@ export default function ExamRunner() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50 px-4 exam-no-print">
+      <div className="exam-runner-wrapper min-h-screen flex items-center justify-center bg-slate-50 px-4 exam-no-print">
         <div className="rounded-2xl border border-slate-200 bg-white px-8 py-6 shadow-sm text-center space-y-2">
           <div className="mx-auto h-8 w-8 animate-spin rounded-full border-4 border-emerald-200 border-t-emerald-700" />
           <p className="text-sm font-medium text-slate-700">Memuat ruang ujian...</p>
@@ -593,7 +593,7 @@ export default function ExamRunner() {
 
   return (
     <div
-      className="min-h-screen flex flex-col bg-slate-100 text-slate-900 select-none exam-no-print"
+      className="exam-runner-wrapper min-h-screen flex flex-col bg-slate-100 text-slate-900 select-none exam-no-print"
       onContextMenu={(e) => e.preventDefault()}
       onCopy={(e) => e.preventDefault()}
       onCut={(e) => e.preventDefault()}

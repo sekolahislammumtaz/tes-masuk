@@ -1,0 +1,207 @@
+/* ExamRunner color override: emerald → navy + gold */
+/* Import this in ExamRunner component or globals.css */
+
+/* Backgrounds */
+.exam-runner-wrapper .bg-emerald-950 {
+  background-color: var(--color-primary-950) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-900 {
+  background-color: var(--color-primary-900) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-900\/90 {
+  background-color: rgba(15, 39, 68, 0.9) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-900\/70 {
+  background-color: rgba(15, 39, 68, 0.7) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-950\/50 {
+  background-color: rgba(10, 22, 40, 0.5) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-800\/70 {
+  background-color: rgba(30, 58, 95, 0.7) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-800 {
+  background-color: var(--color-primary-800) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-700 {
+  background-color: var(--color-primary-800) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-600 {
+  background-color: var(--color-primary-700) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-100 {
+  background-color: rgba(212, 175, 55, 0.1) !important;
+}
+
+.exam-runner-wrapper .bg-emerald-50 {
+  background-color: rgba(212, 175, 55, 0.05) !important;
+}
+
+/* Borders */
+.exam-runner-wrapper .border-emerald-800 {
+  border-color: var(--color-primary-800) !important;
+}
+
+.exam-runner-wrapper .border-emerald-800\/80 {
+  border-color: rgba(30, 58, 95, 0.8) !important;
+}
+
+.exam-runner-wrapper .border-emerald-700 {
+  border-color: var(--color-primary-700) !important;
+}
+
+.exam-runner-wrapper .border-emerald-600 {
+  border-color: var(--color-primary-700) !important;
+}
+
+.exam-runner-wrapper .border-emerald-400\/40 {
+  border-color: rgba(212, 175, 55, 0.4) !important;
+}
+
+.exam-runner-wrapper .border-emerald-300 {
+  border-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+.exam-runner-wrapper .border-emerald-200 {
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+.exam-runner-wrapper .border-emerald-600\/20 {
+  border-color: rgba(61, 96, 149, 0.2) !important;
+}
+
+/* Text colors */
+.exam-runner-wrapper .text-emerald-700 {
+  color: var(--color-primary-800) !important;
+}
+
+.exam-runner-wrapper .text-emerald-800 {
+  color: var(--color-primary-800) !important;
+}
+
+.exam-runner-wrapper .text-emerald-900 {
+  color: var(--color-primary-900) !important;
+}
+
+.exam-runner-wrapper .text-emerald-950 {
+  color: var(--color-primary-950) !important;
+}
+
+.exam-runner-wrapper .text-emerald-200 {
+  color: rgba(241, 245, 249, 0.9) !important;
+}
+
+.exam-runner-wrapper .text-emerald-200\/90 {
+  color: rgba(241, 245, 249, 0.85) !important;
+}
+
+.exam-runner-wrapper .text-emerald-100 {
+  color: var(--color-neutral-100) !important;
+}
+
+.exam-runner-wrapper .text-emerald-300 {
+  color: var(--color-accent-300) !important;
+}
+
+/* Ring (focus states) */
+.exam-runner-wrapper .ring-emerald-600\/20 {
+  --tw-ring-color: rgba(61, 96, 149, 0.2) !important;
+}
+
+/* Hover states */
+.exam-runner-wrapper .hover\:bg-emerald-800:hover {
+  background-color: var(--color-primary-700) !important;
+}
+
+.exam-runner-wrapper .hover\:bg-emerald-500:hover {
+  background-color: var(--color-primary-600) !important;
+}
+
+.exam-runner-wrapper .hover\:bg-emerald-300:hover {
+  background-color: rgba(212, 175, 55, 0.3) !important;
+}
+
+.exam-runner-wrapper .hover\:bg-emerald-50:hover {
+  background-color: rgba(241, 245, 249, 0.5) !important;
+}
+
+.exam-runner-wrapper .hover\:border-emerald-300:hover {
+  border-color: var(--color-primary-600) !important;
+}
+
+/* Gradient backgrounds */
+.exam-runner-wrapper .bg-gradient-to-b.from-emerald-950.via-emerald-900 {
+  background-image: linear-gradient(to bottom, var(--color-primary-950), var(--color-primary-800), var(--color-neutral-200)) !important;
+}
+
+/* Amber accents stay as gold */
+.exam-runner-wrapper .bg-amber-400\/20 {
+  background-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+.exam-runner-wrapper .bg-amber-400\/15 {
+  background-color: rgba(212, 175, 55, 0.15) !important;
+}
+
+.exam-runner-wrapper .border-amber-400\/40 {
+  border-color: rgba(212, 175, 55, 0.4) !important;
+}
+
+.exam-runner-wrapper .text-amber-300 {
+  color: var(--color-accent-300) !important;
+}
+
+.exam-runner-wrapper .text-amber-400 {
+  color: var(--color-accent-400) !important;
+}
+
+.exam-runner-wrapper .bg-amber-400 {
+  background-color: var(--color-accent-500) !important;
+}
+
+.exam-runner-wrapper .bg-amber-300 {
+  background-color: var(--color-accent-400) !important;
+}
+
+.exam-runner-wrapper .hover\:bg-amber-300:hover {
+  background-color: var(--color-accent-400) !important;
+}
+
+/* Spinner animation for loading */
+.exam-runner-wrapper .border-emerald-200 {
+  border-color: rgba(212, 175, 55, 0.2) !important;
+}
+
+.exam-runner-wrapper .border-t-emerald-700 {
+  border-top-color: var(--color-primary-800) !important;
+}
+
+/* Keep warning/error colors unchanged */
+.exam-runner-wrapper .border-rose-200,
+.exam-runner-wrapper .bg-rose-50,
+.exam-runner-wrapper .text-rose-700,
+.exam-runner-wrapper .text-rose-800,
+.exam-runner-wrapper .border-rose-400,
+.exam-runner-wrapper .bg-rose-950,
+.exam-runner-wrapper .text-rose-200,
+.exam-runner-wrapper .text-rose-300,
+.exam-runner-wrapper .border-rose-400\/60,
+.exam-runner-wrapper .bg-rose-950\/80 {
+  /* Keep original rose colors for warnings */
+}
+
+/* Keep amber warning colors */
+.exam-runner-wrapper .border-amber-200,
+.exam-runner-wrapper .bg-amber-50,
+.exam-runner-wrapper .text-amber-950 {
+  /* Keep original amber colors for warnings */
+}

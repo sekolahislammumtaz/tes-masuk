@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import JoinExamForm from "@/components/student/JoinExamForm";
 import { ensureExamReady } from "@/lib/student-session";
 
@@ -8,58 +9,162 @@ export default function HomePage() {
   ensureExamReady();
 
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-b from-emerald-950 via-emerald-900 to-slate-100">
-      <header className="border-b border-emerald-800/60 bg-emerald-950/60 backdrop-blur-sm">
+    <div className="min-h-screen flex flex-col" style={{
+      background: 'linear-gradient(to bottom, var(--color-primary-950), var(--color-primary-800), var(--color-neutral-200))'
+    }}>
+      <header style={{
+        borderBottom: '1px solid rgba(212, 175, 55, 0.3)',
+        backgroundColor: 'rgba(10, 22, 40, 0.6)',
+        backdropFilter: 'blur(8px)'
+      }}>
         <div className="mx-auto max-w-5xl px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-xl bg-amber-400/15 border border-amber-400/40 flex items-center justify-center text-amber-300 font-bold text-lg">
-              M
+            <div style={{
+              height: '48px',
+              width: '48px',
+              borderRadius: 'var(--radius-lg)',
+              border: '1px solid rgba(212, 175, 55, 0.4)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              overflow: 'hidden',
+              backgroundColor: 'var(--color-neutral-50)'
+            }}>
+              <Image 
+                src="/mumtaz.png" 
+                alt="Logo SMP SMA Islam Mumtaz" 
+                width={40} 
+                height={40}
+                style={{ objectFit: 'contain' }}
+              />
             </div>
             <div>
-              <p className="text-xs font-semibold uppercase tracking-widest text-amber-300">
-                Seleksi Penerimaan Peserta Didik Baru
+              <p style={{
+                fontSize: 'var(--text-xs)',
+                fontWeight: 600,
+                color: 'var(--color-accent-400)',
+                marginBottom: '2px'
+              }}>
+                Penerimaan Peserta Didik Baru
               </p>
-              <h1 className="text-base sm:text-lg font-bold text-white leading-tight">
+              <h1 style={{
+                fontSize: 'var(--text-lg)',
+                fontWeight: 700,
+                color: 'var(--color-neutral-50)',
+                lineHeight: 1.2
+              }}>
                 SMP &amp; SMA Islam Mumtaz
               </h1>
             </div>
           </div>
-          <span className="hidden sm:inline-flex items-center rounded-full border border-emerald-700 bg-emerald-900/80 px-3 py-1 text-xs font-medium text-emerald-100">
-            Computer-Based Test (CBT)
+          <span style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            borderRadius: '999px',
+            border: '1px solid var(--color-primary-700)',
+            backgroundColor: 'rgba(29, 78, 127, 0.8)',
+            padding: '0.25rem 0.75rem',
+            fontSize: 'var(--text-xs)',
+            fontWeight: 500,
+            color: 'var(--color-neutral-100)'
+          }} className="hidden sm:inline-flex">
+            Computer-Based Test
           </span>
         </div>
       </header>
 
       <main className="flex-1 mx-auto w-full max-w-5xl px-4 sm:px-6 py-8 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <section className="lg:col-span-5 text-white space-y-5">
-          <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-amber-200 border border-white/15">
+        <section className="lg:col-span-5 space-y-5" style={{ color: 'var(--color-neutral-50)' }}>
+          <div style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '0.5rem',
+            borderRadius: '999px',
+            backgroundColor: 'rgba(255, 255, 255, 0.1)',
+            padding: '0.25rem 0.75rem',
+            fontSize: 'var(--text-xs)',
+            fontWeight: 500,
+            color: 'var(--color-accent-300)',
+            border: '1px solid rgba(255, 255, 255, 0.15)'
+          }}>
             <span>Bismillahirrahmanirrahim</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight leading-snug">
-            Selamat Datang Calon Peserta Didik Baru Islam Mumtaz
+          <h2 style={{
+            fontSize: 'var(--text-3xl)',
+            fontWeight: 700,
+            lineHeight: 1.2,
+            letterSpacing: '-0.01em'
+          }}>
+            Tes Masuk SMP dan SMA Islam Mumtaz
           </h2>
-          <p className="text-sm sm:text-base text-emerald-100/90 leading-relaxed">
-            Silakan pilih jenjang tujuan (<strong className="text-white">SMP</strong> atau{" "}
-            <strong className="text-white">SMA</strong>), lengkapi identitas diri sesuai formulir
-            pendaftaran, lalu masukkan token ujian dari panitia.
+          <p style={{
+            fontSize: 'var(--text-base)',
+            color: 'rgba(241, 245, 249, 0.9)',
+            lineHeight: 1.6
+          }}>
+            Pilih jenjang (SMP atau SMA), isi nama dan asal sekolah sesuai formulir pendaftaran, lalu masukkan token ujian dari panitia.
           </p>
 
-          <div className="rounded-2xl border border-emerald-700/70 bg-emerald-950/50 p-5 space-y-3">
-            <h3 className="text-sm font-semibold text-amber-300">Tata Tertib Ujian</h3>
-            <ul className="space-y-2 text-xs sm:text-sm text-emerald-100/90 list-disc list-inside">
-              <li>Materi tes terdiri dari 5 bidang studi (Matematika, B. Indonesia, B. Inggris, IPAS, dan Agama Islam).</li>
-              <li>Ujian berjalan dalam mode layar penuh; hindari berpindah tab atau keluar dari layar ujian.</li>
-              <li>Catat <strong>Kode Lanjut 4-digit</strong> yang muncul di layar untuk berjaga-jaga jika koneksi terputus.</li>
-              <li>Hasil tes dievaluasi otomatis dan diumumkan resmi oleh Panitia PPDB.</li>
+          <div style={{
+            borderRadius: 'var(--radius-xl)',
+            border: '1px solid rgba(61, 96, 149, 0.7)',
+            backgroundColor: 'rgba(10, 22, 40, 0.5)',
+            padding: 'var(--space-5)'
+          }}>
+            <h3 style={{
+              fontSize: 'var(--text-sm)',
+              fontWeight: 600,
+              color: 'var(--color-accent-400)',
+              marginBottom: 'var(--space-3)'
+            }}>
+              Ketentuan ujian
+            </h3>
+            <ul style={{
+              listStyle: 'disc',
+              paddingLeft: 'var(--space-5)',
+              fontSize: 'var(--text-sm)',
+              color: 'rgba(241, 245, 249, 0.9)',
+              lineHeight: 1.6
+            }}>
+              <li style={{ marginBottom: 'var(--space-2)' }}>
+                Materi tes mencakup 5 bidang studi: Matematika, Bahasa Indonesia, Bahasa Inggris, IPAS, dan Agama Islam.
+              </li>
+              <li style={{ marginBottom: 'var(--space-2)' }}>
+                Ujian berjalan dalam layar penuh. Jangan pindah tab atau keluar dari layar ujian.
+              </li>
+              <li style={{ marginBottom: 'var(--space-2)' }}>
+                Catat Kode Lanjut 4 digit yang muncul di layar untuk berjaga-jaga bila koneksi terputus.
+              </li>
+              <li>Hasil tes diumumkan resmi oleh Panitia PPDB.</li>
             </ul>
           </div>
         </section>
 
         <section className="lg:col-span-7">
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xl shadow-emerald-950/20">
-            <div className="mb-6 pb-4 border-b border-slate-100">
-              <h3 className="text-xl font-bold text-slate-900">Masuk Ruang Ujian</h3>
-              <p className="text-sm text-slate-600 mt-1">
+          <div style={{
+            borderRadius: 'var(--radius-xl)',
+            border: '1px solid var(--color-neutral-300)',
+            backgroundColor: 'var(--color-neutral-50)',
+            padding: 'var(--space-6) var(--space-8)',
+            boxShadow: 'var(--shadow-xl)'
+          }}>
+            <div style={{
+              marginBottom: 'var(--space-6)',
+              paddingBottom: 'var(--space-4)',
+              borderBottom: '1px solid var(--color-neutral-200)'
+            }}>
+              <h3 style={{
+                fontSize: 'var(--text-xl)',
+                fontWeight: 700,
+                color: 'var(--color-neutral-950)'
+              }}>
+                Masuk ruang ujian
+              </h3>
+              <p style={{
+                fontSize: 'var(--text-sm)',
+                color: 'var(--color-neutral-700)',
+                marginTop: 'var(--space-1)'
+              }}>
                 Pastikan nama dan asal sekolah ditulis dengan benar sebelum memulai.
               </p>
             </div>
@@ -68,12 +173,24 @@ export default function HomePage() {
         </section>
       </main>
 
-      <footer className="border-t border-slate-200 bg-white/90 py-4 px-4 sm:px-6">
-        <div className="mx-auto max-w-5xl flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <footer style={{
+        borderTop: '1px solid var(--color-neutral-300)',
+        backgroundColor: 'rgba(255, 255, 255, 0.9)',
+        padding: 'var(--space-4) var(--space-4)'
+      }}>
+        <div className="mx-auto max-w-5xl flex flex-col sm:flex-row items-center justify-between gap-2" style={{
+          fontSize: 'var(--text-xs)',
+          color: 'var(--color-neutral-600)'
+        }}>
           <p>&copy; {new Date().getFullYear()} CBT Seleksi Masuk SMP &amp; SMA Islam Mumtaz</p>
           <Link
             href="/admin/login"
-            className="text-slate-500 hover:text-emerald-700 underline underline-offset-4 transition-colors"
+            style={{
+              color: 'var(--color-neutral-600)',
+              textDecoration: 'underline',
+              textUnderlineOffset: '4px',
+              transition: 'color 0.2s'
+            }}
           >
             Login Admin / Pengawas
           </Link>
