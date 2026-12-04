@@ -46,9 +46,8 @@ source .env
 set +a
 
 DOMAIN="${DOMAIN:-tes-masuk.sekolahislammumtaz.sch.id}"
-export NODE_ENV=production PORT=3011 HOSTNAME=0.0.0.0
 
-npm ci
+NODE_ENV=development npm ci
 NEXT_TELEMETRY_DISABLED=1 npm run build
 
 mkdir -p .next/standalone/.next
@@ -62,6 +61,8 @@ fi
 
 mkdir -p "$APP_DIR/data"
 ln -sfn "$APP_DIR/data" .next/standalone/data
+
+export NODE_ENV=production PORT=3011 HOSTNAME=0.0.0.0
 
 if ! command -v pm2 >/dev/null 2>&1; then
   echo "Error: pm2 is not installed or not in PATH." >&2
