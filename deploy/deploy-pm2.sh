@@ -48,6 +48,7 @@ set +a
 DOMAIN="${DOMAIN:-tes-masuk.sekolahislammumtaz.sch.id}"
 
 NODE_ENV=development npm ci
+rm -rf .next
 NEXT_TELEMETRY_DISABLED=1 npm run build
 
 mkdir -p .next/standalone/.next
