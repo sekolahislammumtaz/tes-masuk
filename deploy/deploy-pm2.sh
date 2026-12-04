@@ -1,7 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [ "$(basename "$SCRIPT_DIR")" = "deploy" ]; then
+  APP_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+else
+  APP_DIR="$SCRIPT_DIR"
+fi
 cd "$APP_DIR"
 
 REPO_URL="https://github.com/sekolahislammumtaz/tes-masuk.git"
@@ -19,8 +24,21 @@ else
 fi
 
 if [ ! -f .env ]; then
-  echo "Error: .env file not found in $APP_DIR" >&2
-  exit 1
+  if [ ! -f .env.example ]; then
+    echo "Error: .env and .env.example not found in $APP_DIR" >&2
+    exit 1
+  fi
+  cp .env.example .env
+  if command -v openssl >/dev/null 2>&1; then
+    RANDOM_SECRET="$(openssl rand -hex 32)"
+    RANDOM_ADMIN_PASSWORD="$(openssl rand -base64 12 | tr '+/' 'Ax')"
+    sed -i "s|ganti-dengan-string-acak-minimal-32-karakter-aman|${RANDOM_SECRET}|g" .env
+    sed -i "s|ganti-password-admin-yang-kuat|${RANDOM_ADMIN_PASSWORD}|g" .env
+    echo "Created .env from .env.example with generated SESSION_SECRET and ADMIN_PASSWORD."
+    echo "Generated ADMIN_PASSWORD: ${RANDOM_ADMIN_PASSWORD}"
+  else
+    echo "Warning: openssl not found; created .env from .env.example. Please update SESSION_SECRET and ADMIN_PASSWORD in .env." >&2
+  fi
 fi
 
 set -a
